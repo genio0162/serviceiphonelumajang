@@ -90,6 +90,8 @@
     }
     </script>
 
+    
+
     <!-- ============================================= -->
     <!-- 2. STYLING SYSTEM (PREMIUM MONOCHROME) -->
     <!-- ============================================= -->
@@ -251,6 +253,74 @@
             animation: spin 1s linear infinite;
         }
         @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* =========================================
+   STYLE TOMBOL LOKER 3D SHINY
+   ========================================= */
+.btn-loker-3d {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #000; /* Teks hitam agar kontras dengan emas */
+    background: linear-gradient(
+        110deg, 
+        #bf953f 0%, 
+        #fcf6ba 25%, 
+        #b38728 50%, 
+        #fbf5b7 75%, 
+        #aa771c 100%
+    );
+    background-size: 200% auto;
+    padding: 16px 40px;
+    border-radius: 50px;
+    border: 1px solid #fff;
+    box-shadow: 
+        0 0 0 4px rgba(179, 135, 40, 0.3), /* Ring luar */
+        0 10px 20px rgba(0,0,0,0.5), /* Bayangan drop 3D */
+        inset 0 2px 0 rgba(255,255,255, 0.5); /* Highlight atas */
+    transition: all 0.3s cubic-bezier(.25, .8, .25, 1);
+    animation: shine-gold 3s linear infinite;
+    z-index: 50;
+    margin-top: 20px; /* Jarak dari elemen atas */
+    width: fit-content;
+}
+
+/* Efek Hover (Melayang & Lebih Terang) */
+.btn-loker-3d:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 
+        0 0 0 6px rgba(255, 215, 0, 0.5), 
+        0 20px 40px rgba(179, 135, 40, 0.6),
+        inset 0 2px 0 rgba(255,255,255, 0.8);
+    background-position: right center;
+    color: #000;
+}
+
+/* Animasi Kilau Berjalan */
+@keyframes shine-gold {
+    to {
+        background-position: 200% center;
+    }
+}
+
+/* Icon Panah Animasi */
+.btn-loker-3d::after {
+    content: '\f0a9'; /* FontAwesome Arrow */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    margin-left: 10px;
+    transition: transform 0.3s;
+}
+
+.btn-loker-3d:hover::after {
+    transform: translateX(5px);
+}
     </style>
 </head>
 
@@ -310,14 +380,20 @@
                             Pusat perbaikan iPhone #1 di Lumajang. Kami mengembalikan performa perangkat Apple Anda ke kondisi prima dengan standar OEM dan teknisi bersertifikat.
                         </p>
                         
-                        <div class="flex flex-col sm:flex-row gap-4">
-                            <a href="https://wa.me/6282334522055" class="bg-white text-black px-8 py-4 rounded-full font-bold hover:bg-gray-200 transition text-center tracking-wide text-sm">
-                                Konsultasi Gratis
-                            </a>
-                            <a href="#teardown-animation" class="glass-button text-white px-8 py-4 rounded-full font-bold transition text-center tracking-wide text-sm">
-                                Lihat Teardown
-                            </a>
-                        </div>
+                        <div class="flex flex-col items-start gap-6"> <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+        <a href="https://wa.me/6282334522055" class="bg-white text-black px-8 py-4 rounded-full font-bold hover:bg-gray-200 transition text-center tracking-wide text-sm">
+            Konsultasi Gratis
+        </a>
+        <a href="#teardown-animation" class="glass-button text-white px-8 py-4 rounded-full font-bold transition text-center tracking-wide text-sm">
+            Lihat Teardown
+        </a>
+    </div>
+
+    <a href="https://www.mybss.cloud/loker/" target="_blank" class="btn-loker-3d w-full sm:w-auto text-center">
+        KLIK DISINI UNTUK LOWONGAN
+    </a>
+
+</div>
                         
                         <!-- Mini Specs -->
                         <div class="mt-16 pt-8 border-t border-white/10 grid grid-cols-3 gap-6">
