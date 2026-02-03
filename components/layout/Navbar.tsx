@@ -18,11 +18,21 @@ export default function Navbar() {
   const navLinks = [
     { href: '#hero', label: 'Overview' },
     { href: '#services-lcd', label: 'Display' },
-    { href: '#teardown-animation', label: 'Teardown' },
-    { href: '#services-teardown', label: 'Logic Board' },
+    { href: '#gallery', label: 'Gallery' },
+    { href: '#services-logic', label: 'Logic Board' },
     { href: '#services-housing', label: 'Housing' },
     { href: '#articles', label: 'Artikel' },
   ]
+
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    e.preventDefault()
+    const targetId = href.replace('#', '')
+    const element = document.getElementById(targetId)
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' })
+    }
+    setIsMobileMenuOpen(false)
+  }
 
   return (
     <>
@@ -37,13 +47,14 @@ export default function Navbar() {
           {/* Desktop Navigation */}
           <div className="hidden md:flex gap-8 text-xs font-medium tracking-wide text-gray-400 uppercase">
             {navLinks.map((link) => (
-              <Link
+              <a
                 key={link.href}
                 href={link.href}
-                className="hover:text-white transition-colors"
+                onClick={(e) => handleNavClick(e, link.href)}
+                className="hover:text-white transition-colors cursor-pointer"
               >
                 {link.label}
-              </Link>
+              </a>
             ))}
           </div>
 
@@ -78,14 +89,14 @@ export default function Navbar() {
 
         <div className="flex flex-col items-center gap-6">
           {navLinks.map((link) => (
-            <Link
+            <a
               key={link.href}
               href={link.href}
-              className="text-2xl font-bold text-white hover:text-gray-300 transition-colors"
-              onClick={() => setIsMobileMenuOpen(false)}
+              onClick={(e) => handleNavClick(e, link.href)}
+              className="text-2xl font-bold text-white hover:text-gray-300 transition-colors cursor-pointer"
             >
               {link.label}
-            </Link>
+            </a>
           ))}
 
           <a

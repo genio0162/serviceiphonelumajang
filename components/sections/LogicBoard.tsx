@@ -25,7 +25,7 @@ const services = [
 
 export default function LogicBoard() {
   return (
-    <section id="services-teardown" className="min-h-screen py-24 relative" style={{ background: 'transparent' }}>
+    <section id="services-logic" className="min-h-screen py-24 relative" style={{ background: 'transparent' }}>
       {/* Background removed for transparency */}
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">

@@ -3,7 +3,7 @@ import Footer from '@/components/layout/Footer'
 import Hero from '@/components/sections/Hero'
 import DiagnosisWizard from '@/components/sections/DiagnosisWizard'
 import DisplayRepair from '@/components/sections/DisplayRepair'
-import TeardownAnimation from '@/components/sections/TeardownAnimation'
+import Gallery from '@/components/sections/Gallery'
 import LogicBoard from '@/components/sections/LogicBoard'
 import Housing from '@/components/sections/Housing'
 import FAQ from '@/components/sections/FAQ'
@@ -164,8 +164,8 @@ export default function Home() {
         {/* Display Repair Section */}
         <DisplayRepair />
 
-        {/* Teardown Animation Section */}
-        <TeardownAnimation />
+        {/* Gallery Section */}
+        <Gallery />
 
         {/* Logic Board Section */}
         <LogicBoard />

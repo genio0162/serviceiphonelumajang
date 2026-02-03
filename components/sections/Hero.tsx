@@ -1,9 +1,13 @@
 'use client'
 
-import Link from 'next/link'
 import RevealSection from '@/components/ui/RevealSection'
 
 export default function Hero() {
+  const scrollToGallery = (e: React.MouseEvent) => {
+    e.preventDefault()
+    document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' })
+  }
+
   return (
     <section
       id="hero"
@@ -31,12 +35,13 @@ export default function Hero() {
                 >
                   Konsultasi Gratis
                 </a>
-                <Link
-                  href="#teardown-animation"
-                  className="glass-button text-white px-8 py-4 rounded-full font-bold transition text-center tracking-wide text-sm"
+                <a
+                  href="#gallery"
+                  onClick={scrollToGallery}
+                  className="glass-button text-white px-8 py-4 rounded-full font-bold transition text-center tracking-wide text-sm cursor-pointer"
                 >
-                  Lihat Teardown
-                </Link>
+                  Lihat Gallery
+                </a>
               </div>
 
               <a
