@@ -149,7 +149,8 @@ const jsonLd = {
         { '@type': 'State', name: 'Jawa Timur' }
       ],
       sameAs: [
-        'https://instagram.com/ibgadget.lumajang',
+        'https://instagram.com/mybss.id',
+        'https://tiktok.com/@mybss.id',
         'https://wa.me/6282218256505'
       ],
       aggregateRating: {

@@ -34,7 +34,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-4">
               <a
-                href="https://instagram.com/ibgadget.lumajang"
+                href="https://instagram.com/mybss.id"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition"
@@ -52,7 +52,7 @@ export default function Footer() {
                 <i className="fab fa-whatsapp" />
               </a>
               <a
-                href="https://tiktok.com/@ibgadget.lumajang"
+                href="https://tiktok.com/@mybss.id"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition"
@@ -115,7 +115,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-600 gap-4">
-          <p>&copy; {new Date().getFullYear()} Service iPhone Lumajang. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Service iPhone Lumajang. All rights reserved. | by BSS.id</p>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white">Terms of Service</Link>
