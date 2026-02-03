@@ -52,7 +52,7 @@
         "@context": "https://schema.org",
         "@type": "MobilePhoneStore",
         "name": "Service iPhone Lumajang (SIL)",
-        "image": "https://serviceiphonelumajang.com/storefront.jpg",
+        "image": "https://serviceiphonelumajang.com/logo.jpg",
         "priceRange": "$$",
         "telephone": "+6282218256505",
         "url": "https://serviceiphonelumajang.com",
@@ -210,8 +210,13 @@
             height: 100vh;
             z-index: 5;
             opacity: 0;
-            transition: opacity 1.5s ease-in-out;
+            transition: opacity 0.5s ease-in-out;
             pointer-events: none; /* Allow clicks to pass through */
+        }
+
+        /* Ensure canvas wrapper is visible after load */
+        #canvas-wrapper.loaded {
+            opacity: 1 !important;
         }
 
         /* Smooth Reveal */
@@ -766,11 +771,12 @@
                 this.targetRotationY = {};
                 
                 // Model Config - positions adjusted for better visibility
+                // Path updated to public/models/ folder
                 this.modelConfig = {
-                    'hero': { path: 'iPhone_16_Pro.glb', scale: 1.2, pos: { d: {x: 2.5, y: 0, z: 0}, m: {x: 0, y: 1, z: 0} }, rot: {x: 0, y: -0.3, z: 0.05}, hasAnimation: false },
-                    'cracked': { path: 'iPhone_17_Pro.glb', scale: 1.2, pos: { d: {x: 2.5, y: 0, z: 0}, m: {x: 0, y: 1, z: 0} }, rot: {x: 0, y: 0.3, z: 0}, hasAnimation: false },
-                    'teardown': { path: 'iphone_12_teardown.glb', scale: 1.3, pos: { d: {x: 0, y: 0, z: 0}, m: {x: 0, y: 0, z: 0} }, rot: {x: 0.3, y: -0.5, z: 0}, hasAnimation: true },
-                    'back': { path: 'iphone_air.glb', scale: 1.2, pos: { d: {x: -2, y: 0, z: 0}, m: {x: 0, y: 1, z: 0} }, rot: {x: 0, y: 3.5, z: 0}, hasAnimation: false }
+                    'hero': { path: '/models/iPhone_16_Pro.glb', scale: 0.9, pos: { d: {x: 2.5, y: -0.3, z: 0}, m: {x: 0, y: 0.5, z: 0} }, rot: {x: 0, y: -0.3, z: 0.05}, hasAnimation: false },
+                    'cracked': { path: '/models/iPhone_17_Pro.glb', scale: 0.9, pos: { d: {x: 2.5, y: -0.3, z: 0}, m: {x: 0, y: 0.5, z: 0} }, rot: {x: 0, y: 0.3, z: 0}, hasAnimation: false },
+                    'teardown': { path: '/models/iPhone_16_Pro.glb', scale: 1.0, pos: { d: {x: 0, y: -0.3, z: 0}, m: {x: 0, y: -0.3, z: 0} }, rot: {x: 0.3, y: -0.5, z: 0}, hasAnimation: true },
+                    'back': { path: '/models/iphone_air.glb', scale: 0.9, pos: { d: {x: -2, y: -0.3, z: 0}, m: {x: 0, y: 0.5, z: 0} }, rot: {x: 0, y: 3.5, z: 0}, hasAnimation: false }
                 };
 
                 this.init();
@@ -786,8 +792,8 @@
                 this.renderer.setClearColor(0x000000, 0); // Transparent background
                 this.container.appendChild(this.renderer.domElement);
 
-                // Camera
-                this.camera.position.set(0, 0, 8);
+                // Camera - positioned further back to prevent model clipping
+                this.camera.position.set(0, 0, 10);
 
                 // Lighting (Balanced Studio Setup)
                 const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
@@ -988,12 +994,45 @@
                 console.log('All models loaded!');
                 const loader = document.getElementById('loader');
                 gsap.to(loader, { opacity: 0, duration: 0.5, onComplete: () => loader.remove() });
-                
-                document.getElementById('canvas-wrapper').style.opacity = 1;
-                
-                // Initialize first model
-                this.updateModelPosition('hero');
-                this.onScroll();
+
+                const canvasWrapper = document.getElementById('canvas-wrapper');
+                canvasWrapper.style.opacity = 1;
+                canvasWrapper.classList.add('loaded');
+
+                // Force immediate model visibility on load
+                // First, determine which section is currently visible
+                this.currentModelKey = null; // Reset to force update
+
+                // Initialize based on current scroll position
+                const scrollY = window.scrollY;
+                const midScreen = scrollY + (window.innerHeight * 0.5);
+                const sections = document.querySelectorAll('section[data-model]');
+                let activeModel = 'hero';
+
+                sections.forEach(sec => {
+                    const rect = sec.getBoundingClientRect();
+                    const secTop = rect.top + scrollY;
+                    const secBottom = secTop + rect.height;
+
+                    if (midScreen >= secTop && midScreen <= secBottom) {
+                        activeModel = sec.getAttribute('data-model');
+                    }
+                });
+
+                // Immediately show the active model
+                this.updateModelPosition(activeModel);
+
+                // Force multiple renders to ensure visibility
+                this.renderer.render(this.scene, this.camera);
+
+                // Additional delayed render to ensure everything is visible
+                requestAnimationFrame(() => {
+                    this.renderer.render(this.scene, this.camera);
+                    // Also trigger a resize to recalculate positions
+                    this.onResize();
+                });
+
+                console.log(`Initial model set to: ${activeModel}`);
             }
 
             updateModelPosition(key) {
