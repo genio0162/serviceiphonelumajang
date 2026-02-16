@@ -167,7 +167,7 @@ export default function ArticlesSection() {
             Konsultasikan langsung dengan teknisi kami untuk diagnosa dan estimasi biaya gratis.
           </p>
           <a
-            href="https://wa.me/6282218256505?text=Halo%20SIL,%20saya%20ingin%20konsultasi%20tentang%20iPhone%20saya..."
+            href="https://wa.me/6285753232458?text=Halo%20SIL,%20saya%20ingin%20konsultasi%20tentang%20iPhone%20saya..."
             className="inline-flex items-center gap-2 bg-white text-black px-8 py-4 rounded-full font-bold hover:bg-gray-200 transition"
           >
             <i className="fab fa-whatsapp" />

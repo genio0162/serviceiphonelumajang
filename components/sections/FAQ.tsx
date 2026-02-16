@@ -76,7 +76,7 @@ export default function FAQ() {
         <div className="mt-12 text-center">
           <p className="text-gray-400 mb-4">Masih punya pertanyaan?</p>
           <a
-            href="https://wa.me/6282218256505?text=Halo%20SIL,%20saya%20mau%20bertanya..."
+            href="https://wa.me/6285753232458?text=Halo%20SIL,%20saya%20mau%20bertanya..."
             className="inline-flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full font-bold hover:bg-gray-200 transition"
           >
             <i className="fab fa-whatsapp" />

@@ -119,7 +119,7 @@ const jsonLd = {
       url: 'https://serviceiphonelumajang.com',
       logo: 'https://serviceiphonelumajang.com/logo.jpg',
       image: 'https://serviceiphonelumajang.com/og-premium.jpg',
-      telephone: '+6282218256505',
+      telephone: '+6285753232458',
       priceRange: '$$',
       address: {
         '@type': 'PostalAddress',
@@ -151,7 +151,7 @@ const jsonLd = {
       sameAs: [
         'https://instagram.com/mybss.id',
         'https://tiktok.com/@mybss.id',
-        'https://wa.me/6282218256505'
+        'https://wa.me/6285753232458'
       ],
       aggregateRating: {
         '@type': 'AggregateRating',
@@ -183,7 +183,7 @@ const jsonLd = {
       logo: 'https://serviceiphonelumajang.com/logo.jpg',
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '+6282218256505',
+        telephone: '+6285753232458',
         contactType: 'customer service',
         availableLanguage: ['Indonesian', 'English']
       }

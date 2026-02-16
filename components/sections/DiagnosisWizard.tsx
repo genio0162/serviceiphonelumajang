@@ -138,7 +138,7 @@ export default function DiagnosisWizard() {
         </div>
 
         <a
-          href={`https://wa.me/6282218256505?text=${encodeURIComponent(selectedProblem.whatsappText)}`}
+          href={`https://wa.me/6285753232458?text=${encodeURIComponent(selectedProblem.whatsappText)}`}
           className="w-full inline-flex items-center justify-center gap-2 bg-white text-black font-bold px-6 py-4 rounded-full hover:bg-gray-200 transition"
         >
           <i className="fab fa-whatsapp text-lg" />
@@ -194,7 +194,7 @@ export default function DiagnosisWizard() {
           <i className="fas fa-search text-4xl text-gray-600 mb-4" />
           <p className="text-gray-400 mb-6">Masalah tidak ditemukan dalam daftar</p>
           <a
-            href="https://wa.me/6282218256505?text=Halo%20SIL,%20saya%20punya%20masalah%20iPhone%20yang%20tidak%20ada%20di%20daftar.%20Mohon%20bantuan%20diagnosa."
+            href="https://wa.me/6285753232458?text=Halo%20SIL,%20saya%20punya%20masalah%20iPhone%20yang%20tidak%20ada%20di%20daftar.%20Mohon%20bantuan%20diagnosa."
             className="inline-flex items-center gap-2 bg-white text-black font-bold px-6 py-3 rounded-full hover:bg-gray-200 transition"
           >
             <i className="fab fa-whatsapp" />
@@ -208,7 +208,7 @@ export default function DiagnosisWizard() {
         <div className="mt-8 text-center">
           <p className="text-gray-500 text-sm mb-3">Masalah tidak ada di daftar?</p>
           <a
-            href="https://wa.me/6282218256505?text=Halo%20SIL,%20saya%20butuh%20konsultasi%20mengenai%20iPhone%20saya."
+            href="https://wa.me/6285753232458?text=Halo%20SIL,%20saya%20butuh%20konsultasi%20mengenai%20iPhone%20saya."
             className="inline-flex items-center gap-2 text-white hover:text-gray-300 transition text-sm font-medium"
           >
             <i className="fab fa-whatsapp" />

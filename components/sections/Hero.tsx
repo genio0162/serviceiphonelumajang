@@ -30,7 +30,7 @@ export default function Hero() {
             <div className="flex flex-col items-start gap-6">
               <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
                 <a
-                  href="https://wa.me/6282218256505"
+                  href="https://wa.me/6285753232458"
                   className="bg-white text-black px-8 py-4 rounded-full font-bold hover:bg-gray-200 transition text-center tracking-wide text-sm"
                 >
                   Konsultasi Gratis
