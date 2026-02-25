@@ -102,7 +102,7 @@ export default function Gallery() {
           {/* CTA */}
           <RevealSection delay={500} className="mt-12 text-center">
             <a
-              href="https://wa.me/6285753232458?text=Halo%20SIL,%20saya%20butuh%20diagnosa%20untuk%20iPhone%20saya..."
+              href="https://csbss.online/"
               className="inline-flex items-center gap-2 bg-white text-black px-8 py-4 rounded-full font-bold hover:scale-105 transition transform"
             >
               <i className="fab fa-whatsapp" />

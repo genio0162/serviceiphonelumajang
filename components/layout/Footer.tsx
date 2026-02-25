@@ -43,7 +43,7 @@ export default function Footer() {
                 <i className="fab fa-instagram" />
               </a>
               <a
-                href="https://wa.me/6285753232458"
+                href="https://wa.me/6282334522055"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition"
@@ -101,8 +101,8 @@ export default function Footer() {
               </li>
               <li className="flex gap-3">
                 <i className="fas fa-phone mt-1" />
-                <a href="tel:+6285753232458" className="hover:text-white transition">
-                  +62 822-1825-6505
+                <a href="tel:+6282334522055" className="hover:text-white transition">
+                  +62 82334522055
                 </a>
               </li>
               <li className="flex gap-3">

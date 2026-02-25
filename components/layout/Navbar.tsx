@@ -60,7 +60,7 @@ export default function Navbar() {
 
           {/* CTA Button */}
           <a
-            href="https://wa.me/6285753232458"
+            href="https://csbss.online/"
             className="hidden sm:block glass-button px-5 py-2 rounded-full text-xs font-bold tracking-wide"
           >
             Book Repair
@@ -100,7 +100,7 @@ export default function Navbar() {
           ))}
 
           <a
-            href="https://wa.me/6285753232458"
+            href="https://csbss.online/"
             className="mt-8 bg-white text-black px-8 py-4 rounded-full font-bold"
           >
             <i className="fab fa-whatsapp mr-2" /> Book Repair

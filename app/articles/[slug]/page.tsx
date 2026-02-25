@@ -231,7 +231,7 @@ export default async function ArticlePage({
               Konsultasi gratis dengan teknisi kami via WhatsApp. Kami siap membantu diagnosa dan memberikan estimasi biaya perbaikan.
             </p>
             <a
-              href={`https://wa.me/6285753232458?text=Halo%20SIL,%20saya%20baca%20artikel%20${encodeURIComponent(article.title)}%20dan%20ingin%20konsultasi...`}
+              href={`https://csbss.online/`}
               className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-semibold transition"
             >
               <i className="fab fa-whatsapp text-xl" />
