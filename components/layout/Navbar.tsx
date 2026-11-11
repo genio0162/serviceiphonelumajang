@@ -22,14 +22,18 @@ export default function Navbar() {
     { href: '#services-logic', label: 'Logic Board' },
     { href: '#services-housing', label: 'Housing' },
     { href: '#articles', label: 'Artikel' },
+    { href: '#lokasi', label: 'Lokasi' },
   ]
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    e.preventDefault()
     const targetId = href.replace('#', '')
     const element = document.getElementById(targetId)
     if (element) {
+      e.preventDefault()
       element.scrollIntoView({ behavior: 'smooth' })
+    } else {
+      e.preventDefault()
+      window.location.href = '/' + href
     }
     setIsMobileMenuOpen(false)
   }
@@ -40,8 +44,8 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 h-full flex items-center justify-between">
           <Link href="/" className="text-xl font-bold tracking-tight flex items-center gap-2 text-white">
             <i className="fab fa-apple text-2xl" />
-            Service iPhone
-            <span className="text-gray-500 font-thin text-sm tracking-widest">Lumajang</span>
+            BSS.id
+            <span className="text-gray-500 font-thin text-sm tracking-widest">Service iPhone Lumajang</span>
           </Link>
 
           {/* Desktop Navigation */}

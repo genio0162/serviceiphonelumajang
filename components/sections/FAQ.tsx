@@ -5,7 +5,7 @@ const faqs = [
   },
   {
     question: 'Berapa lama garansi yang diberikan?',
-    answer: 'Garansi bervariasi tergantung jenis layanan. Ganti LCD dan Baterai bergaransi 30 hari hingga 90 hari. Perbaikan Logic Board bergaransi 1 bulan. Garansi mencakup fungsi part, tidak mencakup kerusakan fisik (pecah/kena air) akibat kelalaian pengguna.'
+    answer: 'Garansi bervariasi tergantung jenis layanan. Ganti LCD dan Baterai bergaransi 7 hari (kualitas Standart) hingga 30–60 hari (Premium/OLED); masa garansi tiap pilihan tercantum di daftar harga dan nota. Perbaikan Logic Board bergaransi 1 bulan. Garansi mencakup fungsi part, tidak mencakup kerusakan fisik (pecah/kena air) akibat kelalaian pengguna.'
   },
   {
     question: 'Berapa lama proses pengerjaannya?',
@@ -20,8 +20,8 @@ const faqs = [
     answer: 'Anda bisa mengirim via JNE/J&T/SiCepat ke alamat kami. Pastikan packing aman dengan bubble wrap. Setelah diagnosa, kami akan konfirmasi biaya via WhatsApp sebelum pengerjaan. Pembayaran bisa transfer setelah selesai.'
   },
   {
-    question: 'Apakah melayani service iPhone iCloud Lock?',
-    answer: 'Kami menyediakan layanan bypass iCloud untuk keperluan tertentu dengan syarat dan ketentuan berlaku. Konsultasikan terlebih dahulu dengan teknisi kami untuk detail lebih lanjut.'
+    question: 'iPhone saya terkunci iCloud, bisa dibantu?',
+    answer: 'Kami tidak membuka kunci iCloud / Activation Lock. Jika Anda pemilik sah dan lupa Apple ID atau kata sandi, pemulihan dilakukan lewat Apple (iforgot.apple.com atau Apple Support) dengan bukti pembelian. Kami tetap bisa memperbaiki kerusakan hardware pada iPhone yang Apple ID-nya Anda ketahui.'
   }
 ]
 

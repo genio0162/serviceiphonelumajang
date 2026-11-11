@@ -57,7 +57,7 @@ export default function Hero() {
             {/* Mini Specs */}
             <div className="mt-16 pt-8 border-t border-white/10 grid grid-cols-3 gap-6">
               <div>
-                <div className="text-3xl font-bold text-white mb-1">4.9</div>
+                <div className="text-3xl font-bold text-white mb-1">5.0</div>
                 <div className="text-[10px] uppercase tracking-wider text-gray-500">Google Rating</div>
               </div>
               <div>

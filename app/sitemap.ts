@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { articles } from '@/data/articles'
+import { layanan } from '@/data/layanan'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://serviceiphonelumajang.com'
@@ -22,33 +23,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }))
 
-  // Section anchors for main page
-  const sectionPages: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/#services-lcd`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/#services-teardown`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/#services-housing`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/#articles`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-  ]
+  // Halaman layanan
+  const servicePages: MetadataRoute.Sitemap = layanan.map((l) => ({
+    url: `${baseUrl}/${l.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'daily' as const,
+    priority: 0.9,
+  }))
 
-  return [...mainPages, ...sectionPages, ...articlePages]
+  return [...mainPages, ...servicePages, ...articlePages]
 }

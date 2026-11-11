@@ -10,112 +10,23 @@ import FAQ from '@/components/sections/FAQ'
 import ArticlesSection from '@/components/sections/ArticlesSection'
 import IPhoneViewerWrapper from '@/components/3d/IPhoneViewerWrapper'
 import { generateArticlesJsonLd } from '@/data/articles'
+import { layanan } from '@/data/layanan'
+import { SITE } from '@/lib/bisnis'
+import Kontak from '@/components/sections/Kontak'
+import Link from 'next/link'
 
-// Generate ItemList JSON-LD for services
+// Daftar layanan: tiap item menunjuk ke halaman layanan yang sungguhan.
 const servicesJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Layanan Service iPhone Lumajang',
-  description: 'Daftar lengkap layanan perbaikan iPhone dan Apple di Lumajang',
-  numberOfItems: 10,
-  itemListElement: [
-    {
-      '@type': 'ListItem',
-      position: 1,
-      name: 'Ganti LCD iPhone Original',
-      description: 'Penggantian LCD iPhone dengan pilihan original copotan, OLED premium, atau Incell',
-      url: 'https://serviceiphonelumajang.com/#ganti-lcd-iphone-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Ganti Baterai iPhone Health 100%',
-      description: 'Penggantian baterai iPhone dengan kapasitas health 100% bergaransi',
-      url: 'https://serviceiphonelumajang.com/#ganti-baterai-iphone-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 3,
-      name: 'Repair Face ID',
-      description: 'Perbaikan Face ID tanpa ganti modul TrueDepth yang mahal',
-      url: 'https://serviceiphonelumajang.com/#iphone-face-id-rusak-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 4,
-      name: 'Repair Logic Board',
-      description: 'Perbaikan logic board level microsolder untuk mati total dan short',
-      url: 'https://serviceiphonelumajang.com/#repair-logic-board-iphone-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 5,
-      name: 'Ganti Kaca Belakang Laser',
-      description: 'Penggantian kaca belakang iPhone dengan mesin laser presisi',
-      url: 'https://serviceiphonelumajang.com/#ganti-kaca-iphone-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 6,
-      name: 'Upgrade Storage NAND',
-      description: 'Upgrade kapasitas storage iPhone dari 64GB ke 256GB/512GB',
-      url: 'https://serviceiphonelumajang.com/#upgrade-storage-iphone-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 7,
-      name: 'Repair Green Screen',
-      description: 'Perbaikan green screen iPhone 13 Pro tanpa ganti LCD',
-      url: 'https://serviceiphonelumajang.com/#iphone-green-screen-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 8,
-      name: 'Service iPhone Mati Total',
-      description: 'Diagnosa dan perbaikan iPhone mati total dengan analisis mendalam',
-      url: 'https://serviceiphonelumajang.com/#iphone-mati-total-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 9,
-      name: 'Service MacBook',
-      description: 'Perbaikan MacBook termasuk keyboard, SSD, dan logic board',
-      url: 'https://serviceiphonelumajang.com/#service-macbook-lumajang'
-    },
-    {
-      '@type': 'ListItem',
-      position: 10,
-      name: 'Service iPad',
-      description: 'Perbaikan iPad termasuk LCD, baterai, dan charging port',
-      url: 'https://serviceiphonelumajang.com/#service-ipad-lumajang'
-    }
-  ]
-}
-
-// Generate BreadcrumbList JSON-LD
-const breadcrumbJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    {
-      '@type': 'ListItem',
-      position: 1,
-      name: 'Home',
-      item: 'https://serviceiphonelumajang.com'
-    },
-    {
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Service iPhone',
-      item: 'https://serviceiphonelumajang.com/#services-lcd'
-    },
-    {
-      '@type': 'ListItem',
-      position: 3,
-      name: 'Artikel',
-      item: 'https://serviceiphonelumajang.com/#articles'
-    }
-  ]
+  name: 'Layanan Service iPhone BSS.id Lumajang',
+  numberOfItems: layanan.length,
+  itemListElement: layanan.map((l, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: l.judul,
+    url: `${SITE}/${l.slug}`,
+  })),
 }
 
 export default function Home() {
@@ -127,10 +38,6 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <script
         type="application/ld+json"
@@ -176,8 +83,27 @@ export default function Home() {
         {/* Articles Section - 50 SEO Articles */}
         <ArticlesSection />
 
+        {/* Halaman layanan */}
+        <section className="py-20 border-t border-white/10" style={{ background: 'transparent' }}>
+          <div className="max-w-5xl mx-auto px-6">
+            <h2 className="text-3xl font-bold text-white mb-3 text-center">Harga per layanan</h2>
+            <p className="text-gray-400 text-center mb-10">Harga langsung dari database toko BSS.id, lengkap dengan masa garansinya.</p>
+            <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+              {layanan.map((l) => (
+                <Link key={l.slug} href={`/${l.slug}`} className="glass-panel rounded-2xl p-5 hover:bg-white/10 transition">
+                  <div className="text-white font-semibold mb-1">{l.judul.replace(' Lumajang', '')}</div>
+                  <div className="text-xs text-gray-400">{l.cari ? 'Lihat harga & garansi' : 'Harga setelah diagnosa'} →</div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* FAQ Section */}
         <FAQ />
+
+        {/* Lokasi & Google Maps */}
+        <Kontak />
       </main>
 
       {/* Footer */}

@@ -1,22 +1,17 @@
 import Link from 'next/link'
+import { layanan } from '@/data/layanan'
+import { BISNIS } from '@/lib/bisnis'
 
 export default function Footer() {
-  const services = [
-    { label: 'Ganti LCD Original', href: '#ganti-lcd-iphone-lumajang' },
-    { label: 'Ganti Baterai', href: '#ganti-baterai-iphone-lumajang' },
-    { label: 'Repair Face ID', href: '#iphone-face-id-rusak-lumajang' },
-    { label: 'Logic Board Repair', href: '#repair-logic-board-iphone-lumajang' },
-    { label: 'Ganti Kaca Belakang', href: '#ganti-kaca-iphone-lumajang' },
-    { label: 'Upgrade Storage', href: '#upgrade-storage-iphone-lumajang' },
-  ]
+  const services = layanan.map((l) => ({ label: l.judul.replace(' Lumajang', ''), href: `/${l.slug}` }))
 
   const models = [
-    { label: 'iPhone 16', href: '#service-iphone-16-lumajang' },
-    { label: 'iPhone 15', href: '#service-iphone-15-lumajang' },
-    { label: 'iPhone 14', href: '#service-iphone-14-lumajang' },
-    { label: 'iPhone 13', href: '#service-iphone-13-lumajang' },
-    { label: 'iPhone 12', href: '#service-iphone-12-lumajang' },
-    { label: 'iPhone 11', href: '#service-iphone-11-lumajang' },
+    { label: 'iPhone 16', href: '/articles/service-iphone-16-lumajang' },
+    { label: 'iPhone 15', href: '/articles/service-iphone-15-lumajang' },
+    { label: 'iPhone 14', href: '/articles/service-iphone-14-lumajang' },
+    { label: 'iPhone 13', href: '/articles/service-iphone-13-lumajang' },
+    { label: 'iPhone 12', href: '/articles/service-iphone-12-lumajang' },
+    { label: 'iPhone 11', href: '/articles/service-iphone-11-lumajang' },
   ]
 
   return (
@@ -27,10 +22,10 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-6">
               <i className="fab fa-apple text-2xl text-white" />
-              <span className="font-bold text-xl text-white">SiL.</span>
+              <span className="font-bold text-xl text-white">BSS.id</span>
             </div>
             <p className="text-gray-500 max-w-sm mb-8 leading-relaxed">
-              Service iPhone Lumajang adalah penyedia jasa perbaikan independen yang berfokus pada kualitas sparepart original dan kejujuran diagnosa. Melayani area Lumajang, Jember, Probolinggo, dan sekitarnya.
+              BSS.id (Business Smartphone Solution) adalah tempat service iPhone dan HP Android di Lumajang. Harga transparan dari database toko, garansi tertulis di nota.
             </p>
             <div className="flex gap-4">
               <a
@@ -97,17 +92,17 @@ export default function Footer() {
             <ul className="space-y-4 text-gray-500">
               <li className="flex gap-3">
                 <i className="fas fa-map-marker-alt mt-1" />
-                <span>Jl. Kapten Suwandak No.106<br />Lumajang, Jawa Timur 67316</span>
+                <a href={BISNIS.maps} target="_blank" rel="noopener noreferrer" className="hover:text-white transition">{BISNIS.jalan}<br />{BISNIS.kota}, {BISNIS.provinsi} {BISNIS.kodePos}</a>
               </li>
               <li className="flex gap-3">
                 <i className="fas fa-phone mt-1" />
                 <a href="tel:+6282334522055" className="hover:text-white transition">
-                  +62 82334522055
+                  {BISNIS.teleponTampil}
                 </a>
               </li>
               <li className="flex gap-3">
                 <i className="fas fa-clock mt-1" />
-                <span>09:00 - 20:30 WIB<br />Senin - Sabtu</span>
+                <span>{BISNIS.jamTampil}</span>
               </li>
             </ul>
           </div>
@@ -115,24 +110,17 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-600 gap-4">
-          <p>&copy; {new Date().getFullYear()} Service iPhone Lumajang. All rights reserved. | by BSS.id</p>
+          <p>&copy; {new Date().getFullYear()} BSS.id — Business Smartphone Solution, Lumajang.</p>
           <div className="flex gap-6">
-            <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-white">Terms of Service</Link>
+            <Link href="/#lokasi" className="hover:text-white">Lokasi toko</Link>
+            <Link href="/#articles" className="hover:text-white">Artikel</Link>
           </div>
         </div>
 
-        {/* SEO Footer Links */}
-        <div className="mt-12 pt-8 border-t border-white/5">
-          <p className="text-[10px] text-gray-600 text-center leading-loose">
-            Service iPhone Lumajang | Service Apple Lumajang | Ganti LCD iPhone Lumajang | Ganti Baterai iPhone Lumajang |
-            Repair Face ID Lumajang | Service iPhone Mati Total Lumajang | Ganti Kaca Belakang iPhone Lumajang |
-            Service iPhone 16 Lumajang | Service iPhone 15 Lumajang | Service iPhone 14 Lumajang | Service iPhone 13 Lumajang |
-            Service iPhone 12 Lumajang | Service iPhone 11 Lumajang | Service MacBook Lumajang | Service iPad Lumajang |
-            Teknisi iPhone Lumajang | Repair Logic Board iPhone Lumajang | Upgrade Storage iPhone Lumajang |
-            Service iPhone Jember | Service iPhone Probolinggo | Service iPhone Jawa Timur
-          </p>
-        </div>
+        <p className="mt-8 text-xs text-gray-600 text-center">
+          Cek harga servis semua merek HP:{' '}
+          <a href="https://www.servicehplumajang.com" className="hover:text-white underline">servicehplumajang.com</a>
+        </p>
       </div>
     </footer>
   )

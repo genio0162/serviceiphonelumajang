@@ -18,15 +18,15 @@ const commonProblems: Problem[] = [
     title: 'Layar Retak / Pecah',
     description: 'Kaca depan atau LCD rusak akibat benturan',
     solutions: ['Ganti Kaca Only (jika LCD masih normal)', 'Ganti LCD Fullset (Original/OLED/Incell)'],
-    whatsappText: 'Halo SIL, layar iPhone saya retak/pecah. Mohon info harga dan estimasi pengerjaan.'
+    whatsappText: 'Halo BSS, layar iPhone saya retak/pecah. Mohon info harga dan estimasi pengerjaan.'
   },
   {
     id: 'baterai-boros',
     icon: 'fa-battery-quarter',
     title: 'Baterai Boros / Drop',
     description: 'Baterai cepat habis atau health di bawah 80%',
-    solutions: ['Ganti Baterai Health 100%', 'Garansi 90 Hari'],
-    whatsappText: 'Halo SIL, baterai iPhone saya boros/drop. Mohon info harga ganti baterai.'
+    solutions: ['Ganti Baterai Health 100%', 'Garansi hingga 60 Hari'],
+    whatsappText: 'Halo BSS, baterai iPhone saya boros/drop. Mohon info harga ganti baterai.'
   },
   {
     id: 'mati-total',
@@ -34,7 +34,7 @@ const commonProblems: Problem[] = [
     title: 'Mati Total / Tidak Mau Nyala',
     description: 'iPhone tidak menyala sama sekali atau stuck di logo Apple',
     solutions: ['Diagnosa Logic Board', 'Repair IC Power/Charging', 'Recovery Data'],
-    whatsappText: 'Halo SIL, iPhone saya mati total tidak mau nyala. Mohon diagnosa.'
+    whatsappText: 'Halo BSS, iPhone saya mati total tidak mau nyala. Mohon diagnosa.'
   },
   {
     id: 'face-id',
@@ -42,7 +42,7 @@ const commonProblems: Problem[] = [
     title: 'Face ID Tidak Berfungsi',
     description: 'Face ID error atau muncul pesan "Face ID tidak tersedia"',
     solutions: ['Repair Face ID tanpa ganti modul', 'Kalibrasi sensor TrueDepth'],
-    whatsappText: 'Halo SIL, Face ID iPhone saya tidak berfungsi. Mohon info perbaikan.'
+    whatsappText: 'Halo BSS, Face ID iPhone saya tidak berfungsi. Mohon info perbaikan.'
   },
   {
     id: 'charging',
@@ -50,7 +50,7 @@ const commonProblems: Problem[] = [
     title: 'Tidak Bisa Charging',
     description: 'iPhone tidak mengisi daya atau charging lambat',
     solutions: ['Ganti Port Charging', 'Repair IC Charging (U2/Hydra)'],
-    whatsappText: 'Halo SIL, iPhone saya tidak bisa charging. Mohon diagnosa.'
+    whatsappText: 'Halo BSS, iPhone saya tidak bisa charging. Mohon diagnosa.'
   },
   {
     id: 'kamera',
@@ -58,7 +58,7 @@ const commonProblems: Problem[] = [
     title: 'Kamera Bermasalah',
     description: 'Kamera blur, hitam, atau tidak bisa fokus',
     solutions: ['Ganti Modul Kamera', 'Repair jalur kamera di board'],
-    whatsappText: 'Halo SIL, kamera iPhone saya bermasalah. Mohon info perbaikan.'
+    whatsappText: 'Halo BSS, kamera iPhone saya bermasalah. Mohon info perbaikan.'
   },
   {
     id: 'speaker',
@@ -66,7 +66,7 @@ const commonProblems: Problem[] = [
     title: 'Speaker / Mic Rusak',
     description: 'Tidak ada suara, suara kecil, atau mic tidak berfungsi',
     solutions: ['Ganti Speaker/Earpiece', 'Ganti Mic', 'Repair jalur audio'],
-    whatsappText: 'Halo SIL, speaker/mic iPhone saya rusak. Mohon info perbaikan.'
+    whatsappText: 'Halo BSS, speaker/mic iPhone saya rusak. Mohon info perbaikan.'
   },
   {
     id: 'kaca-belakang',
@@ -74,7 +74,7 @@ const commonProblems: Problem[] = [
     title: 'Kaca Belakang Pecah',
     description: 'Back glass retak atau pecah',
     solutions: ['Ganti Kaca Belakang dengan Laser', 'Tanpa bongkar mesin'],
-    whatsappText: 'Halo SIL, kaca belakang iPhone saya pecah. Mohon info harga ganti dengan laser.'
+    whatsappText: 'Halo BSS, kaca belakang iPhone saya pecah. Mohon info harga ganti dengan laser.'
   },
   {
     id: 'storage-penuh',
@@ -82,7 +82,7 @@ const commonProblems: Problem[] = [
     title: 'Storage Penuh / Upgrade',
     description: 'Kapasitas penuh atau ingin upgrade storage',
     solutions: ['Upgrade NAND 64GB ke 256GB/512GB', 'Tanpa kehilangan data'],
-    whatsappText: 'Halo SIL, saya ingin upgrade storage iPhone. Mohon info harga dan proses.'
+    whatsappText: 'Halo BSS, saya ingin upgrade storage iPhone. Mohon info harga dan proses.'
   },
 ]
 

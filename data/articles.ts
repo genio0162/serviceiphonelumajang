@@ -17,7 +17,7 @@ export const articles: Article[] = [
     category: 'layanan',
     keywords: ['service iphone lumajang', 'service apple lumajang', 'repair iphone lumajang'],
     excerpt: 'Pusat service iPhone terlengkap di Lumajang dengan teknisi bersertifikat dan sparepart original.',
-    content: `Service iPhone Lumajang (SIL) adalah pusat perbaikan Apple premium yang melayani seluruh wilayah Lumajang dan sekitarnya. Dengan pengalaman lebih dari 5 tahun dan telah menangani lebih dari 15.000 perangkat, kami menjadi pilihan utama masyarakat Lumajang untuk kebutuhan perbaikan iPhone.
+    content: `BSS.id Service iPhone Lumajang adalah pusat perbaikan Apple premium yang melayani seluruh wilayah Lumajang dan sekitarnya. Dengan pengalaman lebih dari 5 tahun dan telah menangani lebih dari 15.000 perangkat, kami menjadi pilihan utama masyarakat Lumajang untuk kebutuhan perbaikan iPhone.
 
 Keunggulan layanan kami meliputi teknisi bersertifikat yang memahami skematik Apple, penggunaan sparepart berkualitas dengan opsi original copotan dan premium, serta garansi service hingga 90 hari. Kami menggunakan peralatan standar ISO termasuk mesin microsolder, thermal camera, dan oscilloscope untuk diagnosa akurat.
 
@@ -47,7 +47,7 @@ Waktu pengerjaan ganti LCD hanya 30-60 menit dan bisa ditunggu. Garansi 30-90 ha
 
 Tanda-tanda baterai iPhone perlu diganti: health di bawah 80%, iPhone mati mendadak saat baterai masih ada, baterai cepat habis dalam hitungan jam, iPhone panas saat di-charge, atau baterai mengembung (kembung).
 
-Proses penggantian baterai sangat cepat, hanya 15-30 menit dan bisa ditunggu. Kami menggunakan adhesive strip original untuk pemasangan yang aman. Garansi 30 hari untuk kerusakan fungsi baterai (tidak termasuk kerusakan fisik akibat kelalaian pengguna).`
+Proses penggantian baterai sangat cepat, hanya 15-30 menit dan bisa ditunggu. Kami menggunakan adhesive strip original untuk pemasangan yang aman. Garansi 7 hari untuk kualitas Standart dan 60 hari untuk Premium, berlaku untuk kerusakan fungsi baterai (tidak termasuk kerusakan fisik akibat kelalaian pengguna).`
   },
   {
     id: 4,
@@ -108,7 +108,7 @@ Kami tidak hanya fokus pada perbaikan, tapi juga edukasi pelanggan mengenai cara
     category: 'layanan',
     keywords: ['teknisi iphone lumajang', 'tukang service iphone lumajang', 'ahli iphone lumajang'],
     excerpt: 'Teknisi iPhone profesional di Lumajang dengan pengalaman 5+ tahun dan sertifikasi.',
-    content: `Teknisi iPhone Lumajang di SIL adalah profesional berpengalaman dengan kemampuan repair hingga level microsolder. Dengan pengalaman lebih dari 5 tahun menangani ribuan kasus, kami mampu mendiagnosa dan memperbaiki berbagai kerusakan iPhone.
+    content: `Teknisi iPhone Lumajang di BSS.id adalah profesional berpengalaman dengan kemampuan repair hingga level microsolder. Dengan pengalaman lebih dari 5 tahun menangani ribuan kasus, kami mampu mendiagnosa dan memperbaiki berbagai kerusakan iPhone.
 
 Kompetensi teknisi kami meliputi: pemahaman mendalam tentang skematik iPhone dari generasi 6 hingga 16, kemampuan microsolder untuk repair IC dan komponen SMD, penguasaan alat diagnosa profesional, serta update pengetahuan berkala mengikuti perkembangan produk Apple terbaru.
 
@@ -121,7 +121,7 @@ Kami percaya transparansi adalah kunci kepercayaan pelanggan. Setiap proses perb
     category: 'layanan',
     keywords: ['toko service iphone lumajang', 'alamat service iphone lumajang', 'lokasi service iphone'],
     excerpt: 'Informasi lengkap toko service iPhone di Lumajang: alamat, jam buka, dan cara menghubungi.',
-    content: `Toko Service iPhone Lumajang (SIL) berlokasi di Jl. Kapten Suwandak No.106, Lumajang, Jawa Timur 67316. Lokasi kami strategis dan mudah diakses dari berbagai penjuru kota Lumajang.
+    content: `Toko BSS.id Service iPhone Lumajang berlokasi di Jl. Kapten Suwandak No.106, Lumajang, Jawa Timur 67316. Lokasi kami strategis dan mudah diakses dari berbagai penjuru kota Lumajang.
 
 Jam operasional: Senin-Sabtu pukul 09.00-20.30 WIB. Minggu tutup, namun konsultasi via WhatsApp tetap dilayani. Untuk kenyamanan Anda, disarankan membuat janji terlebih dahulu terutama untuk service yang membutuhkan waktu lama.
 
@@ -149,7 +149,7 @@ Waktu pengiriman rata-rata: Jember 1 hari, Probolinggo 1-2 hari, luar Jawa Timur
     category: 'kerusakan',
     keywords: ['iphone mati total lumajang', 'iphone tidak mau hidup', 'service iphone mati'],
     excerpt: 'Solusi iPhone mati total di Lumajang. Diagnosa mendalam untuk berbagai penyebab mati total.',
-    content: `iPhone mati total bisa disebabkan berbagai faktor mulai dari kerusakan ringan hingga berat. Di SIL Lumajang, kami memiliki kemampuan diagnosa mendalam untuk menemukan akar masalah dan memberikan solusi yang tepat.
+    content: `iPhone mati total bisa disebabkan berbagai faktor mulai dari kerusakan ringan hingga berat. Di BSS.id Lumajang, kami memiliki kemampuan diagnosa mendalam untuk menemukan akar masalah dan memberikan solusi yang tepat.
 
 Penyebab umum iPhone mati total: baterai rusak atau habis total, IC power rusak (tidak ada tegangan), jalur power terputus atau short, kerusakan CPU/NAND, atau water damage yang merusak komponen vital.
 
@@ -205,7 +205,7 @@ Solusi meliputi: force restart (tekan volume up, volume down, lalu tahan power),
 
 Langkah pertama saat iPhone kena air: JANGAN di-charge atau dinyalakan, keringkan bagian luar dengan kain, dan segera bawa ke service center. Memasukkan ke beras adalah MITOS dan tidak efektif.
 
-Proses penanganan water damage di SIL: pembongkaran unit, pembersihan korosi dengan ultrasonic cleaner dan IPA, pengeringan dengan mesin pengering khusus, pengecekan kerusakan komponen, dan perbaikan/penggantian komponen yang rusak.`
+Proses penanganan water damage di BSS.id: pembongkaran unit, pembersihan korosi dengan ultrasonic cleaner dan IPA, pengeringan dengan mesin pengering khusus, pengecekan kerusakan komponen, dan perbaikan/penggantian komponen yang rusak.`
   },
   {
     id: 16,
@@ -244,7 +244,7 @@ Solusi: jika kerusakan pada panel, perlu ganti LCD. Jika masalah pada konektor, 
 
 Penyebab green screen: kerusakan pada jalur data display (terutama jalur DDIC), masalah pada IC display, kegagalan panel OLED, atau bug software pada iOS tertentu.
 
-Di SIL Lumajang, kami menawarkan solusi repair green screen tanpa harus ganti LCD untuk kasus tertentu. Dengan teknik jumper jalur display, kami bisa memperbaiki jalur yang putus sehingga layar kembali normal. Ini jauh lebih hemat dibanding ganti LCD OLED yang harganya mahal.`
+Di BSS.id Lumajang, kami menawarkan solusi repair green screen tanpa harus ganti LCD untuk kasus tertentu. Dengan teknik jumper jalur display, kami bisa memperbaiki jalur yang putus sehingga layar kembali normal. Ini jauh lebih hemat dibanding ganti LCD OLED yang harganya mahal.`
   },
   {
     id: 19,
@@ -270,7 +270,7 @@ Solusi: bersihkan layar dan konektor, lepas screen protector untuk tes, atau gan
 
 Komponen Face ID meliputi: Dot Projector (memproyeksikan 30.000 titik infrared), Flood Illuminator (pencahayaan infrared), dan IR Camera (menangkap pola titik). Kerusakan pada salah satu komponen menyebabkan Face ID gagal.
 
-Di SIL, kami menawarkan repair Face ID tanpa harus ganti modul TrueDepth yang sangat mahal. Dengan teknik microsolder, kami bisa memindahkan chip enkripsi ke flex cable baru atau memperbaiki jalur yang rusak. Keberhasilan tergantung tingkat kerusakan komponen.`
+Di BSS.id, kami menawarkan repair Face ID tanpa harus ganti modul TrueDepth yang sangat mahal. Dengan teknik microsolder, kami bisa memindahkan chip enkripsi ke flex cable baru atau memperbaiki jalur yang rusak. Keberhasilan tergantung tingkat kerusakan komponen.`
   },
   {
     id: 21,
@@ -560,7 +560,7 @@ Penyebab IC Cas rusak: penggunaan charger non-original dengan tegangan tidak sta
 
 Jenis kerusakan logic board: short circuit (konsumsi arus berlebih), IC rusak (power, charging, audio, baseband), jalur putus, atau komponen terbakar akibat tegangan berlebih.
 
-Proses repair di SIL: diagnosa dengan power supply dan thermal camera untuk identifikasi masalah, analisis skematik untuk trace jalur, dan perbaikan dengan microsolder (penggantian IC, jumper jalur, atau reballing). Tingkat keberhasilan tergantung pada jenis dan tingkat kerusakan.`
+Proses repair di BSS.id: diagnosa dengan power supply dan thermal camera untuk identifikasi masalah, analisis skematik untuk trace jalur, dan perbaikan dengan microsolder (penggantian IC, jumper jalur, atau reballing). Tingkat keberhasilan tergantung pada jenis dan tingkat kerusakan.`
   },
   {
     id: 43,
@@ -638,7 +638,7 @@ Solusi: jika kerusakan pada flex cable, repair dengan penggantian flex (Touch ID
 
 Penyebab True Tone hilang: LCD diganti tanpa transfer data kalibrasi dari LCD lama, atau sensor ambient light tidak terpasang dengan benar.
 
-Solusi: transfer data True Tone dari LCD lama ke LCD baru menggunakan programmer khusus, atau kalibrasi ulang menggunakan alat dan software khusus. Di SIL, setiap penggantian LCD termasuk transfer/kalibrasi True Tone gratis untuk memastikan fitur ini tetap berfungsi.`
+Solusi: transfer data True Tone dari LCD lama ke LCD baru menggunakan programmer khusus, atau kalibrasi ulang menggunakan alat dan software khusus. Di BSS.id, setiap penggantian LCD termasuk transfer/kalibrasi True Tone gratis untuk memastikan fitur ini tetap berfungsi.`
   },
   {
     id: 49,

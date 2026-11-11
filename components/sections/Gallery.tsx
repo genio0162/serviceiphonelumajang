@@ -5,14 +5,14 @@ import Image from 'next/image'
 import RevealSection from '@/components/ui/RevealSection'
 
 const galleryImages = [
-  { src: '/gallery/1.jpg', alt: 'Peralatan mikrosoldering profesional' },
-  { src: '/gallery/2.jpg', alt: 'Workstation teknisi iPhone' },
-  { src: '/gallery/3.jpg', alt: 'Alat diagnosa iPhone' },
-  { src: '/gallery/4.jpg', alt: 'Mikroskop soldering presisi' },
-  { src: '/gallery/5.jpg', alt: 'Hot air station profesional' },
-  { src: '/gallery/6.jpg', alt: 'Peralatan repair logic board' },
-  { src: '/gallery/7.jpg', alt: 'Lab repair iPhone Lumajang' },
-  { src: '/gallery/8.jpg', alt: 'Tools teknisi berpengalaman' },
+  { src: '/gallery/1.jpg', alt: 'Tim BSS.id di toko Jl. Kapten Suwandak Lumajang' },
+  { src: '/gallery/2.jpg', alt: 'Peralatan diagnosa dan power supply di meja teknisi BSS' },
+  { src: '/gallery/3.jpg', alt: 'Teknisi BSS memeriksa iPhone di bawah mikroskop' },
+  { src: '/gallery/4.jpg', alt: 'Teknisi BSS memperbaiki mesin iPhone' },
+  { src: '/gallery/5.jpg', alt: 'Papan mesin iPhone di bawah mikroskop BSS' },
+  { src: '/gallery/6.jpg', alt: 'Meja layanan pelanggan toko BSS Lumajang' },
+  { src: '/gallery/7.jpg', alt: 'Pengerjaan papan iPhone di meja teknisi BSS' },
+  { src: '/gallery/8.jpg', alt: 'Ruang kerja teknisi iPhone BSS Lumajang' },
 ]
 
 export default function Gallery() {
@@ -50,7 +50,7 @@ export default function Gallery() {
               Workshop & Equipment
             </span>
             <h2 className="text-4xl md:text-6xl font-bold text-white mt-6 mb-4">
-              15+ Tahun Pengalaman
+              5+ Tahun Pengalaman
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto font-light">
               Didukung peralatan profesional kelas industri dan teknisi berpengalaman.
@@ -85,10 +85,10 @@ export default function Gallery() {
           <RevealSection delay={400}>
             <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
               {[
-                { value: '15+', label: 'Tahun Pengalaman', icon: 'fa-award' },
+                { value: '5+', label: 'Tahun Pengalaman', icon: 'fa-award' },
                 { value: '15K+', label: 'iPhone Diperbaiki', icon: 'fa-mobile-screen' },
                 { value: '98%', label: 'Tingkat Sukses', icon: 'fa-chart-line' },
-                { value: '90', label: 'Hari Garansi', icon: 'fa-shield-halved' },
+                { value: '60', label: 'Hari Garansi Maks.', icon: 'fa-shield-halved' },
               ].map((stat) => (
                 <div key={stat.label} className="text-center p-6 border border-white/10 rounded-2xl bg-white/5 backdrop-blur-sm">
                   <i className={`fas ${stat.icon} text-2xl text-white/50 mb-3`} />
