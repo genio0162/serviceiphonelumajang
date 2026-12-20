@@ -6,15 +6,16 @@
 export const SITE = 'https://serviceiphonelumajang.com'
 
 export const BISNIS = {
-  nama: 'BSS.id Service HP Lumajang',
+  nama: 'BSS.id - Service HP & Service iPhone Lumajang',
   merek: 'BSS.id',
   telepon: '+6282334522055',
   teleponTampil: '0823-3452-2055',
   wa: '6282334522055',
-  jalan: 'Jl. Kapten Suwandak No.106 (sebelah Indomaret Suwandak)',
+  jalan: 'Jl. Kapten Suwandak No.106, Jogotrunan',
+  patokan: 'barat Indomaret Suwandak',
   kota: 'Lumajang',
   provinsi: 'Jawa Timur',
-  kodePos: '67316',
+  kodePos: '67314',
   lat: -8.137968,
   lng: 113.224728,
   buka: '09:00',
@@ -38,7 +39,7 @@ export const localBusinessJsonLd = {
   '@type': 'LocalBusiness',
   '@id': `${SITE}/#business`,
   name: BISNIS.nama,
-  alternateName: ['BSS.id', 'BSS Lumajang', 'Business Smartphone Solution'],
+  alternateName: ['BSS.id', 'BSS.id Lumajang', 'BSS Lumajang', 'Business Smartphone Solution'],
   description:
     'BSS.id adalah tempat service HP di Lumajang untuk iPhone dan Android: ganti LCD, baterai, kaca belakang, port charger, kamera, hingga perbaikan mesin.',
   url: SITE,

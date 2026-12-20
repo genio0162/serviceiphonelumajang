@@ -11,7 +11,7 @@ export default function Kontak() {
             <p>
               <strong className="text-white">{BISNIS.nama}</strong>
               <br />
-              {BISNIS.jalan}
+              {BISNIS.jalan} ({BISNIS.patokan})
               <br />
               {BISNIS.kota}, {BISNIS.provinsi} {BISNIS.kodePos}
             </p>
