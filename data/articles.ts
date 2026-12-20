@@ -2,7 +2,9 @@ export interface Article {
   id: number
   slug: string
   title: string
-  category: 'layanan' | 'kerusakan' | 'model' | 'teknis'
+  category: 'layanan' | 'kerusakan' | 'model' | 'teknis' | 'wilayah' | 'harga'
+  /** Tanggal terbit, format YYYY-MM-DD. */
+  tanggal?: string
   keywords: string[]
   excerpt: string
   content: string
@@ -13,13 +15,13 @@ export const articles: Article[] = [
   {
     id: 1,
     slug: 'service-iphone-lumajang',
-    title: 'Service iPhone Lumajang - Pusat Perbaikan Apple #1 Terpercaya',
+    title: 'Service iPhone Lumajang - Ganti LCD, Baterai, Port, Backdoor di BSS.id',
     category: 'layanan',
     keywords: ['service iphone lumajang', 'service apple lumajang', 'repair iphone lumajang'],
-    excerpt: 'Pusat service iPhone terlengkap di Lumajang dengan teknisi bersertifikat dan sparepart original.',
-    content: `BSS.id Service iPhone Lumajang adalah pusat perbaikan Apple premium yang melayani seluruh wilayah Lumajang dan sekitarnya. Dengan pengalaman lebih dari 5 tahun dan telah menangani lebih dari 15.000 perangkat, kami menjadi pilihan utama masyarakat Lumajang untuk kebutuhan perbaikan iPhone.
+    excerpt: 'Service iPhone di Lumajang: ganti LCD, baterai, port charger, backdoor, sampai mati total. Buka Senin sampai Sabtu 09.00 sampai 20.30.',
+    content: `BSS.id Service iPhone Lumajang adalah pusat perbaikan Apple premium yang melayani seluruh wilayah Lumajang dan sekitarnya, dari kota sampai 21 kecamatan.
 
-Keunggulan layanan kami meliputi teknisi bersertifikat yang memahami skematik Apple, penggunaan sparepart berkualitas dengan opsi original copotan dan premium, serta garansi service hingga 90 hari. Kami menggunakan peralatan standar ISO termasuk mesin microsolder, thermal camera, dan oscilloscope untuk diagnosa akurat.
+Keunggulan layanan kami: teknisi yang memahami skematik iPhone, pilihan kualitas part Standart, Premium, dan OLED atau Original sesuai tipe, serta garansi tertulis di nota. Untuk kerusakan mesin, pengecekan dilakukan dengan mikroskop dan alat microsolder.
 
 Lokasi kami strategis di Jl. Kapten Suwandak No.106, mudah dijangkau dari seluruh penjuru Lumajang. Buka setiap hari Senin-Sabtu pukul 09.00-20.30 WIB. Konsultasi gratis via WhatsApp untuk estimasi biaya sebelum Anda datang ke toko.`
   },
@@ -30,24 +32,24 @@ Lokasi kami strategis di Jl. Kapten Suwandak No.106, mudah dijangkau dari seluru
     category: 'layanan',
     keywords: ['ganti lcd iphone lumajang', 'lcd iphone original lumajang', 'ganti layar iphone'],
     excerpt: 'Layanan ganti LCD iPhone dengan pilihan original copotan, OLED premium, dan Incell standard.',
-    content: `Layanan ganti LCD iPhone di Lumajang dengan berbagai pilihan kualitas sesuai budget Anda. Kami menyediakan LCD Original Copotan (100% asli Apple dari unit donor), OLED Premium (kualitas setara original dengan harga lebih terjangkau), dan Incell Standard untuk opsi ekonomis.
+    content: `Layanan ganti LCD iPhone di Lumajang dengan berbagai pilihan kualitas sesuai budget Anda. Kami menyediakan tiga kualitas: Standart untuk opsi paling hemat, Premium dengan warna dan presisi lebih baik, dan OLED untuk tipe yang sejak awal memakai panel OLED.
 
-Proses penggantian LCD dilakukan dengan hati-hati menggunakan alat khusus untuk menghindari kerusakan komponen lain. Setiap penggantian LCD termasuk kalibrasi True Tone gratis untuk memastikan warna layar tetap akurat seperti aslinya.
+Proses penggantian LCD dilakukan dengan hati-hati menggunakan alat khusus untuk menghindari kerusakan komponen lain. Untuk tipe yang mendukung, True Tone bisa dipindahkan dari layar lama; teknisi akan menjelaskannya sebelum pengerjaan.
 
-Waktu pengerjaan ganti LCD hanya 30-60 menit dan bisa ditunggu. Garansi 30-90 hari tergantung jenis LCD yang dipilih. Kami juga menerima service LCD bergaris, LCD bercak hitam, dan LCD tidak sentuh (ghost touch).`
+Waktu pengerjaan ganti LCD hanya 30-60 menit dan bisa ditunggu. Garansi 7 hari untuk Standart, 30 hari untuk Premium dan OLED. Kami juga menerima service LCD bergaris, LCD bercak hitam, dan LCD tidak sentuh (ghost touch).`
   },
   {
     id: 3,
     slug: 'ganti-baterai-iphone-lumajang',
-    title: 'Ganti Baterai iPhone Lumajang - Health 100% Bergaransi',
+    title: 'Ganti Baterai iPhone Lumajang - Standart dan Premium Bergaransi',
     category: 'layanan',
     keywords: ['ganti baterai iphone lumajang', 'baterai iphone health 100', 'service baterai iphone'],
-    excerpt: 'Ganti baterai iPhone dengan kapasitas health 100% dan garansi. Pengerjaan cepat 15-30 menit.',
-    content: `Layanan ganti baterai iPhone di Lumajang dengan jaminan battery health 100% setelah penggantian. Baterai yang kami gunakan adalah baterai berkualitas tinggi dengan kapasitas sesuai standar Apple.
+    excerpt: 'Ganti baterai iPhone kualitas Standart dan Premium bergaransi. Pengerjaan sekitar 45 menit sampai 1,5 jam, bisa ditunggu.',
+    content: `Layanan ganti baterai iPhone di Lumajang dengan pilihan Standart dan Premium, dan untuk beberapa tipe tersedia Original. Harga dan masa garansi ditulis di nota sebelum pengerjaan.
 
 Tanda-tanda baterai iPhone perlu diganti: health di bawah 80%, iPhone mati mendadak saat baterai masih ada, baterai cepat habis dalam hitungan jam, iPhone panas saat di-charge, atau baterai mengembung (kembung).
 
-Proses penggantian baterai sangat cepat, hanya 15-30 menit dan bisa ditunggu. Kami menggunakan adhesive strip original untuk pemasangan yang aman. Garansi 7 hari untuk kualitas Standart dan 60 hari untuk Premium, berlaku untuk kerusakan fungsi baterai (tidak termasuk kerusakan fisik akibat kelalaian pengguna).`
+Proses penggantian baterai sekitar 45 menit sampai 1,5 jam dan bisa ditunggu. Baterai dipasang dengan perekat baru. Garansi 7 hari untuk kualitas Standart dan 60 hari untuk Premium, berlaku untuk kerusakan fungsi baterai (tidak termasuk kerusakan fisik akibat kelalaian pengguna).`
   },
   {
     id: 4,
@@ -376,7 +378,7 @@ Solusi: repair Audio IC dengan teknik jumper dan reballing. Proses memerlukan sk
 
 Masalah umum iPhone 8 series: kaca belakang pecah, baterai yang sudah aus, masalah pada wireless charging coil, dan Touch ID yang rusak akibat penggantian layar tidak benar.
 
-Layanan kami untuk iPhone 8: ganti kaca belakang dengan mesin laser (tanpa bongkar mesin), ganti LCD original atau premium, ganti baterai health 100%, repair wireless charging, dan kalibrasi True Tone setelah ganti LCD.`
+Layanan kami untuk iPhone 8: ganti kaca belakang dengan mesin laser (tanpa bongkar mesin), ganti LCD original atau premium, ganti baterai Standart atau Premium, repair wireless charging, dan kalibrasi True Tone setelah ganti LCD.`
   },
   {
     id: 29,
@@ -402,7 +404,7 @@ Layanan untuk iPhone X: ganti OLED premium dengan kualitas setara original, repa
 
 Masalah umum iPhone XR: LCD pecah atau bergaris, baterai yang sudah aus (meski kapasitasnya cukup besar), dan masalah pada Face ID setelah jatuh atau terkena air.
 
-Layanan untuk iPhone XR: ganti LCD original copotan atau premium (bukan Incell untuk hasil terbaik), ganti baterai health 100%, repair Face ID, dan ganti housing/frame jika bengkok atau rusak.`
+Layanan untuk iPhone XR: ganti LCD original copotan atau premium (bukan Incell untuk hasil terbaik), ganti baterai Standart atau Premium, repair Face ID, dan ganti housing/frame jika bengkok atau rusak.`
   },
   {
     id: 31,
@@ -415,7 +417,7 @@ Layanan untuk iPhone XR: ganti LCD original copotan atau premium (bukan Incell u
 
 Masalah umum iPhone XS series: charging issue setelah update iOS tertentu, OLED dengan gejala burn-in atau green tint, Face ID bermasalah, dan baterai yang sudah degradasi.
 
-Layanan: ganti OLED premium dengan True Tone copy, ganti baterai health 100%, repair Face ID, dan repair charging problem (bisa IC atau jalur di logic board).`
+Layanan: ganti OLED premium dengan True Tone copy, ganti baterai Standart atau Premium, repair Face ID, dan repair charging problem (bisa IC atau jalur di logic board).`
   },
   {
     id: 32,
@@ -428,7 +430,7 @@ Layanan: ganti OLED premium dengan True Tone copy, ganti baterai health 100%, re
 
 Masalah umum iPhone 11: LCD pecah karena frame aluminium kurang protektif, masalah pada kamera (blur atau hitam), baterai yang mulai aus setelah 2-3 tahun penggunaan.
 
-Layanan untuk iPhone 11: ganti LCD original atau Incell (lebih ekonomis), ganti kamera depan/belakang, ganti baterai health 100%, dan repair Face ID. Kami juga melayani ganti housing jika frame bengkok atau rusak parah.`
+Layanan untuk iPhone 11: ganti LCD original atau Incell (lebih ekonomis), ganti kamera depan/belakang, ganti baterai Standart atau Premium, dan repair Face ID. Kami juga melayani ganti housing jika frame bengkok atau rusak parah.`
   },
   {
     id: 33,
@@ -441,7 +443,7 @@ Layanan untuk iPhone 11: ganti LCD original atau Incell (lebih ekonomis), ganti 
 
 Masalah umum iPhone 11 Pro series: OLED dengan burn-in atau green tint setelah iOS update, masalah pada salah satu atau semua lensa kamera, baterai yang sudah degradasi, dan kaca belakang yang mudah pecah.
 
-Layanan: ganti OLED premium dengan True Tone dan HDR support, ganti modul kamera (tersedia per lensa atau satu set), ganti baterai health 100%, dan ganti kaca belakang dengan laser.`
+Layanan: ganti OLED premium dengan True Tone dan HDR support, ganti modul kamera (tersedia per lensa atau satu set), ganti baterai Standart atau Premium, dan ganti kaca belakang dengan laser.`
   },
   {
     id: 34,
@@ -480,7 +482,7 @@ Layanan: repair LiDAR module, repair logic board sandwich separation, ganti OLED
 
 Masalah umum iPhone 13: Face ID tidak berfungsi setelah ganti LCD di tempat lain (karena chip Face ID dipindah), masalah green screen pada model Pro, dan baterai yang mulai aus.
 
-Layanan: ganti OLED dengan transfer chip Face ID (agar Face ID tetap berfungsi), repair green screen tanpa ganti LCD, ganti baterai health 100%, dan repair berbagai masalah logic board.`
+Layanan: ganti OLED dengan transfer chip Face ID (agar Face ID tetap berfungsi), repair green screen tanpa ganti LCD, ganti baterai Standart atau Premium, dan repair berbagai masalah logic board.`
   },
   {
     id: 37,
@@ -506,7 +508,7 @@ Spesialisasi kami: repair green screen dengan teknik jumper tanpa ganti LCD (hem
 
 Masalah iPhone 14: baterai yang health-nya turun lebih cepat dari ekspektasi, masalah pada Emergency SOS satellite (di area tertentu), dan layar yang pecah saat jatuh.
 
-Layanan: ganti OLED original atau premium, ganti baterai health 100%, ganti kaca belakang (lebih mudah dari generasi sebelumnya), dan repair berbagai masalah logic board.`
+Layanan: ganti OLED original atau premium, ganti baterai Standart atau Premium, ganti kaca belakang (lebih mudah dari generasi sebelumnya), dan repair berbagai masalah logic board.`
   },
   {
     id: 39,
@@ -638,7 +640,7 @@ Solusi: jika kerusakan pada flex cable, repair dengan penggantian flex (Touch ID
 
 Penyebab True Tone hilang: LCD diganti tanpa transfer data kalibrasi dari LCD lama, atau sensor ambient light tidak terpasang dengan benar.
 
-Solusi: transfer data True Tone dari LCD lama ke LCD baru menggunakan programmer khusus, atau kalibrasi ulang menggunakan alat dan software khusus. Di BSS.id, setiap penggantian LCD termasuk transfer/kalibrasi True Tone gratis untuk memastikan fitur ini tetap berfungsi.`
+Solusi: transfer data True Tone dari LCD lama ke LCD baru menggunakan programmer khusus, atau kalibrasi ulang menggunakan alat dan software khusus. Di BSS.id, teknisi mengecek apakah True Tone bisa dipindahkan untuk tipe kamu dan menjelaskannya sebelum pengerjaan.`
   },
   {
     id: 49,
@@ -665,6 +667,1177 @@ Layanan MacBook: ganti keyboard (termasuk tipe butterfly yang sulit), upgrade SS
 Masalah umum iPad: layar pecah (LCD atau hanya kaca), baterai yang sudah aus dan cepat habis, charging port rusak, dan masalah logic board (mati total, restart sendiri).
 
 Layanan iPad: ganti LCD/digitizer dengan proses pemanasan dan pembongkaran hati-hati, ganti baterai (perlu melepas layar terlebih dahulu), ganti charging port, dan repair logic board. Tersedia untuk berbagai model iPad dari iPad Mini hingga iPad Pro.`
+  },
+  // === KATEGORI: HARGA, MODEL BARU, DAN WILAYAH (20 Des 2026) ===
+  {
+    id: 51,
+    slug: 'harga-service-iphone-lumajang-desember-2026',
+    title: 'Harga Terbaru Service iPhone Lumajang Desember 2026: LCD, Baterai, Port, Backdoor',
+    category: 'harga',
+    tanggal: '2026-12-20',
+    keywords: ['harga service iphone lumajang', 'harga ganti lcd iphone lumajang', 'harga ganti baterai iphone lumajang', 'harga ganti backdoor iphone lumajang', 'harga port charger iphone lumajang'],
+    excerpt: 'Daftar harga terbaru BSS.id Lumajang per 20 Desember 2026 untuk ganti LCD, baterai, port charger, dan backdoor iPhone X sampai 16 Pro Max.',
+    content: `Lumajang, 20 Desember 2026. BSS.id, tempat servis HP dan iPhone di Jl. Kapten Suwandak No.106 Lumajang, merilis daftar harga terbaru untuk empat servis iPhone yang paling sering dicari: ganti LCD, ganti baterai, ganti flexible port charger, dan ganti backdoor. Semua harga diambil dari pricelist toko dan sudah termasuk pemasangan.
+
+## Harga ganti LCD iPhone
+
+Standart bergaransi 7 hari, Premium dan OLED bergaransi 30 hari.
+
+- **iPhone X:** Standart Rp525.000, Premium Rp675.000, OLED Rp975.000.
+- **iPhone XR:** Standart Rp525.000, Premium Rp675.000, OLED Rp1.150.000.
+- **iPhone XS:** Standart Rp475.000, Premium Rp625.000, OLED Rp825.000.
+- **iPhone XS Max:** Standart Rp725.000, Premium Rp875.000, OLED Rp1.300.000.
+- **iPhone 11:** Standart Rp475.000, Premium Rp625.000, OLED Rp925.000.
+- **iPhone 11 Pro:** Standart Rp650.000, Premium Rp790.000, OLED Rp1.100.000.
+- **iPhone 11 Pro Max:** Standart Rp775.000, Premium Rp950.000, OLED Rp1.425.000.
+- **iPhone 12:** Standart Rp685.000, Premium Rp950.000, OLED Rp1.450.000.
+- **iPhone 12 mini:** Standart Rp725.000, Premium Rp925.000, OLED Rp1.350.000.
+- **iPhone 12 Pro:** Standart Rp715.000, Premium Rp925.000, OLED Rp1.425.000.
+- **iPhone 12 Pro Max:** Standart Rp725.000, Premium Rp985.000, OLED Rp1.550.000.
+- **iPhone 13:** Standart Rp775.000, Premium Rp1.050.000, OLED Rp1.550.000.
+- **iPhone 13 mini:** Standart Rp625.000, Premium Rp875.000, OLED Rp1.175.000.
+- **iPhone 13 Pro:** Standart Rp925.000, Premium Rp1.150.000, OLED Rp1.675.000.
+- **iPhone 13 Pro Max:** Standart Rp875.000, Premium Rp1.250.000, OLED Rp2.250.000.
+- **iPhone 14:** Standart Rp785.000, Premium Rp985.000, OLED Rp1.350.000.
+- **iPhone 14 Plus:** Standart Rp875.000, Premium Rp985.000, OLED Rp1.550.000.
+- **iPhone 14 Pro:** Standart Rp975.000, Premium Rp1.250.000, OLED Rp2.150.000.
+- **iPhone 14 Pro Max:** Standart Rp1.150.000, Premium Rp1.350.000, OLED Rp2.350.000.
+- **iPhone 15:** Standart Rp1.150.000, Premium Rp1.425.000, OLED Rp2.450.000.
+- **iPhone 15 Pro:** Standart Rp1.150.000, Premium Rp1.450.000, OLED Rp2.550.000.
+- **iPhone 15 Pro Max:** Standart Rp1.250.000, Premium Rp1.750.000, OLED Rp2.550.000.
+- **iPhone 16:** Standart Rp1.475.000, Premium Rp1.975.000.
+- **iPhone 16 Plus:** Standart Rp1.525.000, Premium Rp1.875.000, OLED Rp2.350.000.
+- **iPhone 16 Pro Max:** Standart Rp2.750.000, Premium Rp5.250.000, OLED Rp7.250.000.
+
+## Harga ganti baterai iPhone
+
+Standart bergaransi 7 hari. Premium dan Original bergaransi lebih panjang; masa garansinya ditulis di nota. Pengerjaan sekitar 45 menit sampai 1,5 jam.
+
+- **iPhone X:** Standart Rp325.000, Premium Rp385.000.
+- **iPhone XR:** Standart Rp350.000, Premium Rp450.000.
+- **iPhone XS:** Standart Rp370.000, Premium Rp420.000.
+- **iPhone XS Max:** Standart Rp450.000, Premium Rp575.000.
+- **iPhone 11:** Standart Rp410.000, Premium Rp575.000, Original Rp850.000.
+- **iPhone 11 Pro:** Standart Rp440.000, Premium Rp585.000, Original Rp750.000.
+- **iPhone 11 Pro Max:** Standart Rp550.000, Premium Rp675.000.
+- **iPhone 12:** Standart Rp395.000, Premium Rp550.000.
+- **iPhone 12 mini:** Standart Rp375.000, Premium Rp475.000.
+- **iPhone 12 Pro:** Standart Rp395.000, Premium Rp470.000.
+- **iPhone 12 Pro Max:** Standart Rp525.000, Premium Rp725.000.
+- **iPhone 13:** Standart Rp425.000, Premium Rp550.000.
+- **iPhone 13 mini:** Standart Rp425.000, Premium Rp550.000.
+- **iPhone 13 Pro:** Standart Rp430.000, Premium Rp575.000.
+- **iPhone 13 Pro Max:** Standart Rp625.000, Premium Rp825.000.
+- **iPhone 14:** Standart Rp425.000, Premium Rp625.000.
+- **iPhone 14 Plus:** Standart Rp400.000, Premium Rp450.000.
+- **iPhone 14 Pro:** Standart Rp550.000, Premium Rp725.000.
+- **iPhone 14 Pro Max:** Standart Rp650.000, Premium Rp825.000.
+- **iPhone 15:** Standart Rp550.000, Premium Rp725.000, Original Rp1.100.000.
+- **iPhone 15 Plus:** Standart Rp480.000, Premium Rp530.000.
+- **iPhone 15 Pro:** Standart Rp550.000, Premium Rp750.000, Original Rp1.100.000.
+- **iPhone 15 Pro Max:** Standart Rp650.000, Premium Rp850.000, Original Rp1.200.000.
+- **iPhone 16 Plus:** Standart Rp1.200.000, Premium Rp1.250.000.
+- **iPhone 16 Pro:** Standart Rp830.000, Premium Rp880.000.
+- **iPhone 16 Pro Max:** Standart Rp1.200.000, Premium Rp1.250.000.
+
+## Harga ganti flexible port charger iPhone
+
+Untuk keluhan cas tidak masuk, harus digoyang, atau putus-sambung. Standart bergaransi 7 hari, Premium dan Original 30 hari.
+
+- **iPhone X:** Standart Rp275.000, Premium Rp425.000.
+- **iPhone XR:** Standart Rp285.000, Premium Rp395.000.
+- **iPhone 11:** Standart Rp425.000, Original Rp625.000.
+- **iPhone 11 Pro:** Standart Rp775.000, Original Rp975.000.
+- **iPhone 11 Pro Max:** Standart Rp575.000, Original Rp725.000.
+- **iPhone 12 Pro Max:** Standart Rp525.000, Original Rp850.000.
+- **iPhone 13 Pro:** Standart Rp675.000, Original Rp850.000.
+- **iPhone 13 Pro Max:** Standart Rp825.000, Original Rp1.150.000.
+
+## Harga ganti backdoor (kaca belakang) iPhone
+
+Standart bergaransi lem 7 hari, Premium 30 hari, Original 60 hari.
+
+- **iPhone X:** Standart Rp250.000, Premium Rp385.000, Original Rp650.000.
+- **iPhone 11:** Standart Rp285.000, Premium Rp425.000, Original Rp575.000.
+- **iPhone 11 Pro:** Standart Rp350.000, Premium Rp475.000, Original Rp625.000.
+- **iPhone 11 Pro Max:** Standart Rp375.000, Premium Rp575.000, Original Rp775.000.
+- **iPhone 12:** Standart Rp375.000, Premium Rp525.000, Original Rp675.000.
+- **iPhone 12 Pro:** Standart Rp375.000, Premium Rp525.000, Original Rp750.000.
+- **iPhone 12 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp725.000.
+- **iPhone 13:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 13 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 13 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 14:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 14 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 15:** Standart Rp425.000, Premium Rp625.000.
+
+## Tipe yang belum ada di daftar
+
+Untuk tipe lain, termasuk iPhone 16 Pro dan seri 17, harga disampaikan setelah teknisi mengecek dan memastikan stok part. Harga bisa berubah mengikuti harga part, jadi kirim tipe iPhone lewat WhatsApp untuk konfirmasi sebelum datang.
+
+## Tentang BSS.id
+
+BSS.id ada di Jl. Kapten Suwandak No.106, Lumajang, barat Indomaret Suwandak, dan buka Senin sampai Sabtu pukul 09.00 sampai 20.30 WIB. Selain empat servis di atas, BSS.id juga menerima iPhone mati total, restart sendiri, kena air, kamera, dan speaker. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939). Warga luar kota bisa melihat [daftar kecamatan yang dilayani](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 52,
+    slug: 'harga-ganti-lcd-iphone-13-lumajang',
+    title: 'Harga Ganti LCD iPhone 13 Series Lumajang Terbaru',
+    category: 'model',
+    tanggal: '2026-12-20',
+    keywords: ['ganti lcd iphone 13 series lumajang', 'harga lcd iphone 13 series', 'ganti layar iphone 13 series lumajang'],
+    excerpt: 'Harga ganti LCD iPhone 13 Series di BSS.id Lumajang: 13 mulai Rp775.000, 13 mini mulai Rp625.000. Pilihan Standart, Premium, OLED.',
+    content: `iPhone 13, 13 mini, 13 Pro, dan 13 Pro Max masih banyak dipakai di Lumajang, dan layar retak termasuk kerusakan yang sering dialami seri ini.
+
+## Harga ganti LCD iPhone 13 Series di BSS.id
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang dan lem:
+
+- **iPhone 13:** Standart Rp775.000, Premium Rp1.050.000, OLED Rp1.550.000.
+- **iPhone 13 mini:** Standart Rp625.000, Premium Rp875.000, OLED Rp1.175.000.
+- **iPhone 13 Pro:** Standart Rp925.000, Premium Rp1.150.000, OLED Rp1.675.000.
+- **iPhone 13 Pro Max:** Standart Rp875.000, Premium Rp1.250.000, OLED Rp2.250.000.
+
+Standart bergaransi 7 hari dan cocok untuk yang ingin hemat. Premium memberi warna dan presisi lebih baik dengan garansi 30 hari. OLED memberi tampilan paling dekat dengan bawaan, juga bergaransi 30 hari.
+
+## Tanda LCD perlu diganti
+
+Layar retak, muncul garis, bercak hitam atau hijau, berkedip, sentuhan tidak merespons atau bergerak sendiri. Kalau gambar masih tampil tapi sentuhan bermasalah, teknisi akan mengecek dulu apakah masalahnya di layar atau di mesin.
+
+## Proses dan lama pengerjaan
+
+Ganti LCD umumnya bisa ditunggu bila part tersedia. Setelah pemasangan, sentuhan, Face ID, dan kamera depan diuji di depan kamu. Untuk tipe yang mendukung, teknisi akan menjelaskan soal True Tone sebelum pengerjaan.
+
+Harga semua tipe ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). BSS.id ada di Jl. Kapten Suwandak No.106, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. [Buka di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 53,
+    slug: 'harga-ganti-lcd-iphone-14-lumajang',
+    title: 'Harga Ganti LCD iPhone 14 Series Lumajang Terbaru',
+    category: 'model',
+    tanggal: '2026-12-20',
+    keywords: ['ganti lcd iphone 14 series lumajang', 'harga lcd iphone 14 series', 'ganti layar iphone 14 series lumajang'],
+    excerpt: 'Harga ganti LCD iPhone 14 Series di BSS.id Lumajang: 14 mulai Rp785.000, 14 Plus mulai Rp875.000. Pilihan Standart, Premium, OLED.',
+    content: `Seri iPhone 14 memakai layar OLED di semua tipenya, termasuk 14 dan 14 Plus. Di BSS.id kamu bisa memilih kualitas Standart, Premium, atau OLED sesuai anggaran.
+
+## Harga ganti LCD iPhone 14 Series di BSS.id
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang dan lem:
+
+- **iPhone 14:** Standart Rp785.000, Premium Rp985.000, OLED Rp1.350.000.
+- **iPhone 14 Plus:** Standart Rp875.000, Premium Rp985.000, OLED Rp1.550.000.
+- **iPhone 14 Pro:** Standart Rp975.000, Premium Rp1.250.000, OLED Rp2.150.000.
+- **iPhone 14 Pro Max:** Standart Rp1.150.000, Premium Rp1.350.000, OLED Rp2.350.000.
+
+Standart bergaransi 7 hari dan cocok untuk yang ingin hemat. Premium memberi warna dan presisi lebih baik dengan garansi 30 hari. OLED memberi tampilan paling dekat dengan bawaan, juga bergaransi 30 hari.
+
+## Tanda LCD perlu diganti
+
+Layar retak, muncul garis, bercak hitam atau hijau, berkedip, sentuhan tidak merespons atau bergerak sendiri. Kalau gambar masih tampil tapi sentuhan bermasalah, teknisi akan mengecek dulu apakah masalahnya di layar atau di mesin.
+
+## Proses dan lama pengerjaan
+
+Ganti LCD umumnya bisa ditunggu bila part tersedia. Setelah pemasangan, sentuhan, Face ID, dan kamera depan diuji di depan kamu. Untuk tipe yang mendukung, teknisi akan menjelaskan soal True Tone sebelum pengerjaan.
+
+Harga semua tipe ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). BSS.id ada di Jl. Kapten Suwandak No.106, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. [Buka di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 54,
+    slug: 'harga-ganti-lcd-iphone-15-lumajang',
+    title: 'Harga Ganti LCD iPhone 15 Series Lumajang Terbaru',
+    category: 'model',
+    tanggal: '2026-12-20',
+    keywords: ['ganti lcd iphone 15 series lumajang', 'harga lcd iphone 15 series', 'ganti layar iphone 15 series lumajang'],
+    excerpt: 'Harga ganti LCD iPhone 15 Series di BSS.id Lumajang: 15 mulai Rp1.150.000, 15 Pro mulai Rp1.150.000. Pilihan Standart, Premium, OLED.',
+    content: `iPhone 15 masih tergolong baru, jadi banyak pemiliknya ingin layar pengganti yang tampilannya dekat dengan bawaan. Berikut pilihan dan harganya di BSS.id.
+
+## Harga ganti LCD iPhone 15 Series di BSS.id
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang dan lem:
+
+- **iPhone 15:** Standart Rp1.150.000, Premium Rp1.425.000, OLED Rp2.450.000.
+- **iPhone 15 Pro:** Standart Rp1.150.000, Premium Rp1.450.000, OLED Rp2.550.000.
+- **iPhone 15 Pro Max:** Standart Rp1.250.000, Premium Rp1.750.000, OLED Rp2.550.000.
+
+Standart bergaransi 7 hari dan cocok untuk yang ingin hemat. Premium memberi warna dan presisi lebih baik dengan garansi 30 hari. OLED memberi tampilan paling dekat dengan bawaan, juga bergaransi 30 hari.
+
+## Tanda LCD perlu diganti
+
+Layar retak, muncul garis, bercak hitam atau hijau, berkedip, sentuhan tidak merespons atau bergerak sendiri. Kalau gambar masih tampil tapi sentuhan bermasalah, teknisi akan mengecek dulu apakah masalahnya di layar atau di mesin.
+
+## Proses dan lama pengerjaan
+
+Ganti LCD umumnya bisa ditunggu bila part tersedia. Setelah pemasangan, sentuhan, Face ID, dan kamera depan diuji di depan kamu. Untuk tipe yang mendukung, teknisi akan menjelaskan soal True Tone sebelum pengerjaan.
+
+Harga semua tipe ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). BSS.id ada di Jl. Kapten Suwandak No.106, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. [Buka di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 55,
+    slug: 'harga-ganti-lcd-iphone-16-lumajang',
+    title: 'Harga Ganti LCD iPhone 16 Series Lumajang Terbaru',
+    category: 'model',
+    tanggal: '2026-12-20',
+    keywords: ['ganti lcd iphone 16 series lumajang', 'harga lcd iphone 16 series', 'ganti layar iphone 16 series lumajang'],
+    excerpt: 'Harga ganti LCD iPhone 16 Series di BSS.id Lumajang: 16 mulai Rp1.475.000, 16 Plus mulai Rp1.525.000. Pilihan Standart, Premium, OLED.',
+    content: `Untuk iPhone 16, 16 Plus, dan 16 Pro Max, BSS.id sudah punya harga ganti LCD. Untuk iPhone 16 Pro, harga disampaikan setelah teknisi memastikan stok part.
+
+## Harga ganti LCD iPhone 16 Series di BSS.id
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang dan lem:
+
+- **iPhone 16:** Standart Rp1.475.000, Premium Rp1.975.000.
+- **iPhone 16 Plus:** Standart Rp1.525.000, Premium Rp1.875.000, OLED Rp2.350.000.
+- **iPhone 16 Pro Max:** Standart Rp2.750.000, Premium Rp5.250.000, OLED Rp7.250.000.
+
+Standart bergaransi 7 hari dan cocok untuk yang ingin hemat. Premium memberi warna dan presisi lebih baik dengan garansi 30 hari. OLED memberi tampilan paling dekat dengan bawaan, juga bergaransi 30 hari.
+
+## Tanda LCD perlu diganti
+
+Layar retak, muncul garis, bercak hitam atau hijau, berkedip, sentuhan tidak merespons atau bergerak sendiri. Kalau gambar masih tampil tapi sentuhan bermasalah, teknisi akan mengecek dulu apakah masalahnya di layar atau di mesin.
+
+## Proses dan lama pengerjaan
+
+Ganti LCD umumnya bisa ditunggu bila part tersedia. Setelah pemasangan, sentuhan, Face ID, dan kamera depan diuji di depan kamu. Untuk tipe yang mendukung, teknisi akan menjelaskan soal True Tone sebelum pengerjaan.
+
+Harga semua tipe ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). BSS.id ada di Jl. Kapten Suwandak No.106, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. [Buka di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 56,
+    slug: 'harga-ganti-baterai-iphone-11-12-lumajang',
+    title: 'Harga Ganti Baterai iPhone 11 dan 12 Lumajang Terbaru',
+    category: 'model',
+    tanggal: '2026-12-20',
+    keywords: ['ganti baterai iphone 11 dan 12 lumajang', 'harga baterai iphone 11 dan 12', 'baterai iphone 11 dan 12 drop'],
+    excerpt: 'Harga ganti baterai iPhone 11 dan 12 di BSS.id Lumajang, kualitas Standart dan Premium, bisa ditunggu sekitar 45 menit sampai 1,5 jam.',
+    content: `iPhone 11 dan 12 sudah berumur beberapa tahun, jadi banyak yang kesehatan baterainya sudah di bawah 80%. Ganti baterai membuat iPhone lama kembali awet dipakai seharian.
+
+## Harga ganti baterai iPhone 11 dan 12 di BSS.id
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **iPhone 11:** Standart Rp410.000, Premium Rp575.000, Original Rp850.000.
+- **iPhone 11 Pro:** Standart Rp440.000, Premium Rp585.000, Original Rp750.000.
+- **iPhone 11 Pro Max:** Standart Rp550.000, Premium Rp675.000.
+- **iPhone 12:** Standart Rp395.000, Premium Rp550.000.
+- **iPhone 12 mini:** Standart Rp375.000, Premium Rp475.000.
+- **iPhone 12 Pro:** Standart Rp395.000, Premium Rp470.000.
+- **iPhone 12 Pro Max:** Standart Rp525.000, Premium Rp725.000.
+
+Standart bergaransi 7 hari. Premium dan Original bergaransi lebih panjang, dan masa garansinya ditulis di nota.
+
+## Kapan baterai perlu diganti?
+
+Cek di Pengaturan, Baterai, Kesehatan Baterai. Kalau kapasitas maksimum di bawah 80%, iPhone mati sendiri padahal persentase masih ada, cepat habis, atau baterai menggembung sampai layar terangkat, sebaiknya segera diganti.
+
+## Lama pengerjaan
+
+Ganti baterai sekitar 45 menit sampai 1,5 jam dan bisa ditunggu di toko. Teknisi juga mengecek arus pengisian supaya masalahnya memang di baterai, bukan di IC pengisian.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 57,
+    slug: 'harga-ganti-baterai-iphone-16-lumajang',
+    title: 'Harga Ganti Baterai iPhone 16 Lumajang Terbaru',
+    category: 'model',
+    tanggal: '2026-12-20',
+    keywords: ['ganti baterai iphone 16 lumajang', 'harga baterai iphone 16', 'baterai iphone 16 drop'],
+    excerpt: 'Harga ganti baterai iPhone 16 di BSS.id Lumajang, kualitas Standart dan Premium, bisa ditunggu sekitar 45 menit sampai 1,5 jam.',
+    content: `Baterai iPhone 16 Plus, 16 Pro, dan 16 Pro Max sudah tersedia di BSS.id. Untuk iPhone 16 reguler, harga disampaikan setelah teknisi memastikan stok part.
+
+## Harga ganti baterai iPhone 16 di BSS.id
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **iPhone 16 Plus:** Standart Rp1.200.000, Premium Rp1.250.000.
+- **iPhone 16 Pro:** Standart Rp830.000, Premium Rp880.000.
+- **iPhone 16 Pro Max:** Standart Rp1.200.000, Premium Rp1.250.000.
+
+Standart bergaransi 7 hari. Premium dan Original bergaransi lebih panjang, dan masa garansinya ditulis di nota.
+
+## Kapan baterai perlu diganti?
+
+Cek di Pengaturan, Baterai, Kesehatan Baterai. Kalau kapasitas maksimum di bawah 80%, iPhone mati sendiri padahal persentase masih ada, cepat habis, atau baterai menggembung sampai layar terangkat, sebaiknya segera diganti.
+
+## Lama pengerjaan
+
+Ganti baterai sekitar 45 menit sampai 1,5 jam dan bisa ditunggu di toko. Teknisi juga mengecek arus pengisian supaya masalahnya memang di baterai, bukan di IC pengisian.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 58,
+    slug: 'ganti-backdoor-iphone-lumajang',
+    title: 'Ganti Backdoor iPhone Lumajang: Harga Kaca Belakang Terbaru',
+    category: 'layanan',
+    tanggal: '2026-12-20',
+    keywords: ['ganti backdoor iphone lumajang', 'ganti kaca belakang iphone lumajang', 'harga backdoor iphone'],
+    excerpt: 'Harga ganti backdoor atau kaca belakang iPhone di BSS.id Lumajang, pilihan Standart, Premium, dan Original.',
+    content: `Kaca belakang iPhone yang retak bukan cuma soal tampilan. Retakan bisa melebar, serpihannya melukai tangan, dan celahnya membuka jalan untuk debu dan air. BSS.id menyediakan ganti backdoor dengan tiga pilihan kualitas.
+
+## Harga ganti backdoor iPhone
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **iPhone X:** Standart Rp250.000, Premium Rp385.000, Original Rp650.000.
+- **iPhone 11:** Standart Rp285.000, Premium Rp425.000, Original Rp575.000.
+- **iPhone 11 Pro:** Standart Rp350.000, Premium Rp475.000, Original Rp625.000.
+- **iPhone 11 Pro Max:** Standart Rp375.000, Premium Rp575.000, Original Rp775.000.
+- **iPhone 12:** Standart Rp375.000, Premium Rp525.000, Original Rp675.000.
+- **iPhone 12 Pro:** Standart Rp375.000, Premium Rp525.000, Original Rp750.000.
+- **iPhone 12 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp725.000.
+- **iPhone 13:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 13 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 13 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 14:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 14 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+- **iPhone 15:** Standart Rp425.000, Premium Rp625.000.
+
+Standart bergaransi lem 7 hari, Premium 30 hari, dan Original 60 hari.
+
+## Lama pengerjaan
+
+Ganti backdoor dikerjakan dengan teliti, sekitar 2 sampai 4 jam tergantung kualitas yang dipilih. iPhone bisa dititip dan diambil di hari yang sama.
+
+Harga servis lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 59,
+    slug: 'ganti-flexible-port-charger-iphone-lumajang',
+    title: 'Ganti Flexible Port Charger iPhone Lumajang: Cas Harus Digoyang?',
+    category: 'layanan',
+    tanggal: '2026-12-20',
+    keywords: ['ganti flexible port charger iphone lumajang', 'iphone tidak bisa dicas lumajang', 'ganti port cas iphone'],
+    excerpt: 'iPhone harus digoyang saat dicas? Harga ganti flexible port charger iPhone di BSS.id Lumajang, Standart dan Original.',
+    content: `Kalau kabel harus digoyang supaya iPhone mengisi, cas sering putus-sambung, atau mic bawah ikut bermasalah, kemungkinan flexible port charger perlu diganti. Sebelum ganti, teknisi akan membersihkan lubang cas dulu, karena kotoran sering jadi penyebabnya.
+
+## Harga ganti flexible port charger iPhone
+
+Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **iPhone X:** Standart Rp275.000, Premium Rp425.000.
+- **iPhone XR:** Standart Rp285.000, Premium Rp395.000.
+- **iPhone 11:** Standart Rp425.000, Original Rp625.000.
+- **iPhone 11 Pro:** Standart Rp775.000, Original Rp975.000.
+- **iPhone 11 Pro Max:** Standart Rp575.000, Original Rp725.000.
+- **iPhone 12 Pro Max:** Standart Rp525.000, Original Rp850.000.
+- **iPhone 13 Pro:** Standart Rp675.000, Original Rp850.000.
+- **iPhone 13 Pro Max:** Standart Rp825.000, Original Rp1.150.000.
+
+Standart bergaransi 7 hari, Premium dan Original 30 hari. Mic bawah ikut dicek setelah pemasangan. Untuk tipe lain, harga disampaikan setelah pengecekan.
+
+## Port atau IC pengisian?
+
+Kalau port sudah diganti tapi iPhone tetap tidak mengisi, masalahnya bisa di IC pengisian di mesin. Teknisi akan menjelaskan hasil cek dan harganya sebelum dikerjakan.
+
+Harga servis lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 60,
+    slug: 'service-iphone-17-lumajang',
+    title: 'Service iPhone 17 Lumajang: 17, Air, 17 Pro, dan 17 Pro Max',
+    category: 'model',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone 17 lumajang', 'service iphone 17 pro max lumajang', 'service iphone air lumajang'],
+    excerpt: 'BSS.id Lumajang menerima servis iPhone 17, iPhone Air, 17 Pro, dan 17 Pro Max. Harga disampaikan setelah pengecekan.',
+    content: `Seri iPhone 17, termasuk iPhone Air, 17 Pro, dan 17 Pro Max, juga bisa dibawa ke BSS.id Lumajang. Karena seri ini masih baru, harga part belum masuk daftar harga tetap kami.
+
+## Apa saja yang bisa dikerjakan?
+
+Layar retak atau bergaris, baterai, port charger, kaca belakang, kamera, sampai kendala mesin seperti mati total atau restart sendiri. Teknisi mengecek dulu, lalu menyampaikan penyebab, pilihan part, dan harganya sebelum dikerjakan.
+
+## Masih ada garansi Apple?
+
+Kalau iPhone kamu masih dalam garansi resmi dan kerusakannya tercakup, cek dulu ke layanan resmi Apple. Pembongkaran di luar layanan resmi bisa memengaruhi garansi tersebut. Teknisi kami akan mengingatkan sebelum mulai.
+
+## Cara tanya harga
+
+Kirim tipe dan foto kerusakan lewat WhatsApp. BSS.id ada di Jl. Kapten Suwandak No.106, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. [Buka di Google Maps](https://maps.google.com/maps?cid=12017030596956152939). Harga seri lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026).`
+  },
+  {
+    id: 61,
+    slug: 'service-iphone-kecamatan-lumajang',
+    title: 'Service iPhone di 21 Kecamatan Lumajang: Jarak dan Harga ke BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone kecamatan lumajang', 'service iphone terdekat lumajang', 'servis iphone kabupaten lumajang'],
+    excerpt: 'Daftar 21 kecamatan di Kabupaten Lumajang dengan jarak ke BSS.id dan contoh harga servis iPhone.',
+    content: `BSS.id di Jl. Kapten Suwandak No.106, Lumajang melayani servis iPhone untuk warga 21 kecamatan di Kabupaten Lumajang. Pilih kecamatan kamu untuk melihat jarak ke toko dan contoh harga.
+
+## Kota dan sekitarnya
+
+- [Kota Lumajang](/articles/service-iphone-kota-lumajang): di tengah kota.
+- [Sumbersuko](/articles/service-iphone-sumbersuko-lumajang): sekitar 3 km garis lurus.
+- [Tekung](/articles/service-iphone-tekung-lumajang): sekitar 3 km garis lurus.
+- [Sukodono](/articles/service-iphone-sukodono-lumajang): sekitar 4 km garis lurus.
+
+## Utara
+
+- [Kedungjajang](/articles/service-iphone-kedungjajang-lumajang): sekitar 8 km garis lurus.
+- [Klakah](/articles/service-iphone-klakah-lumajang): sekitar 16 km garis lurus.
+- [Ranuyoso](/articles/service-iphone-ranuyoso-lumajang): sekitar 21 km garis lurus.
+- [Randuagung](/articles/service-iphone-randuagung-lumajang): sekitar 12 km garis lurus.
+
+## Timur dan tenggara
+
+- [Jatiroto](/articles/service-iphone-jatiroto-lumajang): sekitar 15 km garis lurus.
+- [Rowokangkung](/articles/service-iphone-rowokangkung-lumajang): sekitar 14 km garis lurus.
+- [Yosowilangun](/articles/service-iphone-yosowilangun-lumajang): sekitar 13 km garis lurus.
+- [Kunir](/articles/service-iphone-kunir-lumajang): sekitar 9 km garis lurus.
+
+## Selatan dan barat daya
+
+- [Tempeh](/articles/service-iphone-tempeh-lumajang): sekitar 10 km garis lurus.
+- [Pasirian](/articles/service-iphone-pasirian-lumajang): sekitar 16 km garis lurus.
+- [Candipuro](/articles/service-iphone-candipuro-lumajang): sekitar 17 km garis lurus.
+- [Pronojiwo](/articles/service-iphone-pronojiwo-lumajang): sekitar 27 km garis lurus.
+- [Tempursari](/articles/service-iphone-tempursari-lumajang): sekitar 36 km garis lurus.
+
+## Barat dan barat laut
+
+- [Padang](/articles/service-iphone-padang-lumajang): sekitar 9 km garis lurus.
+- [Gucialit](/articles/service-iphone-gucialit-lumajang): sekitar 15 km garis lurus.
+- [Senduro](/articles/service-iphone-senduro-lumajang): sekitar 17 km garis lurus.
+- [Pasrujambe](/articles/service-iphone-pasrujambe-lumajang): sekitar 16 km garis lurus.
+
+## Sebelum berangkat
+
+Kirim tipe iPhone dan keluhan lewat WhatsApp supaya part bisa disiapkan. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939). Harga lengkap ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026).`
+  },
+  {
+    id: 62,
+    slug: 'service-iphone-kota-lumajang',
+    title: 'Service iPhone Kota Lumajang: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone kota lumajang', 'ganti lcd iphone kota lumajang', 'ganti baterai iphone kota lumajang', 'servis iphone terdekat kota lumajang'],
+    excerpt: 'Servis iPhone untuk warga Kota Lumajang di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Toko ada di tengah kota, jadi iPhone bisa ditunggu di toko atau dititip pagi lalu diambil sore. BSS.id melayani servis iPhone untuk warga Kota Lumajang: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Kota Lumajang ke BSS.id?
+
+BSS.id ada di Kecamatan Lumajang sendiri, di Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Kota Lumajang?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 14:** Standart Rp785.000, Premium Rp985.000, OLED Rp1.350.000.
+- **Ganti baterai iPhone 12 Pro:** Standart Rp395.000, Premium Rp470.000.
+- **Ganti flexible port charger iPhone XR:** Standart Rp285.000, Premium Rp395.000.
+- **Ganti backdoor iPhone 13:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Sumbersuko](/articles/service-iphone-sumbersuko-lumajang) dan [Tekung](/articles/service-iphone-tekung-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 63,
+    slug: 'service-iphone-sumbersuko-lumajang',
+    title: 'Service iPhone Sumbersuko: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone sumbersuko', 'ganti lcd iphone sumbersuko', 'ganti baterai iphone sumbersuko', 'servis iphone terdekat sumbersuko'],
+    excerpt: 'Servis iPhone untuk warga Sumbersuko di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Sumbersuko bersebelahan dengan kota, jadi servis iPhone bisa sekalian saat ada urusan di Lumajang. BSS.id melayani servis iPhone untuk warga Sumbersuko: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Sumbersuko ke BSS.id?
+
+Dari pusat Kecamatan Sumbersuko, BSS.id ada di arah timur laut, sekitar 3 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Sumbersuko?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 12 Pro:** Standart Rp715.000, Premium Rp925.000, OLED Rp1.425.000.
+- **Ganti baterai iPhone 11:** Standart Rp410.000, Premium Rp575.000.
+- **Ganti flexible port charger iPhone 11:** Standart Rp425.000, Original Rp625.000.
+- **Ganti backdoor iPhone 12:** Standart Rp375.000, Premium Rp525.000, Original Rp675.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Kota Lumajang](/articles/service-iphone-kota-lumajang) dan [Tekung](/articles/service-iphone-tekung-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 64,
+    slug: 'service-iphone-tekung-lumajang',
+    title: 'Service iPhone Tekung: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone tekung', 'ganti lcd iphone tekung', 'ganti baterai iphone tekung', 'servis iphone terdekat tekung'],
+    excerpt: 'Servis iPhone untuk warga Tekung di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Tekung dekat dengan toko, cocok untuk ganti baterai yang bisa ditunggu. BSS.id melayani servis iPhone untuk warga Tekung: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Tekung ke BSS.id?
+
+Dari pusat Kecamatan Tekung, BSS.id ada di arah barat laut, sekitar 3 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Tekung?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 15:** Standart Rp1.150.000, Premium Rp1.425.000, OLED Rp2.450.000.
+- **Ganti baterai iPhone 13:** Standart Rp425.000, Premium Rp550.000.
+- **Ganti flexible port charger iPhone 13 Pro:** Standart Rp675.000, Original Rp850.000.
+- **Ganti backdoor iPhone 14:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Kota Lumajang](/articles/service-iphone-kota-lumajang) dan [Sumbersuko](/articles/service-iphone-sumbersuko-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 65,
+    slug: 'service-iphone-sukodono-lumajang',
+    title: 'Service iPhone Sukodono: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone sukodono', 'ganti lcd iphone sukodono', 'ganti baterai iphone sukodono', 'servis iphone terdekat sukodono'],
+    excerpt: 'Servis iPhone untuk warga Sukodono di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Sukodono ada di utara kota. Kalau iPhone tiba-tiba mati, bisa langsung dibawa untuk dicek hari itu. BSS.id melayani servis iPhone untuk warga Sukodono: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Sukodono ke BSS.id?
+
+Dari pusat Kecamatan Sukodono, BSS.id ada di arah selatan, sekitar 4 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Sukodono?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 11:** Standart Rp475.000, Premium Rp625.000, OLED Rp925.000.
+- **Ganti baterai iPhone 14:** Standart Rp425.000, Premium Rp625.000.
+- **Ganti flexible port charger iPhone 11 Pro Max:** Standart Rp575.000, Original Rp725.000.
+- **Ganti backdoor iPhone 11:** Standart Rp285.000, Premium Rp425.000, Original Rp575.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Kota Lumajang](/articles/service-iphone-kota-lumajang) dan [Kedungjajang](/articles/service-iphone-kedungjajang-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 66,
+    slug: 'service-iphone-kedungjajang-lumajang',
+    title: 'Service iPhone Kedungjajang: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone kedungjajang', 'ganti lcd iphone kedungjajang', 'ganti baterai iphone kedungjajang', 'servis iphone terdekat kedungjajang'],
+    excerpt: 'Servis iPhone untuk warga Kedungjajang di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Dari Kedungjajang, perjalanan ke kota tidak jauh. Chat dulu kalau ingin memastikan stok LCD tipe kamu. BSS.id melayani servis iPhone untuk warga Kedungjajang: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Kedungjajang ke BSS.id?
+
+Dari pusat Kecamatan Kedungjajang, BSS.id ada di arah selatan, sekitar 8 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Kedungjajang?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 13:** Standart Rp775.000, Premium Rp1.050.000, OLED Rp1.550.000.
+- **Ganti baterai iPhone 15:** Standart Rp550.000, Premium Rp725.000.
+- **Ganti flexible port charger iPhone 12 Pro Max:** Standart Rp525.000, Original Rp850.000.
+- **Ganti backdoor iPhone 13 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Sukodono](/articles/service-iphone-sukodono-lumajang) dan [Randuagung](/articles/service-iphone-randuagung-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 67,
+    slug: 'service-iphone-klakah-lumajang',
+    title: 'Service iPhone Klakah: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone klakah', 'ganti lcd iphone klakah', 'ganti baterai iphone klakah', 'servis iphone terdekat klakah'],
+    excerpt: 'Servis iPhone untuk warga Klakah di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Warga Klakah dan sekitar Ranu Klakah bisa kirim foto kerusakan lewat WhatsApp dulu, supaya part bisa disiapkan sebelum kamu tiba. BSS.id melayani servis iPhone untuk warga Klakah: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Klakah ke BSS.id?
+
+Dari pusat Kecamatan Klakah, BSS.id ada di arah selatan, sekitar 16 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Klakah?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone XR:** Standart Rp525.000, Premium Rp675.000, OLED Rp1.150.000.
+- **Ganti baterai iPhone 11 Pro:** Standart Rp440.000, Premium Rp585.000.
+- **Ganti flexible port charger iPhone XR:** Standart Rp285.000, Premium Rp395.000.
+- **Ganti backdoor iPhone 12 Pro:** Standart Rp375.000, Premium Rp525.000, Original Rp750.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Ranuyoso](/articles/service-iphone-ranuyoso-lumajang) dan [Kedungjajang](/articles/service-iphone-kedungjajang-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 68,
+    slug: 'service-iphone-ranuyoso-lumajang',
+    title: 'Service iPhone Ranuyoso: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone ranuyoso', 'ganti lcd iphone ranuyoso', 'ganti baterai iphone ranuyoso', 'servis iphone terdekat ranuyoso'],
+    excerpt: 'Servis iPhone untuk warga Ranuyoso di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Ranuyoso ada di ujung utara Lumajang. Sampaikan semua keluhan sekaligus supaya cukup sekali jalan. BSS.id melayani servis iPhone untuk warga Ranuyoso: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Ranuyoso ke BSS.id?
+
+Dari pusat Kecamatan Ranuyoso, BSS.id ada di arah selatan, sekitar 21 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Ranuyoso?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 14 Pro:** Standart Rp975.000, Premium Rp1.250.000, OLED Rp2.150.000.
+- **Ganti baterai iPhone 13 Pro:** Standart Rp430.000, Premium Rp575.000.
+- **Ganti flexible port charger iPhone 13 Pro Max:** Standart Rp825.000, Original Rp1.150.000.
+- **Ganti backdoor iPhone 14 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Klakah](/articles/service-iphone-klakah-lumajang) dan [Kedungjajang](/articles/service-iphone-kedungjajang-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 69,
+    slug: 'service-iphone-randuagung-lumajang',
+    title: 'Service iPhone Randuagung: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone randuagung', 'ganti lcd iphone randuagung', 'ganti baterai iphone randuagung', 'servis iphone terdekat randuagung'],
+    excerpt: 'Servis iPhone untuk warga Randuagung di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Dari Randuagung, ganti baterai dan port bisa ditunggu, jadi cukup sekali datang. BSS.id melayani servis iPhone untuk warga Randuagung: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Randuagung ke BSS.id?
+
+Dari pusat Kecamatan Randuagung, BSS.id ada di arah barat daya, sekitar 12 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Randuagung?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 12:** Standart Rp685.000, Premium Rp950.000, OLED Rp1.450.000.
+- **Ganti baterai iPhone 14 Pro:** Standart Rp550.000, Premium Rp725.000.
+- **Ganti flexible port charger iPhone 11:** Standart Rp425.000, Original Rp625.000.
+- **Ganti backdoor iPhone 11 Pro:** Standart Rp350.000, Premium Rp475.000, Original Rp625.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Kedungjajang](/articles/service-iphone-kedungjajang-lumajang) dan [Jatiroto](/articles/service-iphone-jatiroto-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 70,
+    slug: 'service-iphone-jatiroto-lumajang',
+    title: 'Service iPhone Jatiroto: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone jatiroto', 'ganti lcd iphone jatiroto', 'ganti baterai iphone jatiroto', 'servis iphone terdekat jatiroto'],
+    excerpt: 'Servis iPhone untuk warga Jatiroto di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Jatiroto, kawasan pabrik gula di timur Lumajang, berbatasan dengan Jember. Warga Jatiroto tidak perlu jauh ke Jember untuk servis iPhone. BSS.id melayani servis iPhone untuk warga Jatiroto: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Jatiroto ke BSS.id?
+
+Dari pusat Kecamatan Jatiroto, BSS.id ada di arah barat, sekitar 15 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Jatiroto?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 15 Pro:** Standart Rp1.150.000, Premium Rp1.450.000, OLED Rp2.550.000.
+- **Ganti baterai iPhone 12:** Standart Rp395.000, Premium Rp550.000.
+- **Ganti flexible port charger iPhone 13 Pro:** Standart Rp675.000, Original Rp850.000.
+- **Ganti backdoor iPhone 13 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Randuagung](/articles/service-iphone-randuagung-lumajang) dan [Rowokangkung](/articles/service-iphone-rowokangkung-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 71,
+    slug: 'service-iphone-rowokangkung-lumajang',
+    title: 'Service iPhone Rowokangkung: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone rowokangkung', 'ganti lcd iphone rowokangkung', 'ganti baterai iphone rowokangkung', 'servis iphone terdekat rowokangkung'],
+    excerpt: 'Servis iPhone untuk warga Rowokangkung di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Rowokangkung ada di timur, di antara Jatiroto dan Yosowilangun. Chat CS dulu untuk cek harga dan stok tipe kamu. BSS.id melayani servis iPhone untuk warga Rowokangkung: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Rowokangkung ke BSS.id?
+
+Dari pusat Kecamatan Rowokangkung, BSS.id ada di arah barat laut, sekitar 14 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Rowokangkung?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 13 Pro Max:** Standart Rp875.000, Premium Rp1.250.000, OLED Rp2.250.000.
+- **Ganti baterai iPhone XR:** Standart Rp350.000, Premium Rp450.000.
+- **Ganti flexible port charger iPhone XR:** Standart Rp285.000, Premium Rp395.000.
+- **Ganti backdoor iPhone 12 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp725.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Yosowilangun](/articles/service-iphone-yosowilangun-lumajang) dan [Jatiroto](/articles/service-iphone-jatiroto-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 72,
+    slug: 'service-iphone-yosowilangun-lumajang',
+    title: 'Service iPhone Yosowilangun: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone yosowilangun', 'ganti lcd iphone yosowilangun', 'ganti baterai iphone yosowilangun', 'servis iphone terdekat yosowilangun'],
+    excerpt: 'Servis iPhone untuk warga Yosowilangun di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Yosowilangun ada di tenggara, dekat pesisir. Kalau iPhone mulai susah dicas, port bisa dicek sekalian saat servis. BSS.id melayani servis iPhone untuk warga Yosowilangun: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Yosowilangun ke BSS.id?
+
+Dari pusat Kecamatan Yosowilangun, BSS.id ada di arah barat laut, sekitar 13 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Yosowilangun?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 11 Pro:** Standart Rp650.000, Premium Rp790.000, OLED Rp1.100.000.
+- **Ganti baterai iPhone 15 Pro:** Standart Rp550.000, Premium Rp750.000.
+- **Ganti flexible port charger iPhone 11 Pro:** Standart Rp775.000, Original Rp975.000.
+- **Ganti backdoor iPhone 11 Pro Max:** Standart Rp375.000, Premium Rp575.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Rowokangkung](/articles/service-iphone-rowokangkung-lumajang) dan [Kunir](/articles/service-iphone-kunir-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 73,
+    slug: 'service-iphone-kunir-lumajang',
+    title: 'Service iPhone Kunir: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone kunir', 'ganti lcd iphone kunir', 'ganti baterai iphone kunir', 'servis iphone terdekat kunir'],
+    excerpt: 'Servis iPhone untuk warga Kunir di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Dari Kunir ke toko tidak sampai 10 km garis lurus. Ganti baterai bisa ditunggu sekitar 45 menit sampai 1,5 jam. BSS.id melayani servis iPhone untuk warga Kunir: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Kunir ke BSS.id?
+
+Dari pusat Kecamatan Kunir, BSS.id ada di arah utara, sekitar 9 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Kunir?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 14 Pro Max:** Standart Rp1.150.000, Premium Rp1.350.000, OLED Rp2.350.000.
+- **Ganti baterai iPhone 13 Pro Max:** Standart Rp625.000, Premium Rp825.000.
+- **Ganti flexible port charger iPhone 12 Pro Max:** Standart Rp525.000, Original Rp850.000.
+- **Ganti backdoor iPhone 14:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Tempeh](/articles/service-iphone-tempeh-lumajang) dan [Yosowilangun](/articles/service-iphone-yosowilangun-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 74,
+    slug: 'service-iphone-tempeh-lumajang',
+    title: 'Service iPhone Tempeh: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone tempeh', 'ganti lcd iphone tempeh', 'ganti baterai iphone tempeh', 'servis iphone terdekat tempeh'],
+    excerpt: 'Servis iPhone untuk warga Tempeh di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Tempeh ada di jalur selatan menuju Pasirian. Kirim tipe iPhone dan keluhan dulu, supaya semua bisa beres sekali datang. BSS.id melayani servis iPhone untuk warga Tempeh: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Tempeh ke BSS.id?
+
+Dari pusat Kecamatan Tempeh, BSS.id ada di arah timur laut, sekitar 10 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Tempeh?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 13:** Standart Rp775.000, Premium Rp1.050.000, OLED Rp1.550.000.
+- **Ganti baterai iPhone 14 Pro Max:** Standart Rp650.000, Premium Rp825.000.
+- **Ganti flexible port charger iPhone 13 Pro:** Standart Rp675.000, Original Rp850.000.
+- **Ganti backdoor iPhone 13:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Kunir](/articles/service-iphone-kunir-lumajang) dan [Sumbersuko](/articles/service-iphone-sumbersuko-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 75,
+    slug: 'service-iphone-pasirian-lumajang',
+    title: 'Service iPhone Pasirian: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone pasirian', 'ganti lcd iphone pasirian', 'ganti baterai iphone pasirian', 'servis iphone terdekat pasirian'],
+    excerpt: 'Servis iPhone untuk warga Pasirian di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Pelanggan dari Pasirian sebaiknya tanya stok LCD tipe Pro dulu sebelum berangkat. BSS.id melayani servis iPhone untuk warga Pasirian: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Pasirian ke BSS.id?
+
+Dari pusat Kecamatan Pasirian, BSS.id ada di arah timur laut, sekitar 16 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Pasirian?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 12 Pro Max:** Standart Rp725.000, Premium Rp985.000, OLED Rp1.550.000.
+- **Ganti baterai iPhone 15 Pro Max:** Standart Rp650.000, Premium Rp850.000.
+- **Ganti flexible port charger iPhone 11 Pro Max:** Standart Rp575.000, Original Rp725.000.
+- **Ganti backdoor iPhone 13 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Candipuro](/articles/service-iphone-candipuro-lumajang) dan [Tempeh](/articles/service-iphone-tempeh-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 76,
+    slug: 'service-iphone-candipuro-lumajang',
+    title: 'Service iPhone Candipuro: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone candipuro', 'ganti lcd iphone candipuro', 'ganti baterai iphone candipuro', 'servis iphone terdekat candipuro'],
+    excerpt: 'Servis iPhone untuk warga Candipuro di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Lingkungan berdebu bisa membuat lubang cas kotor. Kalau kabel harus digoyang supaya mengisi, port bisa dicek sekalian. BSS.id melayani servis iPhone untuk warga Candipuro: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Candipuro ke BSS.id?
+
+Dari pusat Kecamatan Candipuro, BSS.id ada di arah timur, sekitar 17 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Candipuro?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 15 Pro Max:** Standart Rp1.250.000, Premium Rp1.750.000, OLED Rp2.550.000.
+- **Ganti baterai iPhone 11 Pro Max:** Standart Rp550.000, Premium Rp675.000.
+- **Ganti flexible port charger iPhone 11:** Standart Rp425.000, Original Rp625.000.
+- **Ganti backdoor iPhone 12:** Standart Rp375.000, Premium Rp525.000, Original Rp675.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Pasrujambe](/articles/service-iphone-pasrujambe-lumajang) dan [Pasirian](/articles/service-iphone-pasirian-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 77,
+    slug: 'service-iphone-pronojiwo-lumajang',
+    title: 'Service iPhone Pronojiwo: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone pronojiwo', 'ganti lcd iphone pronojiwo', 'ganti baterai iphone pronojiwo', 'servis iphone terdekat pronojiwo'],
+    excerpt: 'Servis iPhone untuk warga Pronojiwo di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Pronojiwo, kawasan air terjun Tumpak Sewu, cukup jauh dari kota. Chat dulu supaya part sudah siap saat kamu sampai. BSS.id melayani servis iPhone untuk warga Pronojiwo: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Pronojiwo ke BSS.id?
+
+Dari pusat Kecamatan Pronojiwo, BSS.id ada di arah timur, sekitar 27 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Pronojiwo?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 11 Pro Max:** Standart Rp775.000, Premium Rp950.000, OLED Rp1.425.000.
+- **Ganti baterai iPhone 13:** Standart Rp425.000, Premium Rp550.000.
+- **Ganti flexible port charger iPhone 13 Pro Max:** Standart Rp825.000, Original Rp1.150.000.
+- **Ganti backdoor iPhone 11:** Standart Rp285.000, Premium Rp425.000, Original Rp575.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Candipuro](/articles/service-iphone-candipuro-lumajang) dan [Tempursari](/articles/service-iphone-tempursari-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 78,
+    slug: 'service-iphone-tempursari-lumajang',
+    title: 'Service iPhone Tempursari: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone tempursari', 'ganti lcd iphone tempursari', 'ganti baterai iphone tempursari', 'servis iphone terdekat tempursari'],
+    excerpt: 'Servis iPhone untuk warga Tempursari di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Tempursari adalah kecamatan terjauh dari toko. CS bisa memberi perkiraan harga lewat WhatsApp sebelum kamu berangkat. BSS.id melayani servis iPhone untuk warga Tempursari: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Tempursari ke BSS.id?
+
+Dari pusat Kecamatan Tempursari, BSS.id ada di arah timur laut, sekitar 36 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Tempursari?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 14:** Standart Rp785.000, Premium Rp985.000, OLED Rp1.350.000.
+- **Ganti baterai iPhone 12 Pro Max:** Standart Rp525.000, Premium Rp725.000.
+- **Ganti flexible port charger iPhone XR:** Standart Rp285.000, Premium Rp395.000.
+- **Ganti backdoor iPhone 14 Pro:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Pronojiwo](/articles/service-iphone-pronojiwo-lumajang) dan [Candipuro](/articles/service-iphone-candipuro-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 79,
+    slug: 'service-iphone-padang-lumajang',
+    title: 'Service iPhone Padang: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone padang', 'ganti lcd iphone padang', 'ganti baterai iphone padang', 'servis iphone terdekat padang'],
+    excerpt: 'Servis iPhone untuk warga Padang di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Dari Padang, datang langsung atau chat dulu, keduanya bisa. BSS.id melayani servis iPhone untuk warga Padang: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Padang ke BSS.id?
+
+Dari pusat Kecamatan Padang, BSS.id ada di arah tenggara, sekitar 9 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Padang?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 13 Pro:** Standart Rp925.000, Premium Rp1.150.000, OLED Rp1.675.000.
+- **Ganti baterai iPhone 14:** Standart Rp425.000, Premium Rp625.000.
+- **Ganti flexible port charger iPhone 11 Pro:** Standart Rp775.000, Original Rp975.000.
+- **Ganti backdoor iPhone 12 Pro:** Standart Rp375.000, Premium Rp525.000, Original Rp750.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Gucialit](/articles/service-iphone-gucialit-lumajang) dan [Sukodono](/articles/service-iphone-sukodono-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 80,
+    slug: 'service-iphone-gucialit-lumajang',
+    title: 'Service iPhone Gucialit: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone gucialit', 'ganti lcd iphone gucialit', 'ganti baterai iphone gucialit', 'servis iphone terdekat gucialit'],
+    excerpt: 'Servis iPhone untuk warga Gucialit di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Gucialit, daerah kebun teh Kertowono, berhawa dingin. Baterai yang sudah aus cepat drop di udara dingin, jadi cek kesehatan baterai sekalian. BSS.id melayani servis iPhone untuk warga Gucialit: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Gucialit ke BSS.id?
+
+Dari pusat Kecamatan Gucialit, BSS.id ada di arah tenggara, sekitar 15 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Gucialit?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 12:** Standart Rp685.000, Premium Rp950.000, OLED Rp1.450.000.
+- **Ganti baterai iPhone 11:** Standart Rp410.000, Premium Rp575.000.
+- **Ganti flexible port charger iPhone 12 Pro Max:** Standart Rp525.000, Original Rp850.000.
+- **Ganti backdoor iPhone 13 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Padang](/articles/service-iphone-padang-lumajang) dan [Senduro](/articles/service-iphone-senduro-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 81,
+    slug: 'service-iphone-senduro-lumajang',
+    title: 'Service iPhone Senduro: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone senduro', 'ganti lcd iphone senduro', 'ganti baterai iphone senduro', 'servis iphone terdekat senduro'],
+    excerpt: 'Servis iPhone untuk warga Senduro di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Senduro, tempat Pura Mandara Giri Semeru Agung, berhawa sejuk. Kalau iPhone sering mati saat udara dingin, kemungkinan baterainya sudah aus. BSS.id melayani servis iPhone untuk warga Senduro: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Senduro ke BSS.id?
+
+Dari pusat Kecamatan Senduro, BSS.id ada di arah timur, sekitar 17 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Senduro?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone 15:** Standart Rp1.150.000, Premium Rp1.425.000, OLED Rp2.450.000.
+- **Ganti baterai iPhone 13 Pro:** Standart Rp430.000, Premium Rp575.000.
+- **Ganti flexible port charger iPhone 13 Pro:** Standart Rp675.000, Original Rp850.000.
+- **Ganti backdoor iPhone 11 Pro Max:** Standart Rp375.000, Premium Rp575.000, Original Rp775.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Pasrujambe](/articles/service-iphone-pasrujambe-lumajang) dan [Gucialit](/articles/service-iphone-gucialit-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 82,
+    slug: 'service-iphone-pasrujambe-lumajang',
+    title: 'Service iPhone Pasrujambe: Harga, Jarak, dan Jam Buka BSS.id',
+    category: 'wilayah',
+    tanggal: '2026-12-20',
+    keywords: ['service iphone pasrujambe', 'ganti lcd iphone pasrujambe', 'ganti baterai iphone pasrujambe', 'servis iphone terdekat pasrujambe'],
+    excerpt: 'Servis iPhone untuk warga Pasrujambe di BSS.id Lumajang: harga ganti LCD, baterai, port charger, dan backdoor, jarak ke toko, dan jam buka.',
+    content: `Pasrujambe ada di lereng barat. Kirim foto dan tipe iPhone dulu supaya perjalanan ke kota tidak sia-sia. BSS.id melayani servis iPhone untuk warga Pasrujambe: ganti LCD, baterai, flexible port charger, backdoor, sampai iPhone mati total.
+
+## Berapa jauh dari Pasrujambe ke BSS.id?
+
+Dari pusat Kecamatan Pasrujambe, BSS.id ada di arah timur, sekitar 16 km garis lurus. Lewat jalan raya biasanya sedikit lebih jauh. Alamatnya Jl. Kapten Suwandak No.106, barat Indomaret Suwandak. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939) untuk rute dari lokasi kamu. Buka Senin sampai Sabtu, 09.00 sampai 20.30 WIB.
+
+## Berapa harga servis iPhone untuk warga Pasrujambe?
+
+Contoh harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang:
+
+- **Ganti LCD iPhone XR:** Standart Rp525.000, Premium Rp675.000, OLED Rp1.150.000.
+- **Ganti baterai iPhone 15:** Standart Rp550.000, Premium Rp725.000.
+- **Ganti flexible port charger iPhone 11 Pro:** Standart Rp775.000, Original Rp975.000.
+- **Ganti backdoor iPhone 12 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp725.000.
+
+Harga tipe lain ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). Masa garansi ditulis di nota sesuai kualitas part yang kamu pilih.
+
+## Bisa ditunggu?
+
+Ganti baterai umumnya 45 menit sampai 1,5 jam. Ganti LCD dan port charger juga bisa ditunggu kalau part tersedia. Ganti backdoor butuh beberapa jam, jadi iPhone bisa dititip dan diambil kemudian.
+
+## Kerusakan lain juga diterima
+
+iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
+
+Kecamatan tetangga: [Senduro](/articles/service-iphone-senduro-lumajang) dan [Candipuro](/articles/service-iphone-candipuro-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
   }
 ]
 

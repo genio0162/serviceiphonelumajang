@@ -10,6 +10,8 @@ const categories = [
   { key: 'kerusakan', label: 'Kerusakan' },
   { key: 'model', label: 'Model iPhone' },
   { key: 'teknis', label: 'Teknis' },
+  { key: 'harga', label: 'Harga Terbaru' },
+  { key: 'wilayah', label: 'Kecamatan' },
 ]
 
 function ArticleCard({ article }: { article: Article }) {

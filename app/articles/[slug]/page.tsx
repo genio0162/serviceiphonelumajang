@@ -1,3 +1,4 @@
+import type React from 'react'
 import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -50,6 +51,39 @@ export async function generateMetadata({
   }
 }
 
+// Ubah **tebal** dan [teks](tautan) di isi artikel menjadi elemen. Tautan hanya
+// diterima bila internal (/...) atau https, supaya isi artikel tidak bisa
+// menyisipkan skema lain.
+function teksInline(teks: string): React.ReactNode[] {
+  const hasil: React.ReactNode[] = []
+  const pola = /\*\*([^*]+)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
+  let akhir = 0
+  let m: RegExpExecArray | null
+  while ((m = pola.exec(teks)) !== null) {
+    if (m.index > akhir) hasil.push(teks.slice(akhir, m.index))
+    if (m[1]) {
+      hasil.push(<strong key={m.index} className="text-white">{m[1]}</strong>)
+    } else if (m[3].startsWith('/')) {
+      hasil.push(
+        <Link key={m.index} href={m[3]} className="text-white underline underline-offset-4">
+          {m[2]}
+        </Link>
+      )
+    } else if (m[3].startsWith('https://')) {
+      hasil.push(
+        <a key={m.index} href={m[3]} className="text-white underline underline-offset-4" target="_blank" rel="noopener">
+          {m[2]}
+        </a>
+      )
+    } else {
+      hasil.push(m[2])
+    }
+    akhir = pola.lastIndex
+  }
+  if (akhir < teks.length) hasil.push(teks.slice(akhir))
+  return hasil
+}
+
 // Get related articles based on category
 function getRelatedArticles(currentArticle: Article, limit: number = 4): Article[] {
   return articles
@@ -98,6 +132,7 @@ export default async function ArticlePage({
     headline: article.title,
     description: article.excerpt,
     keywords: article.keywords.join(', '),
+    ...(article.tanggal ? { datePublished: article.tanggal, dateModified: article.tanggal } : {}),
     author: {
       '@type': 'Organization',
       name: 'Service iPhone Lumajang',
@@ -215,11 +250,30 @@ export default async function ArticlePage({
 
           {/* Content */}
           <div className="prose prose-invert prose-lg max-w-none">
-            {article.content.split('\n\n').map((paragraph, index) => (
-              <p key={index} className="text-gray-300 leading-relaxed mb-6">
-                {paragraph}
-              </p>
-            ))}
+            {article.content.split('\n\n').map((blok, index) => {
+              if (blok.startsWith('## ')) {
+                return (
+                  <h2 key={index} className="text-2xl font-bold text-white mt-10 mb-4">
+                    {blok.slice(3)}
+                  </h2>
+                )
+              }
+              const baris = blok.split('\n')
+              if (baris.every((b) => b.startsWith('- '))) {
+                return (
+                  <ul key={index} className="list-disc pl-6 text-gray-300 leading-relaxed mb-6 space-y-1">
+                    {baris.map((b, i) => (
+                      <li key={i}>{teksInline(b.slice(2))}</li>
+                    ))}
+                  </ul>
+                )
+              }
+              return (
+                <p key={index} className="text-gray-300 leading-relaxed mb-6">
+                  {teksInline(blok)}
+                </p>
+              )
+            })}
           </div>
 
           {/* CTA */}

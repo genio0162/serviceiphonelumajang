@@ -20,11 +20,17 @@ export const BISNIS = {
   buka: '09:00',
   tutup: '20:30',
   jamTampil: 'Senin–Sabtu, 09.00–20.30 WIB · Minggu libur',
-  rating: '5.0',
-  // Ganti dengan link "Bagikan" dari profil Google Maps bila sudah ada.
-  maps: 'https://www.google.com/maps/search/?api=1&query=-8.137968,113.224728',
+  // Profil Google Maps BSS.id (sama dengan servicehplumajang.com).
+  maps: 'https://maps.google.com/maps?cid=12017030596956152939',
   mapsEmbed: 'https://maps.google.com/maps?q=-8.137968,113.224728&z=17&output=embed',
 } as const
+
+/** 21 kecamatan di Kabupaten Lumajang; tiap kecamatan punya halaman di /articles. */
+export const KECAMATAN_LUMAJANG = [
+  'Lumajang', 'Sumbersuko', 'Tekung', 'Sukodono', 'Kedungjajang', 'Klakah', 'Ranuyoso',
+  'Randuagung', 'Jatiroto', 'Rowokangkung', 'Yosowilangun', 'Kunir', 'Tempeh', 'Pasirian',
+  'Candipuro', 'Pronojiwo', 'Tempursari', 'Padang', 'Gucialit', 'Senduro', 'Pasrujambe',
+] as const
 
 export const waLink = (pesan: string) => `https://wa.me/${BISNIS.wa}?text=${encodeURIComponent(pesan)}`
 
@@ -57,5 +63,18 @@ export const localBusinessJsonLd = {
       closes: BISNIS.tutup,
     },
   ],
-  sameAs: ['https://www.servicehplumajang.com', 'https://instagram.com/mybss.id', 'https://tiktok.com/@mybss.id'],
+  areaServed: [
+    { '@type': 'AdministrativeArea', name: 'Kabupaten Lumajang' },
+    ...KECAMATAN_LUMAJANG.map((k) => ({ '@type': 'AdministrativeArea', name: `Kecamatan ${k}, Lumajang` })),
+  ],
+  knowsAbout: [
+    'Ganti LCD iPhone', 'Ganti baterai iPhone', 'Ganti flexible port charger iPhone',
+    'Ganti backdoor iPhone', 'Perbaikan mesin iPhone mati total',
+  ],
+  sameAs: [
+    'https://www.servicehplumajang.com',
+    'https://maps.google.com/maps?cid=12017030596956152939',
+    'https://www.tiktok.com/@mybss.id',
+    'https://instagram.com/mybss.id',
+  ],
 }

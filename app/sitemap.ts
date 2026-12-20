@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Dynamic article pages (individual URLs for each article)
   const articlePages: MetadataRoute.Sitemap = articles.map((article) => ({
     url: `${baseUrl}/articles/${article.slug}`,
-    lastModified: new Date(),
+    lastModified: article.tanggal ? new Date(article.tanggal) : new Date(),
     changeFrequency: 'weekly' as const,
     priority: 0.8,
   }))
