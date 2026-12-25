@@ -1838,6 +1838,46 @@ Kalau part tersedia, LCD dan port charger bisa ditunggu. Baterai sekitar 45 meni
 iPhone mati total, restart sendiri, bootloop, kena air, speaker, kamera, dan Face ID juga kami terima. Teknisi mengecek dulu, lalu menyampaikan penyebab dan harganya sebelum dikerjakan.
 
 Kecamatan tetangga: [Senduro](/articles/service-iphone-senduro-lumajang) dan [Candipuro](/articles/service-iphone-candipuro-lumajang). Daftar semua kecamatan ada di [service iPhone se-Kabupaten Lumajang](/articles/service-iphone-kecamatan-lumajang).`
+  },
+  {
+    id: 83,
+    slug: 'harga-ganti-lcd-iphone-11-pro-max-12-pro-max-lumajang',
+    title: 'Harga Ganti LCD iPhone 11 Pro Max dan 12 Pro Max di Lumajang (Desember 2026)',
+    category: 'model',
+    tanggal: '2026-12-24',
+    keywords: ['ganti lcd iphone lumajang', 'harga lcd iphone 11 pro max', 'harga lcd iphone 12 pro max', 'service iphone lumajang', 'service iphone terdekat', 'servis iphone lumajang'],
+    excerpt: 'Daftar harga ganti LCD iPhone 11 Pro Max dan 12 Pro Max di BSS.id Lumajang per Desember 2026: Standart, Premium, dan OLED, lengkap dengan garansinya.',
+    content: `Layar besar iPhone 11 Pro Max dan 12 Pro Max enak untuk nonton dan foto, tapi juga lebih rawan pecah kalau jatuh. Di artikel ini kami rangkum harga ganti LCD untuk dua model itu di BSS.id Lumajang, supaya kamu bisa menyiapkan budget sebelum datang.
+
+## Harga ganti LCD iPhone 11 Pro Max
+
+Sesuai pricelist BSS per 24 Desember 2026, sudah termasuk pemasangan:
+
+- **Standart:** Rp775.000, garansi 7 hari.
+- **Premium:** Rp950.000, garansi 30 hari, gratis tempered glass dan prioritas pengerjaan.
+- **OLED:** Rp1.425.000, garansi 30 hari, gratis tempered glass.
+
+## Harga ganti LCD iPhone 12 Pro Max
+
+Sesuai pricelist BSS per 24 Desember 2026, sudah termasuk pemasangan:
+
+- **Standart:** Rp725.000, garansi 7 hari.
+- **Premium:** Rp985.000, garansi 30 hari, gratis tempered glass dan prioritas pengerjaan.
+- **OLED:** Rp1.550.000, garansi 30 hari, gratis tempered glass.
+
+## Mana yang cocok untuk kamu?
+
+- **Standart** cocok kalau kamu ingin layar dan sentuhan kembali normal dengan biaya paling hemat. Warnanya standart dan garansinya 7 hari.
+- **Premium** memberi warna dan presisi di atas standart. Kalau bermasalah dalam masa garansi 30 hari, diganti baru tanpa biaya.
+- **OLED** paling dekat dengan tampilan bawaan iPhone, dari sisi presisi dan warna. Cocok untuk kamu yang sering edit foto, nonton, atau ingin layar seperti semula.
+
+## Tanda layar Pro Max kamu perlu diganti
+
+Kaca retak dan sentuhan mulai tidak normal, muncul garis hijau, garis putih, atau bercak di layar, layar blank padahal iPhone masih menyala, atau sentuhan bergerak sendiri dan sebagian area mati. Sebelum diganti, teknisi akan mengecek dulu kondisi iPhone kamu dan menjelaskan pilihan LCD yang tersedia.
+
+## Servis iPhone di BSS.id Lumajang
+
+BSS.id melayani service iPhone Lumajang setiap hari kerja, dari ganti LCD, baterai, sampai port charger. Harga semua tipe ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Tanya stok LCD lewat WhatsApp 0823-3452-2055 sebelum datang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
   }
 ]
 
