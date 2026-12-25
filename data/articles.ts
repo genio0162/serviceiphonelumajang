@@ -1878,6 +1878,46 @@ Kaca retak dan sentuhan mulai tidak normal, muncul garis hijau, garis putih, ata
 ## Servis iPhone di BSS.id Lumajang
 
 BSS.id melayani service iPhone Lumajang setiap hari kerja, dari ganti LCD, baterai, sampai port charger. Harga semua tipe ada di [daftar harga service iPhone terbaru](/articles/harga-service-iphone-lumajang-desember-2026). BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Tanya stok LCD lewat WhatsApp 0823-3452-2055 sebelum datang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 84,
+    slug: 'ganti-baterai-iphone-16-pro-lumajang',
+    title: 'Baterai iPhone 16 Pro dan 16 Pro Max Cepat Habis? Harga Ganti Baterai di Lumajang',
+    category: 'model',
+    tanggal: '2026-12-25',
+    keywords: ['ganti baterai iphone 16 pro lumajang', 'baterai iphone 16 pro max', 'baterai iphone cepat habis', 'service iphone lumajang', 'service iphone terdekat', 'servis hp lumajang'],
+    excerpt: 'Baterai iPhone 16 Pro atau 16 Pro Max boros dan cepat drop? Cek tanda baterai perlu diganti dan harganya di BSS.id, service iPhone Lumajang.',
+    content: `Pemilik iPhone 16 Pro dan 16 Pro Max biasanya pakai HP-nya untuk kerja seharian: video, kamera, navigasi, dan hotspot. Pemakaian berat seperti itu membuat baterai lebih cepat menurun. Kalau iPhone kamu mulai sering minta dicas sebelum sore, ini saatnya cek kondisi baterainya.
+
+## Tanda baterai iPhone 16 Pro mulai lemah
+
+- Persentase turun cepat, apalagi saat buka kamera atau game.
+- iPhone mati sendiri padahal baterai masih tersisa.
+- Muncul pesan servis baterai di menu Kesehatan Baterai.
+- HP terasa lebih panas dari biasanya saat dicas.
+
+## Cara cek kesehatan baterai
+
+Buka **Pengaturan > Baterai > Kesehatan & Pengisian Daya**. Di sana terlihat kapasitas maksimum baterai. Angka ini membantu teknisi menilai apakah baterai memang perlu diganti atau cukup dengan mengubah kebiasaan pemakaian.
+
+## Harga ganti baterai iPhone 16 Pro dan 16 Pro Max di BSS.id
+
+Harga dari pricelist BSS per 25 Desember 2026, sudah termasuk pemasangan:
+
+- **iPhone 16 Pro:** Standart Rp830.000 (garansi 7 hari), Premium Rp880.000 (garansi 60 hari).
+- **iPhone 16 Pro Max:** Standart Rp1.200.000 (garansi 7 hari), Premium Rp1.250.000 (garansi 60 hari).
+
+Pengerjaan sekitar 45 menit sampai 1,5 jam, jadi bisa ditunggu di toko. Selisih Standart dan Premium tidak jauh, tapi garansi Premium 60 hari. Harga untuk iPhone 16 Plus ada di [harga ganti baterai iPhone 16 Lumajang](/articles/harga-ganti-baterai-iphone-16-lumajang).
+
+## Tips supaya baterai baru awet
+
+- Hindari mengecas sambil main game berat atau di tempat panas.
+- Pakai charger dan kabel yang layak.
+- Jangan biarkan baterai sering habis sampai 0%.
+
+## Service iPhone Lumajang di BSS.id
+
+BSS.id menangani service iPhone di Lumajang, dari ganti baterai, ganti LCD iPhone, sampai port charger. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Chat dulu lewat WhatsApp 0823-3452-2055 supaya baterainya kami siapkan. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
   }
 ]
 
