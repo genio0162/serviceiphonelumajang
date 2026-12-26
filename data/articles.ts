@@ -1918,6 +1918,53 @@ Pengerjaan sekitar 45 menit sampai 1,5 jam, jadi bisa ditunggu di toko. Selisih 
 ## Service iPhone Lumajang di BSS.id
 
 BSS.id menangani service iPhone di Lumajang, dari ganti baterai, ganti LCD iPhone, sampai port charger. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Chat dulu lewat WhatsApp 0823-3452-2055 supaya baterainya kami siapkan. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 85,
+    slug: 'ganti-housing-iphone-lumajang',
+    title: 'Ganti Housing iPhone di Lumajang, Harga Casing iPhone 11, 11 Pro, 13, dan 14 yang Penyok atau Retak',
+    category: 'layanan',
+    tanggal: '2026-12-26',
+    keywords: ['ganti housing iphone lumajang', 'casing iphone penyok', 'ganti casing iphone 14', 'housing iphone 11', 'service iphone lumajang', 'service iphone terdekat'],
+    excerpt: 'Casing iPhone penyok atau kaca belakang retak? Harga ganti housing iPhone 11, 11 Pro, 13, dan 14 di BSS.id Lumajang mulai Rp550.000, sudah termasuk tombol.',
+    content: `iPhone yang sering jatuh biasanya meninggalkan bekas di bodinya: pojok frame penyok, sisi aluminium tergores, kaca belakang retak, atau tombol volume jadi keras. Fungsinya mungkin masih normal, tapi tampilannya bikin kurang percaya diri, apalagi kalau iPhone mau dijual lagi. Solusinya adalah ganti housing, yaitu mengganti seluruh rangka belakang iPhone.
+
+## Apa itu housing iPhone?
+
+Housing adalah rangka bodi iPhone, berupa frame samping dan kaca belakang yang jadi satu. Di BSS.id, housing pengganti sudah termasuk backglass dan tombol-tombolnya. Komponen dalam seperti mesin, kamera, dan baterai dipindahkan dari housing lama ke housing baru.
+
+## Kapan perlu ganti housing, kapan cukup ganti kaca belakang?
+
+**Cukup ganti kaca belakang** kalau frame samping masih mulus dan yang retak hanya kacanya. Info harganya ada di [ganti backdoor iPhone Lumajang](/articles/ganti-backdoor-iphone-lumajang).
+
+**Lebih baik ganti housing** kalau frame penyok atau bengkok di pojok, sisi aluminium lecet parah, kaca belakang retak bersamaan dengan frame yang penyok, atau tombol volume atau power terasa longgar karena benturan. Teknisi BSS.id akan cek kondisi iPhone kamu dan menyarankan mana yang lebih masuk akal sebelum dikerjakan.
+
+## Harga ganti housing iPhone di BSS.id Lumajang
+
+Harga dari pricelist BSS per 26 Desember 2026, sudah termasuk pemasangan, backglass bawaan, dan tombol-tombolnya:
+
+- **iPhone 11:** Standart Rp550.000 (garansi 7 hari), Premium Rp675.000 (garansi 30 hari), Original Rp850.000 (garansi 60 hari).
+- **iPhone 11 Pro:** Standart Rp725.000 (garansi 7 hari), Premium Rp875.000 (garansi 30 hari), Original Rp975.000 (garansi 60 hari).
+- **iPhone 13:** Standart Rp550.000 (garansi 30 hari), Original Rp775.000 (garansi 60 hari).
+- **iPhone 14:** Standart Rp550.000 (garansi 30 hari), Premium Rp775.000 (garansi 60 hari), Original Rp1.100.000 (garansi 60 hari).
+
+Untuk tipe Standart, pengerjaannya sekitar 3 sampai 4 jam, jadi iPhone bisa dititip dan diambil di hari yang sama.
+
+## Beda Standart, Premium, dan Original
+
+- **Standart:** bahan kaca standart tapi tetap berkualitas, pilihan paling hemat.
+- **Premium:** bahan kaca premium, hasil lebih presisi dan rapi.
+- **Original:** housing original cabutan, presisi dan rapi, dengan prioritas pengerjaan.
+
+## Tips sebelum ganti housing
+
+1. Backup data dulu ke iCloud.
+2. Catat warna housing yang kamu inginkan, lalu tanyakan stoknya lewat WhatsApp.
+3. Kalau layar juga retak, sampaikan sekalian supaya teknisi bisa cek keduanya dalam satu kunjungan.
+
+## Service iPhone terdekat di Lumajang
+
+BSS.id menangani iPhone dari ganti LCD, baterai, port charger, kaca belakang, sampai housing. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim foto bodi iPhone kamu yang penyok ke WhatsApp 0823-3452-2055, tim BSS.id bantu tentukan perlu ganti housing atau cukup kaca belakang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
   }
 ]
 
