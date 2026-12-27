@@ -1965,6 +1965,45 @@ Untuk tipe Standart, pengerjaannya sekitar 3 sampai 4 jam, jadi iPhone bisa diti
 ## Service iPhone terdekat di Lumajang
 
 BSS.id menangani iPhone dari ganti LCD, baterai, port charger, kaca belakang, sampai housing. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim foto bodi iPhone kamu yang penyok ke WhatsApp 0823-3452-2055, tim BSS.id bantu tentukan perlu ganti housing atau cukup kaca belakang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 86,
+    slug: 'ganti-backdoor-iphone-14-14-pro-lumajang',
+    title: 'Kaca Belakang iPhone 14 dan 14 Pro Retak? Harga Ganti Backdoor di Lumajang dan Lama Pengerjaannya',
+    category: 'model',
+    tanggal: '2026-12-27',
+    keywords: ['ganti backdoor iphone 14 lumajang', 'kaca belakang iphone 14 pro retak', 'service iphone lumajang', 'service iphone terdekat', 'ganti kaca belakang iphone'],
+    excerpt: 'Kaca belakang iPhone 14 atau 14 Pro retak? Harga ganti backdoor di BSS.id Lumajang mulai Rp375.000, estimasi 3 sampai 4 jam.',
+    content: `Kaca belakang iPhone 14 dan 14 Pro gampang retak kalau HP jatuh telentang, apalagi tanpa casing. Retakannya mungkin kelihatan sepele, tapi pecahan kaca bisa melukai tangan, merusak casing, dan bikin debu atau air lebih gampang masuk. Di BSS.id Lumajang, kaca belakang iPhone 14 dan 14 Pro bisa diganti tanpa harus ganti seluruh body.
+
+## Kapan cukup ganti backdoor saja?
+
+Backdoor adalah kaca belakang iPhone. Ganti backdoor saja sudah cukup kalau yang retak hanya kaca belakang, frame atau bingkai samping tidak penyok, dan kamera, tombol, serta fungsi lain masih normal.
+
+Kalau frame ikut penyok atau bengkok, teknisi akan menyarankan [ganti housing iPhone](/articles/ganti-housing-iphone-lumajang). Semua dicek dulu di depan kamu, biaya dijelaskan sebelum dikerjakan.
+
+## Harga ganti backdoor iPhone 14 dan 14 Pro di BSS.id
+
+Harga dari pricelist BSS per 27 Desember 2026, sama untuk iPhone 14 dan iPhone 14 Pro:
+
+- **Standart:** Rp375.000, garansi lem 7 hari, estimasi 3 sampai 4 jam.
+- **Premium:** Rp550.000, garansi lem 30 hari, bahan Premium dan prioritas pengerjaan, estimasi 3 sampai 4 jam.
+
+Untuk pilihan Original, chat dulu lewat WhatsApp supaya dijelaskan detail garansinya. Harga backdoor tipe lain ada di [ganti backdoor iPhone Lumajang](/articles/ganti-backdoor-iphone-lumajang).
+
+## Kenapa pengerjaannya beberapa jam?
+
+Kaca belakang iPhone menempel kuat dengan lem di body. Kaca lama harus dilepas bersih dulu, sisa lem dibersihkan, lalu kaca baru dipasang dan direkatkan rapi. Proses ini butuh ketelitian, jadi estimasinya sekitar 3 sampai 4 jam. Kamu bisa titip HP sambil beraktivitas di sekitar kota Lumajang.
+
+## Tips supaya kaca belakang tidak retak lagi
+
+- Pakai casing yang bagian pinggirnya sedikit lebih tinggi dari kaca.
+- Hindari menaruh iPhone di saku belakang celana.
+- Jangan taruh HP telentang di permukaan kasar atau berpasir.
+
+## Service iPhone terdekat di Lumajang
+
+BSS.id melayani service iPhone untuk warga Lumajang dan sekitarnya, dari ganti LCD iPhone, baterai, port charger, sampai kaca belakang. Cek kerusakan gratis. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim foto retakan kaca belakang iPhone kamu lewat WhatsApp 0823-3452-2055 biar langsung dikasih gambaran biaya. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=[REDACTED-PAN]).`
   }
 ]
 
