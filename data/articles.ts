@@ -2004,6 +2004,51 @@ Kaca belakang iPhone menempel kuat dengan lem di body. Kaca lama harus dilepas b
 ## Service iPhone terdekat di Lumajang
 
 BSS.id melayani service iPhone untuk warga Lumajang dan sekitarnya, dari ganti LCD iPhone, baterai, port charger, sampai kaca belakang. Cek kerusakan gratis. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim foto retakan kaca belakang iPhone kamu lewat WhatsApp 0823-3452-2055 biar langsung dikasih gambaran biaya. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 87,
+    slug: 'iphone-mati-total-kena-air-hujan-lumajang',
+    title: 'iPhone Mati Total Kena Air Hujan di Lumajang? Pertolongan Pertama dan Cara Menyelamatkan Foto',
+    category: 'kerusakan',
+    tanggal: '2026-12-27',
+    keywords: ['iphone mati total kena air lumajang', 'iphone kena air hujan', 'iphone masuk air lumajang', 'servis iphone mati total lumajang', 'service iphone lumajang', 'service iphone terdekat'],
+    excerpt: 'iPhone mati total setelah kehujanan di motor? Ini pertolongan pertama yang benar dan cara BSS.id Lumajang membersihkan air agar iPhone dan foto bisa diselamatkan.',
+    content: `Musim hujan di Lumajang sering berakhir seperti ini: pulang nonton konser naik motor, hujan deras di jalan, iPhone di saku jaket ikut basah. Sampai rumah iPhone mati total, tidak mau nyala, padahal foto-foto konser tadi belum sempat di-backup. Kalau kamu sedang mengalami ini, tenang dulu. Banyak iPhone yang mati karena kena air masih bisa diselamatkan, asal penanganannya benar dan tidak ditunda.
+
+## Kenapa iPhone mati setelah kena air hujan?
+
+iPhone memang tahan cipratan, tapi bukan kebal air. Air hujan bisa masuk lewat port cas, lubang speaker, atau celah layar yang lemnya sudah tidak rapat, misalnya karena iPhone pernah jatuh atau pernah dibongkar. Begitu air menyentuh mesin yang sedang menyala, bisa terjadi korsleting dan iPhone langsung mati untuk melindungi dirinya. Sisa air yang tertinggal lama-lama membuat karat di mesin.
+
+## Lakukan ini segera
+
+- Jangan coba nyalakan berulang kali, dan jangan dicas dulu.
+- Lepas casing dan tempered glass, lalu keringkan bagian luar dengan kain kering.
+- Taruh iPhone dengan posisi port cas menghadap ke bawah.
+- Bawa ke teknisi secepatnya, idealnya di hari yang sama.
+
+## Yang sebaiknya jangan dilakukan
+
+- Memasukkan iPhone ke dalam beras. Cara ini tidak mengeringkan bagian dalam mesin.
+- Mengeringkan dengan hair dryer panas, karena panas bisa merusak layar dan baterai.
+- Menunggu berhari-hari supaya kering sendiri. Selama menunggu, karat terus menjalar.
+
+## Proses penanganan di BSS.id Lumajang
+
+Teknisi membongkar iPhone untuk melihat seberapa jauh air masuk. Karat di mesin dibersihkan dengan ultrasonic cleaner dan IPA, lalu dikeringkan dan dicek komponen per komponen. Biaya tergantung kerusakannya, jadi teknisi mengecek dulu dan menjelaskan biayanya sebelum dikerjakan. Penanganan lebih lengkap ada di [iPhone kena air Lumajang](/articles/iphone-kena-air-lumajang) dan [iPhone mati total Lumajang](/articles/iphone-mati-total-lumajang).
+
+## Apakah foto di iPhone bisa selamat?
+
+Kalau mesin iPhone bisa hidup lagi setelah dibersihkan, foto dan data biasanya masih ada. Peluangnya paling besar kalau iPhone cepat dibawa dan tidak dipaksa menyala dalam keadaan basah. Hasil setiap iPhone bisa berbeda, jadi teknisi akan menjelaskan kondisinya setelah dicek. Begitu iPhone menyala, langsung backup ke iCloud atau komputer.
+
+## Tips aman naik motor saat musim hujan
+
+- Simpan iPhone di plastik klip atau pouch anti air, bukan di saku jaket.
+- Aktifkan backup iCloud otomatis supaya foto tetap aman walau HP rusak.
+- Kalau terlanjur kehujanan, matikan iPhone dulu sebelum sampai rumah.
+
+## Service iPhone terdekat di Lumajang
+
+BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim pesan dulu lewat WhatsApp 0823-3452-2055, ceritakan kapan iPhone kena air dan apa yang sudah dilakukan. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
   }
 ]
 
