@@ -2003,7 +2003,7 @@ Kaca belakang iPhone menempel kuat dengan lem di body. Kaca lama harus dilepas b
 
 ## Service iPhone terdekat di Lumajang
 
-BSS.id melayani service iPhone untuk warga Lumajang dan sekitarnya, dari ganti LCD iPhone, baterai, port charger, sampai kaca belakang. Cek kerusakan gratis. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim foto retakan kaca belakang iPhone kamu lewat WhatsApp 0823-3452-2055 biar langsung dikasih gambaran biaya. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=[REDACTED-PAN]).`
+BSS.id melayani service iPhone untuk warga Lumajang dan sekitarnya, dari ganti LCD iPhone, baterai, port charger, sampai kaca belakang. Cek kerusakan gratis. BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim foto retakan kaca belakang iPhone kamu lewat WhatsApp 0823-3452-2055 biar langsung dikasih gambaran biaya. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
   }
 ]
 
