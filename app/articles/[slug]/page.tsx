@@ -3,8 +3,9 @@ import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { articles, Article } from '@/data/articles'
-import Navbar from '@/components/layout/Navbar'
-import Footer from '@/components/layout/Footer'
+import KartuArtikel from '@/components/KartuArtikel'
+import TombolWa from '@/components/TombolWa'
+import { idJudul, LABEL_KATEGORI, ringkas, tanggalIndo } from '@/lib/artikel'
 
 // Generate static params for all articles (SSG)
 export async function generateStaticParams() {
@@ -62,16 +63,16 @@ function teksInline(teks: string): React.ReactNode[] {
   while ((m = pola.exec(teks)) !== null) {
     if (m.index > akhir) hasil.push(teks.slice(akhir, m.index))
     if (m[1]) {
-      hasil.push(<strong key={m.index} className="text-white">{m[1]}</strong>)
+      hasil.push(<strong key={m.index}>{m[1]}</strong>)
     } else if (m[3].startsWith('/')) {
       hasil.push(
-        <Link key={m.index} href={m[3]} className="text-white underline underline-offset-4">
+        <Link key={m.index} href={m[3]}>
           {m[2]}
         </Link>
       )
     } else if (m[3].startsWith('https://')) {
       hasil.push(
-        <a key={m.index} href={m[3]} className="text-white underline underline-offset-4" target="_blank" rel="noopener">
+        <a key={m.index} href={m[3]} target="_blank" rel="noopener">
           {m[2]}
         </a>
       )
@@ -178,12 +179,10 @@ export default async function ArticlePage({
     ],
   }
 
-  const categoryLabels: Record<string, string> = {
-    layanan: 'Layanan',
-    kerusakan: 'Kerusakan',
-    model: 'Model iPhone',
-    teknis: 'Teknis',
-  }
+  const blok = article.content.split('\n\n').map((b) => b.trim()).filter(Boolean)
+  const subjudul = blok.filter((b) => b.startsWith('## ')).map((b) => b.slice(3))
+  const serupa = similarArticles.map((a) => a.id)
+  const terkait = relatedArticles.filter((a) => !serupa.includes(a.id))
 
   return (
     <>
@@ -196,170 +195,60 @@ export default async function ArticlePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <Navbar />
+      <article className="b-halaman">
+        <nav className="b-remah" aria-label="Breadcrumb">
+          <Link href="/">Beranda</Link> / <Link href="/articles">Artikel</Link> / <span>{LABEL_KATEGORI[article.category]}</span>
+        </nav>
+        <h1 className="b-judul-hal">{article.title}</h1>
+        <p className="b-lead">{article.excerpt}</p>
+        <p className="b-meta">
+          Tim BSS.id Lumajang
+          {article.tanggal && <> · <time dateTime={article.tanggal}>{tanggalIndo(article.tanggal)}</time></>}
+        </p>
 
-      <main className="min-h-screen bg-black pt-24 pb-16">
-        <article className="max-w-4xl mx-auto px-6">
-          {/* Breadcrumb */}
-          <nav className="mb-8">
-            <ol className="flex items-center gap-2 text-sm text-gray-500">
-              <li>
-                <Link href="/" className="hover:text-white transition">
-                  Home
-                </Link>
-              </li>
-              <li>/</li>
-              <li>
-                <Link href="/#articles" className="hover:text-white transition">
-                  Artikel
-                </Link>
-              </li>
-              <li>/</li>
-              <li className="text-gray-400 truncate max-w-[200px]">{article.title}</li>
+        {subjudul.length > 2 && (
+          <details className="b-faq b-daftar-isi">
+            <summary>Isi artikel</summary>
+            <ol>
+              {subjudul.map((s) => <li key={s}><a href={`#${idJudul(s)}`}>{s}</a></li>)}
             </ol>
-          </nav>
-
-          {/* Category Badge */}
-          <div className="mb-4">
-            <span className="inline-block px-3 py-1 bg-white/10 text-white text-xs font-semibold rounded-full">
-              {categoryLabels[article.category]}
-            </span>
-          </div>
-
-          {/* Title */}
-          <h1 className="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">
-            {article.title}
-          </h1>
-
-          {/* Excerpt */}
-          <p className="text-xl text-gray-400 mb-8 leading-relaxed">
-            {article.excerpt}
-          </p>
-
-          {/* Keywords */}
-          <div className="flex flex-wrap gap-2 mb-8">
-            {article.keywords.map((keyword) => (
-              <span
-                key={keyword}
-                className="px-3 py-1 bg-white/5 border border-white/10 text-gray-400 text-xs rounded-full"
-              >
-                {keyword}
-              </span>
-            ))}
-          </div>
-
-          {/* Content */}
-          <div className="prose prose-invert prose-lg max-w-none">
-            {article.content.split('\n\n').map((blok, index) => {
-              if (blok.startsWith('## ')) {
-                return (
-                  <h2 key={index} className="text-2xl font-bold text-white mt-10 mb-4">
-                    {blok.slice(3)}
-                  </h2>
-                )
-              }
-              const baris = blok.split('\n')
-              if (baris.every((b) => b.startsWith('- '))) {
-                return (
-                  <ul key={index} className="list-disc pl-6 text-gray-300 leading-relaxed mb-6 space-y-1">
-                    {baris.map((b, i) => (
-                      <li key={i}>{teksInline(b.slice(2))}</li>
-                    ))}
-                  </ul>
-                )
-              }
-              return (
-                <p key={index} className="text-gray-300 leading-relaxed mb-6">
-                  {teksInline(blok)}
-                </p>
-              )
-            })}
-          </div>
-
-          {/* CTA */}
-          <div className="mt-12 p-8 bg-gradient-to-r from-white/5 to-transparent border border-white/10 rounded-2xl">
-            <h3 className="text-2xl font-bold text-white mb-4">
-              Butuh Bantuan dengan iPhone Anda?
-            </h3>
-            <p className="text-gray-400 mb-6">
-              Konsultasi gratis dengan teknisi kami via WhatsApp. Kami siap membantu diagnosa dan memberikan estimasi biaya perbaikan.
-            </p>
-            <a
-              href={`https://csbss.online/`}
-              className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-semibold transition"
-            >
-              <i className="fab fa-whatsapp text-xl" />
-              Konsultasi Gratis via WhatsApp
-            </a>
-          </div>
-        </article>
-
-        {/* Related Articles */}
-        {relatedArticles.length > 0 && (
-          <section className="max-w-6xl mx-auto px-6 mt-16">
-            <h2 className="text-2xl font-bold text-white mb-8">
-              Artikel Terkait ({categoryLabels[article.category]})
-            </h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {relatedArticles.map((related) => (
-                <Link
-                  key={related.id}
-                  href={`/articles/${related.slug}`}
-                  className="group block p-6 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/10 transition"
-                >
-                  <h3 className="text-white font-semibold mb-2 group-hover:text-gray-300 transition line-clamp-2">
-                    {related.title}
-                  </h3>
-                  <p className="text-gray-500 text-sm line-clamp-3">
-                    {related.excerpt}
-                  </p>
-                </Link>
-              ))}
-            </div>
-          </section>
+          </details>
         )}
 
-        {/* Similar Articles */}
-        {similarArticles.length > 0 && (
-          <section className="max-w-6xl mx-auto px-6 mt-12">
-            <h2 className="text-2xl font-bold text-white mb-8">
-              Artikel dengan Topik Serupa
-            </h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              {similarArticles.map((similar) => (
-                <Link
-                  key={similar.id}
-                  href={`/articles/${similar.slug}`}
-                  className="group block p-6 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/10 transition"
-                >
-                  <span className="inline-block px-2 py-0.5 bg-white/10 text-gray-400 text-xs rounded mb-3">
-                    {categoryLabels[similar.category]}
-                  </span>
-                  <h3 className="text-white font-semibold mb-2 group-hover:text-gray-300 transition line-clamp-2">
-                    {similar.title}
-                  </h3>
-                  <p className="text-gray-500 text-sm line-clamp-2">
-                    {similar.excerpt}
-                  </p>
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Back to All Articles */}
-        <div className="max-w-6xl mx-auto px-6 mt-12 text-center">
-          <Link
-            href="/#articles"
-            className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition"
-          >
-            <i className="fas fa-arrow-left" />
-            Kembali ke Semua Artikel
-          </Link>
+        <div className="b-prosa">
+          {blok.map((b, i) => {
+            if (b.startsWith('## ')) return <h2 key={i} id={idJudul(b.slice(3))}>{b.slice(3)}</h2>
+            const baris = b.split('\n')
+            if (baris.every((x) => x.startsWith('- '))) {
+              return <ul key={i}>{baris.map((x, j) => <li key={j}>{teksInline(x.slice(2))}</li>)}</ul>
+            }
+            if (baris.every((x) => /^\d+\. /.test(x))) {
+              return <ol key={i}>{baris.map((x, j) => <li key={j}>{teksInline(x.replace(/^\d+\. /, ''))}</li>)}</ol>
+            }
+            return <p key={i}>{teksInline(b)}</p>
+          })}
         </div>
-      </main>
 
-      <Footer />
+        <aside className="b-cta-besar">
+          <h2>Mau langsung beres?</h2>
+          <p>Chat CS BSS, sebut tipe iPhone dan keluhannya. Konsultasi gratis.</p>
+          <TombolWa varian="terang" label="Chat CS lewat WhatsApp" pesan={`Halo BSS, saya baca artikel "${article.title}". Mau tanya:`} />
+        </aside>
+      </article>
+
+      {(similarArticles.length > 0 || terkait.length > 0) && (
+        <section className="b-seksi">
+          <h2 className="b-judul-seksi">Baca juga</h2>
+          <div className="b-grid-artikel">
+            {similarArticles.map((a, i) => <KartuArtikel key={a.id} a={ringkas(a)} i={i} />)}
+          </div>
+          {terkait.length > 0 && (
+            <ul className="b-tautan">
+              {terkait.map((a) => <li key={a.id}><Link href={`/articles/${a.slug}`}>{a.title}</Link></li>)}
+            </ul>
+          )}
+        </section>
+      )}
     </>
   )
 }

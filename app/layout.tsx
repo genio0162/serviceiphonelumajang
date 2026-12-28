@@ -1,16 +1,17 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter } from 'next/font/google'
+import { Hanken_Grotesk } from 'next/font/google'
 import './globals.css'
+import Footer from '@/components/Footer'
+import Navbar from '@/components/Navbar'
+import { WaMelayang } from '@/components/TombolWa'
 import { BISNIS, localBusinessJsonLd } from '@/lib/bisnis'
 
-const inter = Inter({ subsets: ['latin'], display: 'swap' })
+const hanken = Hanken_Grotesk({ subsets: ['latin'], display: 'swap' })
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
-  themeColor: '#000000',
+  themeColor: '#ffffff',
 }
 
 export const metadata: Metadata = {
@@ -135,26 +136,20 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="id" className="scroll-smooth">
+    <html lang="id">
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/favicon.ico" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
-          crossOrigin="anonymous"
-          referrerPolicy="no-referrer"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className={`${inter.className} bg-black text-premium-platinum antialiased selection:bg-white selection:text-black`}>
-        {children}
+      <body className={`b-root ${hanken.className}`}>
+        <Navbar />
+        <main className="b-main">{children}</main>
+        <Footer />
+        <WaMelayang />
       </body>
     </html>
   )
