@@ -256,12 +256,20 @@ html { scroll-behavior: smooth; }
 .b-prosa li::marker { color: var(--b-merah); font-weight: 800; }
 .b-prosa a, .b-tautan a { color: var(--b-merah); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .b-prosa strong { font-weight: 800; }
+.b-prosa img { display: block; width: 100%; max-width: 560px; height: auto; margin: 8px auto 24px; border-radius: 22px; }
 .b-tautan { margin-top: 24px; display: grid; gap: 10px; }
 
 .b-harga { margin: 36px 0 46px; background: var(--b-putih); border: var(--b-garis); border-radius: 22px; box-shadow: var(--b-bayang); overflow: hidden; }
 .b-harga-kepala { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 18px; background: var(--b-ink); color: #fff; }
 .b-harga-kepala h2 { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
 .b-harga-kepala .b-chip { color: var(--b-ink); }
+/* Kotak contoh harga di dalam artikel: jangan ikut gaya judul, daftar, dan tautan .b-prosa. */
+.b-prosa .b-harga { margin: 18px 0 26px; }
+.b-prosa .b-harga h2 { margin: 0; font-size: 22px; line-height: 1.2; letter-spacing: -0.02em; }
+.b-prosa .b-harga-list { list-style: none; margin: 0; padding: 0; }
+.b-prosa .b-harga-list li { margin-bottom: 0; }
+.b-prosa a.b-harga-tanya { white-space: nowrap; flex-shrink: 0; color: #0b2e17; text-decoration: none; font-weight: 800; }
+.b-prosa .b-harga-catatan { margin-bottom: 0; }
 .b-harga-kepala .b-cari { margin: 0; }
 .b-harga-baris { padding: 14px 18px; border-top: 2px dashed rgba(17, 17, 17, 0.18); display: grid; gap: 10px; }
 .b-harga-baris:first-child { border-top: 0; }

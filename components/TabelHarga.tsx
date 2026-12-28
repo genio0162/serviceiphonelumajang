@@ -10,7 +10,7 @@ const AWAL = 8
 const WARNA: Record<string, string> = { standart: 'std', premium: 'pre', oled: 'oled' }
 
 /** Tabel harga satu layanan. Semua tipe ada di HTML; yang belum tampil hanya disembunyikan. */
-export default function TabelHarga({ judul, layanan, daftar }: { judul: string; layanan: string; daftar: DaftarHarga }) {
+export default function TabelHarga({ judul, layanan, daftar, contoh = false }: { judul: string; layanan: string; daftar: DaftarHarga; contoh?: boolean }) {
   const [cari, setCari] = useState('')
   const [semua, setSemua] = useState(false)
 
@@ -24,14 +24,16 @@ export default function TabelHarga({ judul, layanan, daftar }: { judul: string; 
       <div className="b-harga-kepala">
         <h2>{judul}</h2>
         <span className="b-chip b-chip-lime">{daftar.langsung ? 'Dari database toko' : `Harga ${TANGGAL_HARGA}`}</span>
-        <input
-          type="search"
-          className="b-cari"
-          placeholder="Cari tipe: 13 Pro, XR..."
-          aria-label="Cari tipe iPhone"
-          value={cari}
-          onChange={(e) => setCari(e.target.value)}
-        />
+        {!contoh && (
+          <input
+            type="search"
+            className="b-cari"
+            placeholder="Cari tipe: 13 Pro, XR..."
+            aria-label="Cari tipe iPhone"
+            value={cari}
+            onChange={(e) => setCari(e.target.value)}
+          />
+        )}
       </div>
       <ul className="b-harga-list">
         {daftar.baris.map(([tipe, varian]) => (

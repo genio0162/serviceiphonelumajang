@@ -4,8 +4,10 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { articles, Article } from '@/data/articles'
 import KartuArtikel from '@/components/KartuArtikel'
+import TabelHarga from '@/components/TabelHarga'
 import TombolWa from '@/components/TombolWa'
 import { idJudul, LABEL_KATEGORI, ringkas, tanggalIndo } from '@/lib/artikel'
+import { ambilHarga } from '@/lib/harga'
 
 // Generate static params for all articles (SSG)
 export async function generateStaticParams() {
@@ -83,6 +85,24 @@ function teksInline(teks: string): React.ReactNode[] {
   }
   if (akhir < teks.length) hasil.push(teks.slice(akhir))
   return hasil
+}
+
+// [[harga:Baterai:13,12,XR]] di isi artikel menjadi kotak contoh harga dari
+// pricelist toko, hanya untuk tipe yang disebut.
+const HARGA_ARTIKEL: Record<string, { cari: string; judul: string; layanan: string }> = {
+  LCD: { cari: 'lcd iphone', judul: 'Ganti LCD', layanan: 'ganti LCD iPhone' },
+  Baterai: { cari: 'baterai iphone', judul: 'Ganti baterai', layanan: 'ganti baterai iPhone' },
+  Kamera: { cari: 'kamera iphone', judul: 'Ganti kamera belakang', layanan: 'ganti kamera iPhone' },
+}
+const POLA_HARGA = /^\[\[harga:(\w+):([^\]]+)\]\]$/
+const POLA_GAMBAR = /^\[\[gambar:(\/[^|\]]+)\|([^\]]+)\]\]$/
+
+async function KotakHarga({ kategori, tipe }: { kategori: string; tipe: string[] }) {
+  const k = HARGA_ARTIKEL[kategori]
+  if (!k) return null
+  const semua = await ambilHarga(k.cari, kategori)
+  const baris = semua.baris.filter(([t]) => tipe.includes(t))
+  return baris.length > 0 ? <TabelHarga judul={k.judul} layanan={k.layanan} daftar={{ ...semua, baris }} contoh /> : null
 }
 
 // Get related articles based on category
@@ -218,6 +238,11 @@ export default async function ArticlePage({
         <div className="b-prosa">
           {blok.map((b, i) => {
             if (b.startsWith('## ')) return <h2 key={i} id={idJudul(b.slice(3))}>{b.slice(3)}</h2>
+            const harga = b.match(POLA_HARGA)
+            if (harga) return <KotakHarga key={i} kategori={harga[1]} tipe={harga[2].split(',').map((x) => x.trim())} />
+            const gambar = b.match(POLA_GAMBAR)
+            // eslint-disable-next-line @next/next/no-img-element
+            if (gambar) return <img key={i} src={gambar[1]} alt={gambar[2]} width={1000} height={1188} />
             const baris = b.split('\n')
             if (baris.every((x) => x.startsWith('- '))) {
               return <ul key={i}>{baris.map((x, j) => <li key={j}>{teksInline(x.slice(2))}</li>)}</ul>

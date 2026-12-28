@@ -1,6 +1,7 @@
 import type { Article } from '@/data/articles'
 
 export const LABEL_KATEGORI: Record<Article['category'], string> = {
+  tips: 'Tips & trik',
   harga: 'Harga',
   kerusakan: 'Kerusakan',
   model: 'Tipe iPhone',

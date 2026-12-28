@@ -32,6 +32,9 @@ export function GET() {
     '',
     '## Kerusakan',
     ...per('kerusakan'),
+    '',
+    '## Tips dan trik iPhone',
+    ...per('tips'),
   ].join('\n')
 
   return new Response(isi + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } })

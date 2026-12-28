@@ -2,7 +2,7 @@ export interface Article {
   id: number
   slug: string
   title: string
-  category: 'layanan' | 'kerusakan' | 'model' | 'teknis' | 'wilayah' | 'harga'
+  category: 'layanan' | 'kerusakan' | 'model' | 'teknis' | 'wilayah' | 'harga' | 'tips'
   /** Tanggal terbit, format YYYY-MM-DD. */
   tanggal?: string
   keywords: string[]
@@ -2141,6 +2141,502 @@ iPhone dicek langsung di depan kamu untuk memastikan masalahnya memang di layar.
 
 BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kami melayani Lumajang kota, Klakah, Randuagung, Jatiroto, Pasirian, dan sekitarnya. Kirim foto atau video layar yang bergaris lewat WhatsApp 0823-3452-2055, supaya teknisi bisa bantu menilai sebelum kamu datang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
 
+  },
+  {
+    id: 90,
+    slug: 'fitur-tersembunyi-iphone-tips-trik',
+    title: '25 Fitur Tersembunyi iPhone yang Jarang Orang Tahu, Wajib Coba Hari Ini',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['fitur tersembunyi iphone', 'tips dan trik iphone', 'trik iphone', 'cara pakai iphone', 'fitur rahasia iphone', 'tips iphone gen z'],
+    excerpt: 'Ketuk punggung iPhone buat screenshot, spasi jadi trackpad, foto jadi stiker. Ini 25 fitur tersembunyi iPhone, lengkap dengan cara dan iOS yang dibutuhkan.',
+    content: `Udah pakai iPhone bertahun-tahun, tapi yang kepakai cuma kamera, WhatsApp, sama TikTok? Sayang banget. Banyak fitur seru yang ngumpet di menu Pengaturan dan nggak pernah dikasih tahu waktu beli. Semua trik di bawah sudah dicocokkan ke panduan resmi Apple. Nama menunya ikut iPhone berbahasa Indonesia, jadi tinggal ikuti.
+
+[[gambar:/artikel/fitur-tersembunyi-iphone.png|Gambar kartun empat trik iPhone: ketuk punggung untuk screenshot, tahan spasi untuk menggeser kursor, foto jadi stiker, dan iPhone jadi jam meja]]
+
+Cek dulu versi iOS kamu di **Pengaturan > Umum > Mengenai**, karena beberapa trik butuh iOS yang lebih baru.
+
+## Trik jari yang bikin temanmu melongo
+
+- **Ketuk punggung iPhone:** ketuk dua atau tiga kali di belakang bodi, langsung screenshot, senter, atau buka app. Atur di **Pengaturan > Aksesibilitas > Sentuh > Ketuk Bagian Belakang**. Butuh iPhone 8 ke atas dengan iOS 14 ke atas.
+- **Spasi jadi trackpad:** tahan tombol spasi, lalu geser. Kursor pindah persis ke huruf yang mau dibetulkan.
+- **Salin pakai tiga jari:** cubit tiga jari untuk menyalin, renggangkan tiga jari untuk menempel.
+- **Batal salah ketik:** geser tiga jari ke kiri untuk mengurungkan, ke kanan untuk mengulang.
+- **Pilih teks secepat kilat:** ketuk dua kali untuk satu kata, ketuk tiga kali untuk satu paragraf.
+- **Ngetik satu tangan:** tahan tombol emoji di papan ketik, lalu pilih papan ketik rata kiri atau kanan. Jempol nggak perlu melar lagi.
+- **Papan ketik bergetar halus:** nyalakan **Haptik** di **Pengaturan > Bunyi & Haptik > Umpan Balik Papan Ketik**. Ngetik terasa kayak mencet tombol beneran.
+- **Ketik singkatan, keluar kalimat panjang:** misalnya ketik "almt", keluar alamat rumah lengkap. Buat di **Pengaturan > Umum > Papan Ketik > Penggantian Teks**.
+
+## Trik buat chat dan medsos
+
+- **Foto jadi stiker:** buka foto, tahan objeknya sampai menyala, lepas, lalu pilih **Tambah Stiker**. Bisa dikasih efek juga. Butuh iPhone XR atau XS ke atas dengan iOS 17 ke atas.
+- **Jadwalkan pesan:** di app Pesan, ketuk tombol tambah, pilih **Kirim Nanti**. Bisa sampai 14 hari ke depan, pas buat ucapan ulang tahun jam 00.00. Khusus iMessage, iOS 18 ke atas.
+- **Salin sebagian isi chat:** di app Pesan, tahan gelembungnya, lalu pilih opsi untuk memilih teks. Bisa ambil nomor resinya saja, nggak harus satu pesan. Butuh iOS 26 ke atas.
+- **Screenshot satu halaman penuh:** screenshot di Safari, ketuk gambar kecilnya, lalu pilih **Halaman penuh**. Nggak perlu lagi kirim 12 screenshot.
+- **Rekam layar plus suara kamu:** buka Pusat Kontrol, tahan tombol rekam layar, nyalakan mikrofon, lalu mulai. Cocok buat bikin tutorial.
+
+## Trik yang kepakai tiap hari
+
+- **Cari judul lagu tanpa pasang app:** tambahkan kontrol **Kenali Musik** di Pusat Kontrol. Ada lagu enak di kafe, tinggal ketuk.
+- **Lagu sendiri jadi nada dering:** simpan file MP3 atau M4A di bawah 30 detik di app **File**, tahan filenya, ketuk bagikan, lalu pilih opsi jadikan nada dering. Nggak perlu komputer lagi. Butuh iOS 26 ke atas.
+- **Bagi Wi-Fi tanpa sebut kata sandi:** buka app **Kata Sandi**, pilih **Wi-Fi**, pilih jaringannya, lalu **Tampilkan Kode QR Jaringan**. Teman tinggal scan. Butuh iOS 18 ke atas.
+- **iPhone jadi jam meja:** cas iPhone, letakkan menyamping dalam keadaan terkunci. Itu namanya **Siaga**, bisa menampilkan jam, foto, atau kalender. Butuh iOS 17 ke atas.
+- **Suara hujan buat tidur atau belajar:** nyalakan **Bunyi Latar Belakang** dari Pusat Kontrol. Gratis dan tanpa iklan.
+- **Atur lama tunda alarm:** nggak harus 9 menit lagi. Mulai iOS 26, lama tundanya bisa kamu pilih sendiri saat mengedit alarm.
+- **Diingatkan telepon balik:** di app Telepon, geser panggilan tak terjawab ke kiri, ketuk ikon jam, lalu pilih waktunya. Butuh iOS 26 ke atas.
+- **Senter bisa diatur terangnya:** nyalakan senter, lalu seret gambar senter di layar ke atas atau ke bawah.
+- **Peta tanpa internet:** di app **Peta**, ketuk fotomu, pilih **Peta Offline**, lalu unduh daerahnya sebelum naik gunung. Belum tersedia di semua wilayah, jadi cek dulu.
+- **Hapus foto dobel sekali ketuk:** buka **Foto > Koleksi > Utilitas > Duplikat**, lalu **Gabungkan**. Memori langsung lega. Butuh iOS 16 ke atas.
+- **Hitung kurs dan satuan:** buka Kalkulator, ganti mode, pilih **Konversi**. Pas buat yang suka belanja dari luar negeri. Butuh iOS 18 ke atas.
+- **Anti mabuk main HP di mobil:** nyalakan **Petunjuk Gerakan Kendaraan** di **Pengaturan > Aksesibilitas > Gerakan**. Muncul titik kecil di pinggir layar yang bergerak mengikuti mobil, dan ini dibuat Apple untuk mengurangi mual. Butuh iOS 18 ke atas.
+
+## Kok punyaku nggak ada menunya?
+
+Biasanya karena dua hal: iOS belum diperbarui, atau tipe iPhone-nya memang belum mendukung. iPhone XR, XS, dan XS Max berhenti di iOS 18, sedangkan iPhone 11 ke atas masih kebagian iOS 27. Coba cek **Pengaturan > Umum > Pembaruan Perangkat Lunak**.
+
+Kalau Ketuk Bagian Belakang atau geser tiga jari sering nggak kebaca, coba lepas casing tebalnya dulu. Kalau layarnya memang suka mati rasa atau jalan sendiri, baca [iPhone ghost touch dan penyebabnya](/articles/iphone-ghost-touch-lumajang).
+
+## Contoh harga ganti LCD iPhone di BSS
+
+Trik jari nggak bakal enak kalau layarnya retak. Ini contoh harga beberapa tipe, sudah termasuk pemasangan.
+
+[[harga:LCD:14,13,12,11,XR]]
+
+Tipe iPhone kamu nggak ada di daftar? [Tanya harganya lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20tipe%20iPhone%20saya%20tidak%20ada%20di%20daftar%20harga%20LCD.%20Tipe%20saya%3A%20), sebut tipe dan keluhannya.
+
+## Lanjut baca
+
+- [Trik kamera iPhone biar konten makin niat](/articles/trik-kamera-iphone-buat-konten-tiktok-instagram)
+- [Cara bikin baterai iPhone irit seharian](/articles/cara-menghemat-baterai-iphone-seharian)
+- [Setelan privasi iPhone biar nggak dikepoin](/articles/setelan-privasi-iphone-anti-kepo)`
+  },
+  {
+    id: 91,
+    slug: 'cara-menghemat-baterai-iphone-seharian',
+    title: 'Baterai iPhone Cepat Habis? 15 Cara Bikin Irit Seharian yang Beneran Ngaruh',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['cara menghemat baterai iphone', 'baterai iphone cepat habis', 'baterai iphone boros', 'mode daya rendah iphone', 'tips baterai iphone', 'ganti baterai iphone lumajang'],
+    excerpt: 'Baterai iPhone boros padahal baru siang? Ini 15 cara hemat baterai yang benar-benar ngaruh menurut Apple, dari kecerahan layar sampai sinyal lemah.',
+    content: `Baru jam dua siang, baterai tinggal 20%. Relate? Sebelum nyalahin iPhone-nya, coba 15 langkah ini dulu. Yang ditulis di sini cuma yang memang ada dasarnya dari Apple atau hasil penelitian, bukan mitos yang muter-muter di grup.
+
+[[gambar:/artikel/baterai-iphone-irit.png|Gambar kartun empat cara hemat baterai iPhone: redupkan layar, pakai Wi-Fi, Mode Daya Rendah, dan kurangi notifikasi]]
+
+## Layar dulu, karena paling gampang
+
+- **Turunkan kecerahan, bukan kontras.** Banyak yang ngira mengatur kontras bikin irit. Menu **Tingkatkan Kontras** itu gunanya supaya tulisan lebih mudah dibaca. Yang disebut Apple memperpanjang baterai adalah meredupkan layar. Buka Pusat Kontrol, geser tombol matahari ke bawah.
+- **Nyalakan Kecerahan Otomatis.** Letaknya agak ngumpet: **Pengaturan > Aksesibilitas > Tampilan & Ukuran Teks**, paling bawah. Apple bilang mematikannya bisa bikin daya lebih boros.
+- **Percepat layar mati.** Atur **Kunci-Auto** ke 30 detik atau 1 menit di **Pengaturan > Tampilan & Kecerahan**.
+- **Mode Gelap, tapi lihat tipe iPhone-mu.** Mode Gelap cuma irit di layar OLED, yaitu iPhone X, XS, 11 Pro, dan seri 12 ke atas selain SE. Di iPhone XR, 11, dan SE layarnya LCD, jadi hampir nggak ada bedanya.
+
+Seberapa irit Mode Gelap? Penelitian Purdue University di beberapa HP Android berlayar OLED menemukan hematnya cuma sekitar 3 sampai 9 persen saat kecerahan 30 sampai 50 persen. Saat kecerahan mentok 100 persen, hematnya bisa 39 sampai 47 persen. Jadi paling kerasa waktu kamu di luar ruangan.
+
+## Sinyal dan internet
+
+- **Pakai Wi-Fi kalau ada.** Menurut Apple, Wi-Fi lebih hemat daya daripada data seluler.
+- **Mode Pesawat di tempat susah sinyal.** iPhone yang terus nyari sinyal itu boros. Lagi naik gunung atau di daerah blank spot, nyalakan saja kalau nggak butuh telepon.
+- **5G Otomatis.** Untuk iPhone 12 ke atas, buka **Pengaturan > Seluler > Pilihan Data Seluler > Suara & Data**, lalu pilih 5G Otomatis.
+
+## App yang diam-diam makan daya
+
+- **Cari pelakunya.** Buka **Pengaturan > Baterai**, gulir ke bawah, dan lihat app mana yang paling banyak pakai baterai.
+- **Ikuti saran dari iPhone.** Di halaman yang sama kadang muncul saran, misalnya kecerahan terlalu tinggi atau layar terlalu lama menyala. Ketuk dan ikuti.
+- **Batasi app di latar belakang.** Di **Pengaturan > Umum**, buka penyegaran app di latar belakang (Background App Refresh), lalu matikan untuk app yang nggak penting.
+- **Kurangi notifikasi.** Tiap notifikasi masuk, layar menyala. Matikan notif dari game dan toko online yang nggak kamu baca juga.
+
+## Tombol penyelamat
+
+- **Mode Daya Rendah.** Nyalakan dari Pusat Kontrol, nggak perlu nunggu 20%. Layar jadi lebih redup, layar mati lebih cepat, dan aktivitas latar belakang dikurangi. Mode ini mati sendiri setelah baterai terisi 80%.
+- **Daya Adaptif (Adaptive Power).** Ada di **Pengaturan > Baterai > Mode Daya** untuk iPhone 15 Pro, seri 16, dan yang lebih baru dengan iOS 26 ke atas. iPhone belajar kebiasaanmu minimal 7 hari, lalu menyesuaikan sendiri di hari yang berat.
+- **Suruh Siri.** Tangan lagi penuh? Minta Siri menyalakan Mode Daya Rendah.
+- **Intip sisa waktu cas.** Mulai iOS 26, buka **Pengaturan > Baterai** saat dicas untuk melihat perkiraan berapa lama lagi penuh. Jadi tahu cukup nggak dicas sambil mandi.
+
+## Habis update iOS kok malah boros?
+
+Wajar. Setelah update, iPhone masih mengerjakan banyak hal di belakang layar. Apple menyarankan tunggu beberapa hari, baru dicek lagi.
+
+## Kapan berarti baterainya yang minta diganti
+
+Buka **Pengaturan > Baterai**, lalu **Kesehatan Baterai** (iPhone 15 ke atas) atau **Kesehatan & Pengisian Daya Baterai** (iPhone 14 ke bawah). Kalau muncul tulisan servis, HP mati sendiri padahal baterai masih ada, atau sudah irit tapi tetap ngedrop, setelan apa pun nggak akan banyak menolong. Baca juga [mitos dan fakta merawat baterai iPhone](/articles/mitos-fakta-merawat-baterai-iphone).
+
+Kalau layar atau bodi belakang mulai terangkat, itu bisa jadi baterai kembung. Jangan ditekan, jangan dicas, langsung bawa ke teknisi.
+
+## Contoh harga ganti baterai iPhone di BSS
+
+Sudah termasuk pemasangan, dan pengerjaannya sekitar 45 menit sampai 1,5 jam.
+
+[[harga:Baterai:14,13,12,11,XR]]
+
+Tipe iPhone kamu nggak ada di daftar? [Tanya harga baterainya lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20tipe%20iPhone%20saya%20tidak%20ada%20di%20daftar%20harga%20baterai.%20Tipe%20saya%3A%20). Penjelasan pilihan baterainya ada di [ganti baterai iPhone Lumajang](/articles/ganti-baterai-iphone-lumajang).`
+  },
+  {
+    id: 92,
+    slug: 'mitos-fakta-merawat-baterai-iphone',
+    title: '9 Mitos Baterai iPhone yang Masih Dipercaya, Plus Cara Merawatnya Biar Awet',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['mitos baterai iphone', 'cara merawat baterai iphone', 'battery health iphone turun', 'cas iphone semalaman', 'batas pengisian daya iphone', 'ganti baterai iphone lumajang'],
+    excerpt: 'Cas semalaman bikin rusak? Tutup semua app bikin irit? Ini 9 mitos baterai iPhone, jawaban dari Apple, dan cara menjaga battery health.',
+    content: `"Jangan dicas semalaman, nanti meledak." "Tutup semua app biar irit." Pasti pernah dengar. Masalahnya, sebagian nasihat itu salah, dan ada yang malah bikin baterai lebih boros. Yuk dibedah satu-satu.
+
+[[gambar:/artikel/mitos-baterai-iphone.png|Gambar kartun mitos dan fakta baterai iPhone: tutup app, cas semalaman, bahaya panas, dan batas pengisian 80%]]
+
+## Mitos 1: Menutup semua app bikin baterai irit
+
+**Salah.** App yang nggak kamu buka umumnya dibekukan oleh iPhone. Waktu ada pengguna yang bertanya apakah perlu menutup app demi baterai, Craig Federighi, petinggi software Apple, menjawab singkat: "no and no." Tutup app kalau macet saja.
+
+## Mitos 2: Cas semalaman merusak baterai
+
+**Tidak sesederhana itu.** Apple bilang mengecas semalaman boleh, karena iPhone berhenti mengisi saat penuh. Yang jadi musuh adalah panas. Jadi jangan dicas di bawah bantal, dan lepas casing kalau HP terasa panas.
+
+## Mitos 3: Baterai harus habis sampai 0% dulu
+
+**Salah.** Baterai iPhone memakai lithium-ion. Mengecas sedikit-sedikit sepanjang hari nggak merusak. Satu siklus dihitung dari total pemakaian 100%, bukan dari berapa kali kamu colok.
+
+## Mitos 4: Mode Gelap pasti irit di semua iPhone
+
+**Tergantung layarnya.** Hematnya terasa di layar OLED, terutama saat layar terang. Di iPhone XR, 11, dan SE yang layarnya LCD, hampir nggak ada bedanya.
+
+## Mitos 5: Mengubah kontras bikin baterai awet
+
+**Salah sasaran.** Tingkatkan Kontras dibuat supaya tulisan lebih mudah dibaca. Yang ngaruh ke baterai adalah **kecerahan** layar.
+
+## Mitos 6: Wi-Fi dan Bluetooth harus dimatikan terus
+
+**Nggak perlu.** Menurut Apple, keduanya hanya memakai sedikit sekali daya saat menganggur. Malah internetan lewat Wi-Fi lebih hemat daripada lewat data seluler.
+
+## Mitos 7: HP panas dimasukkan kulkas biar cepat dingin
+
+**Jangan.** Perubahan suhu mendadak bisa menimbulkan embun, dan air adalah musuh mesin. Cukup lepas casing, cabut charger, dan taruh di tempat teduh. Kalau sering panas tanpa sebab, baca [penyebab iPhone panas](/articles/iphone-panas-lumajang).
+
+## Mitos 8: Battery health turun berarti baterainya jelek
+
+**Turun itu normal.** Semua baterai menua. Menurut Apple, baterai iPhone 14 ke bawah dirancang menyisakan 80% kapasitas setelah 500 siklus penuh, dan iPhone 15 setelah 1.000 siklus, dalam kondisi ideal.
+
+## Mitos 9: Semua charger sama saja
+
+**Beda.** Charger kabel 7,5 watt ke bawah bikin pengisian lambat, dan iPhone menandainya sebagai **Pengisi Daya Lambat** di **Pengaturan > Baterai**. Pakai charger dan kabel yang layak, dan jangan mengecas kalau port-nya basah.
+
+## Cara merawat yang memang ngaruh
+
+- **Jauhkan dari panas.** Apple menyebut suhu paling pas 16 sampai 22 derajat, dan menyarankan jangan memakai atau mengecas di atas 35 derajat. Jadi jangan ditinggal di dasbor mobil atau jok motor yang kena matahari.
+- **Pasang batas 80%.** Untuk iPhone 15 ke atas, buka **Pengaturan > Baterai > Pengisian Daya**, lalu pilih batas 80 sampai 95 persen. Cocok buat kamu yang sering di dekat colokan.
+- **Biarkan pengisian optimal menyala.** Fitur bawaan ini menahan pengisian di 80% dan melanjutkannya menjelang jam kamu biasa mencabut.
+- **Mau disimpan lama?** Isi sekitar 50%, matikan, lalu simpan di tempat sejuk. Isi lagi tiap 6 bulan.
+
+Mau yang praktis buat dipakai hari ini? Lanjut ke [15 cara bikin baterai iPhone irit seharian](/articles/cara-menghemat-baterai-iphone-seharian).
+
+## Kalau sudah waktunya ganti
+
+Tandanya: muncul tulisan servis di menu kesehatan baterai, HP mati sendiri, atau kapasitasnya sudah di bawah 80% dan kamu kewalahan nyari colokan. Ini contoh harganya di BSS, sudah termasuk pemasangan.
+
+[[harga:Baterai:13 Pro,13,12 Pro,11,XR]]
+
+Tipe lain? [Tanya lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20mau%20tanya%20harga%20ganti%20baterai%20iPhone.%20Tipe%20saya%3A%20), sebut tipe iPhone dan angka battery health-nya.`
+  },
+  {
+    id: 93,
+    slug: 'trik-kamera-iphone-buat-konten-tiktok-instagram',
+    title: '20 Trik Kamera iPhone Biar Konten TikTok dan Instagram Kamu Makin Niat',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['trik kamera iphone', 'tips foto iphone', 'cara edit video iphone', 'kamera iphone buat tiktok', 'tips konten iphone', 'kamera iphone blur'],
+    excerpt: 'Foto miring, video goyang, wajah gelap? Ini 20 trik kamera iPhone buat konten TikTok dan Instagram, tanpa beli alat dan tanpa app tambahan.',
+    content: `Konten bagus nggak harus pakai iPhone terbaru. Seringnya cuma karena setelannya belum disentuh. Ini 20 trik kamera bawaan iPhone, dari yang paling gampang.
+
+[[gambar:/artikel/trik-kamera-iphone.png|Gambar kartun empat trik kamera iPhone: grid, kunci fokus, foto malam, dan tahan tombol untuk merekam]]
+
+## Setel sekali, enak selamanya
+
+- **Nyalakan Grid dan Level.** Buka **Pengaturan > Kamera**, nyalakan **Grid** dan **Level**. Garisnya membantu posisi objek, dan foto nggak miring lagi.
+- **Selfie nggak kebalik.** Di menu yang sama, nyalakan **Cerminkan Kamera Depan**. Hasilnya sama dengan yang kamu lihat di layar.
+- **Tekan volume buat beruntun.** Nyalakan **Gunakan Volume Naik untuk Foto Beruntun**. Tahan tombolnya waktu teman lompat, lalu pilih yang paling pas.
+- **Warna nggak loncat-loncat.** Di **Pengaturan > Kamera > Rekam Video**, nyalakan **Kunci Imbang Putih** supaya warna video tetap sama saat cahaya berubah.
+- **Lap lensanya.** Sepele, tapi foto berkabut sering cuma karena sidik jari.
+
+## Trik saat motret
+
+- **Kunci fokus dan cahaya.** Tahan jari di objek sampai muncul **Kunci AE/AF**, lalu geser naik atau turun buat mengatur terang. Ampuh buat foto dengan cahaya dari belakang.
+- **Timer 3, 5, atau 10 detik.** Taruh HP, lari ke posisi, nggak perlu minta tolong orang.
+- **Malam jangan pakai flash.** Mulai iPhone 11, Mode Malam menyala sendiri di tempat gelap. Kuncinya satu: tangan diam sampai selesai.
+- **Foto super dekat.** Dekatkan sampai sekitar 2 cm, kamera pindah ke mode makro sendiri. Ini hanya ada di model yang mendukung, misalnya iPhone 13 Pro, 14 Pro, 15 Pro, dan 16.
+- **Air terjun halus kayak sutra.** Potret pakai Live Photo, buka fotonya, ketuk **Live**, lalu pilih **Pencahayaan Lama**. Coba di Tumpak Sewu, hasilnya beda.
+
+## Trik saat bikin video
+
+- **Tahan tombol rana.** Dari mode Foto, tahan tombolnya, langsung merekam. Geser ke gambar gembok supaya jarimu bebas.
+- **Foto sambil merekam.** Waktu video jalan, ketuk tombol putih di layar. Dapat video dan fotonya sekaligus.
+- **Ganti kualitas tanpa buka Pengaturan.** Di mode Video, ketuk angka resolusi dan fps di atas layar.
+- **Jeda di tengah rekaman.** Di iOS terbaru ada tombol **Jeda**, jadi beberapa adegan langsung nyambung dalam satu video.
+- **Jalan sambil rekam tetap halus.** Pakai **Mode Aksi** di iPhone 14 ke atas.
+- **Latar blur ala film.** Pakai mode **Sinematik** di iPhone 13 ke atas. Titik fokusnya masih bisa diganti setelah direkam.
+- **Slo-mo di bagian tertentu saja.** Rekam di mode **Slo-mo**, buka videonya, ketuk **Edit**, lalu geser garis untuk memilih bagian yang lambat.
+- **Awan bergerak cepat.** Pakai mode **Selang Waktu** dan sandarkan HP supaya nggak goyang. Matahari terbit di Lumajang cocok banget.
+- **AirPods jadi remote kamera.** Tekan batang AirPods untuk memotret atau mulai merekam. Butuh AirPods 4 atau AirPods Pro 2 ke atas dengan iOS 26 ke atas.
+- **Ambil foto dari video.** Di iOS 27, putar video, jeda di momen terbaik, ketuk tombol titik tiga, lalu **Simpan Bingkai Video sebagai Foto**. Kualitasnya lebih baik daripada screenshot.
+
+## Bonus: rekam layar buat tutorial
+
+Buka Pusat Kontrol, tahan tombol rekam layar, dan nyalakan mikrofon kalau mau sambil ngomong. Trik lain ada di [25 fitur tersembunyi iPhone](/articles/fitur-tersembunyi-iphone-tips-trik).
+
+## Sudah dicoba semua tapi masih blur?
+
+Coba bandingkan: lepas casing dan pelindung lensa, bersihkan lensa, lalu foto lagi. Kalau tetap blur, bergetar, atau layarnya hitam, kemungkinan modul kameranya yang bermasalah. Penjelasannya ada di [iPhone kamera tidak berfungsi](/articles/iphone-kamera-tidak-berfungsi-lumajang).
+
+## Contoh harga ganti kamera belakang iPhone di BSS
+
+[[harga:Kamera:15,13 Pro,13,11 Pro,XR]]
+
+Tipe kamu nggak ada di daftar? [Tanya harganya lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20kamera%20iPhone%20saya%20bermasalah.%20Tipe%20saya%3A%20). Kirim sekalian contoh foto yang blur, biar CS lebih gampang bantu.`
+  },
+  {
+    id: 94,
+    slug: 'setelan-privasi-iphone-anti-kepo',
+    title: 'Anti Kepo! 14 Setelan Privasi iPhone yang Wajib Kamu Nyalakan',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['setelan privasi iphone', 'cara mengunci aplikasi iphone', 'menyembunyikan aplikasi iphone', 'menyembunyikan foto iphone', 'iphone hilang dicuri', 'tips keamanan iphone'],
+    excerpt: 'Teman pinjam HP, galeri ikut dibuka? Kunci app, sembunyikan foto, dan siapkan iPhone sebelum hilang dengan 14 setelan privasi ini.',
+    content: `Pernah minjemin HP buat lihat satu foto, eh galerinya digeser terus? Atau khawatir isi HP kebuka kalau sampai hilang? Tenang, iPhone sudah punya tamengnya. Tinggal dinyalakan.
+
+[[gambar:/artikel/privasi-iphone.png|Gambar kartun empat setelan privasi iPhone: kunci app, sembunyikan foto, matikan Lokasi Tepat, dan Perlindungan Perangkat Dicuri]]
+
+## Biar aman waktu HP dipinjam
+
+- **Kunci app pakai wajah.** Tahan ikon app di Layar Utama, lalu pilih opsi wajibkan Face ID. Butuh iOS 18 ke atas.
+- **Sembunyikan app sekalian.** Dari menu yang sama ada pilihan sembunyikan. App pindah ke folder **Tersembunyi** di Perpustakaan App dan nggak muncul di pencarian. App bawaan iPhone nggak bisa disembunyikan, hanya app dari App Store.
+- **Sembunyikan foto.** Buka foto, ketuk tombol Lainnya, pilih **Sembunyikan**. Albumnya terkunci Face ID. Mau lebih rapi lagi, matikan **Tampilkan Album Tersembunyi** di **Pengaturan > App > Foto**.
+- **Kunci catatan rahasia.** Di app **Catatan**, buka catatannya, ketuk tombol tindakan, lalu pilih **Kunci**. Judulnya masih kelihatan di daftar, jadi jangan tulis rahasianya di judul.
+- **Kunci HP di satu app.** Namanya **Akses Terpandu**, ada di **Pengaturan > Aksesibilitas**. Buka app-nya, nyalakan, dan orang yang pinjam nggak bisa pindah ke app lain. Pas juga buat adik yang suka pencet sembarangan. Ingat, selama fitur ini aktif, panggilan darurat nggak tersedia.
+- **Notifikasi jangan pamer isi chat.** Di **Pengaturan > Notifikasi > Tampilkan Pratinjau**, pilih supaya isinya muncul hanya saat iPhone terbuka.
+
+## Biar app nggak kepo
+
+- **Lokasi secukupnya.** Di **Pengaturan > Privasi & Keamanan > Layanan Lokasi**, cek satu per satu. Matikan **Lokasi Tepat** untuk app yang cukup tahu kotamu saja.
+- **Tolak pelacakan.** Di **Pengaturan > Privasi & Keamanan > Pelacakan**, atur app mana yang boleh melacak aktivitasmu.
+- **Saring pesan orang asing.** Di app **Pesan**, ketuk tombol filter, pilih **Kelola Pemfilteran**, lalu nyalakan **Saring Pengirim yang Tidak Dikenal**. Butuh iOS 26 ke atas.
+- **Hapus jejak tempat yang kamu datangi.** Di app **Peta**, buka **Tempat > Pernah Dikunjungi**, gulir ke bawah, lalu **Hapus Riwayat**. Fitur ini belum ada di semua wilayah.
+
+## Siap-siap sebelum HP hilang
+
+- **Nyalakan Perlindungan Perangkat Dicuri.** Ada di **Pengaturan > Face ID & Kode Sandi**, butuh iOS 17.3 ke atas. Kalau iPhone berada jauh dari tempat biasa, hal penting seperti membuka kata sandi tersimpan wajib pakai Face ID, nggak bisa cuma kode. Mengganti kata sandi Akun Apple pun harus menunggu satu jam.
+- **Pastikan Lacak iPhone aktif.** Cek di **Pengaturan > nama kamu > Lacak**. Harus dinyalakan sebelum hilang, bukan sesudah.
+- **Jangan pakai kode 123456.** Pakai kode yang nggak gampang ditebak, dan tutupi waktu mengetik di tempat umum.
+- **Rajin update iOS.** Update menutup celah keamanan. Sekarang ini bahkan WhatsApp meminta pengguna iOS lama untuk memperbarui, ceritanya ada di [kenapa iPhone tidak bisa pakai WhatsApp](/articles/iphone-tidak-bisa-whatsapp-harus-update-ios).
+
+## Bonus: terlanjur salah kirim
+
+Di iMessage, tahan gelembung pesannya, lalu pilih **Urung Kirim**. Batasnya 2 menit. Kalau cuma typo, pilih **Edit**, batasnya 15 menit. Hati-hati, penerima tetap bisa lihat versi sebelum diedit.
+
+## Kalau Face ID-nya nggak mau jalan
+
+Banyak setelan di atas mengandalkan Face ID. Kalau iPhone terus minta kode, atau muncul tulisan Face ID tidak tersedia, cek [penyebab Face ID iPhone rusak](/articles/iphone-face-id-rusak-lumajang). Biayanya tergantung hasil pengecekan, jadi [tanya dulu lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20Face%20ID%20iPhone%20saya%20bermasalah.%20Tipe%20saya%3A%20) dan sebut tipe iPhone kamu.`
+  },
+  {
+    id: 95,
+    slug: 'trik-iphone-buat-sekolah-dan-kuliah',
+    title: '17 Trik iPhone Buat Anak Sekolah dan Kuliah, Tugas Beres Lebih Cepat',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['trik iphone buat pelajar', 'tips iphone mahasiswa', 'scan dokumen iphone', 'catatan matematika iphone', 'salin teks dari foto iphone', 'tips belajar iphone'],
+    excerpt: 'Scan tugas jadi PDF, salin teks dari papan tulis, hitung rumus langsung di catatan. Ini 17 trik iPhone buat pelajar dan mahasiswa.',
+    content: `iPhone bukan cuma buat scroll. Banyak alat bawaannya yang bisa menghemat waktu nugas, tanpa langganan dan tanpa pasang app aneh-aneh.
+
+[[gambar:/artikel/iphone-buat-sekolah.png|Gambar kartun empat trik iPhone untuk pelajar: scan tugas jadi PDF, salin teks papan tulis, catatan matematika, dan suara hujan]]
+
+## Urusan catatan dan tugas
+
+- **Scan tugas jadi PDF.** Buka app **Catatan**, ketuk tombol lampiran, pilih **Pindai Dokumen**. Arahkan ke kertas, iPhone memotret dan merapikan tepinya sendiri. Bisa banyak halaman dalam satu file.
+- **Ketik buku tanpa ngetik.** Di Catatan, ketuk lampiran, pilih **Pindai Teks**, arahkan ke paragrafnya, lalu **Sisipkan**. Teksnya langsung masuk.
+- **Salin teks dari papan tulis.** Arahkan Kamera ke tulisan, ketuk tombol **Deteksi Teks**, lalu **Salin**. Butuh iPhone XR atau XS ke atas. Tulisan cetak biasanya lebih akurat daripada tulisan tangan.
+- **Terjemahkan langsung.** Dari menu yang sama, pilih **Terjemahkan**. Ketersediaannya tergantung bahasa.
+- **Rumus yang menghitung sendiri.** Buka **Kalkulator**, ganti mode ke **Catatan Matematika**, tulis soalnya, akhiri dengan tanda sama dengan. Hasilnya muncul. Bisa pakai variabel juga. Butuh iOS 18 ke atas. Pakai buat ngecek jawaban ya, bukan pas ujian.
+- **Coretan jadi rapi.** Saat mencoret screenshot atau foto, gambar lingkaran, panah, atau segitiga, lalu tahan sebentar di ujungnya. Bentuknya dirapikan sendiri.
+- **Konversi satuan.** Masih di Kalkulator, pilih **Konversi** untuk panjang, berat, kecepatan, sampai mata uang.
+
+## Baca materi lebih enak
+
+- **Hapus gangguan di website.** Di Safari, buka menu halaman, pilih **Sembunyikan Item yang Mengganggu**, lalu ketuk bagian yang bikin risih. Butuh iOS 18 ke atas.
+- **Artikel dibacain.** Dari menu yang sama, pilih **Dengarkan Halaman**. Enak buat di jalan. Hanya untuk halaman yang mendukung.
+- **Simpan satu halaman penuh.** Screenshot di Safari, ketuk gambar kecilnya, pilih **Halaman penuh**.
+- **Kirim link yang langsung ke kalimatnya.** Di Safari, blok kalimat penting, lalu pilih opsi salin tautan dengan sorotan (Copy Link with Highlight). Teman kelompokmu langsung mendarat di bagian itu.
+
+## Ngetik lebih cepat
+
+- **Singkatan pribadi.** Ketik "nim", keluar NIM kamu lengkap. Buat di **Pengaturan > Umum > Papan Ketik > Penggantian Teks**.
+- **Kursor presisi.** Tahan spasi, lalu geser. Betulin satu huruf di tengah paragraf jadi gampang.
+
+## Biar fokus
+
+- **Kunci diri di satu app.** Nyalakan **Akses Terpandu** di **Pengaturan > Aksesibilitas**, lalu atur batas waktunya. Selama 25 menit cuma bisa buka catatan. Selama aktif, panggilan darurat nggak tersedia, jadi matikan setelah selesai.
+- **Deadline pakai alarm.** Di app **Pengingat**, buat tugas dengan jam, lalu nyalakan opsi mendesak (Urgent). Bunyinya seperti alarm, bukan notifikasi yang gampang kelewat. Butuh iOS 26.2 ke atas.
+- **Suara hujan buat belajar.** Tambahkan **Bunyi Latar Belakang** ke Pusat Kontrol.
+- **iPhone jadi jam meja.** Cas dan letakkan menyamping, mode **Siaga** menampilkan jam besar. Bonusnya, HP jadi nggak dipegang. Butuh iOS 17 ke atas.
+
+## Memori penuh pas mau kumpul tugas?
+
+- Hapus foto dobel di **Foto > Koleksi > Utilitas > Duplikat**.
+- Lihat app paling rakus di **Pengaturan > Umum > Penyimpanan iPhone**.
+- Nyalakan **Keluarkan App Tak Terpakai** di **Pengaturan > App > App Store**. App yang jarang dibuka dilepas, datanya tetap ada.
+
+Kalau kapasitasnya memang sudah kekecilan, baca [upgrade storage iPhone](/articles/upgrade-storage-iphone-lumajang).
+
+## HP rewel di tengah semester
+
+Data tugas lebih penting dari HP-nya. Nyalakan cadangan iCloud, terutama kalau layar mulai bergaris atau HP suka mati sendiri. Mau perkiraan biaya dulu? Lihat [daftar harga service iPhone](/articles/harga-service-iphone-lumajang-desember-2026), atau [chat CS BSS lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20mau%20tanya%20servis%20iPhone.%20Tipe%20dan%20keluhan%20saya%3A%20) kalau tipe kamu nggak ada di sana.`
+  },
+  {
+    id: 96,
+    slug: 'iphone-tidak-bisa-whatsapp-harus-update-ios',
+    title: 'Kenapa iPhone Tidak Bisa Pakai WhatsApp? Cek Versi iOS Kamu Dulu',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['iphone tidak bisa whatsapp', 'whatsapp tidak support iphone', 'whatsapp minta update ios', 'ios 18 whatsapp', 'whatsapp iphone lama', 'iphone 6 whatsapp'],
+    excerpt: 'WhatsApp tiba-tiba minta update, keluar sendiri, atau tidak bisa dibuka di iPhone? Ini batas iOS per Desember 2026 dan cara mengatasinya tanpa kehilangan chat.',
+    content: `WhatsApp di iPhone tiba-tiba keluar sendiri, muncul peringatan harus update, atau nggak bisa dibuka sama sekali? Pertanyaan ini lagi sering masuk ke BSS. Kabar baiknya, sebagian besar kasus beres dengan update iOS, dan chat kamu nggak harus hilang.
+
+[[gambar:/artikel/iphone-tidak-bisa-whatsapp.png|Gambar kartun urutan mengatasi iPhone tidak bisa WhatsApp: cek versi iOS, cadangkan chat, lalu update iOS]]
+
+Info di halaman ini per 28 Desember 2026.
+
+## Ada dua penyebab yang beda
+
+**1. iOS-nya terlalu lama.** Sejak 30 November 2026, WhatsApp dan WhatsApp Business hanya jalan di iOS 15.5 ke atas. Di bawah itu, app-nya berhenti berfungsi.
+
+**2. iOS-nya punya celah keamanan.** Ini yang bikin bingung, karena iOS 18 pun bisa kena. Awal Desember 2026 WhatsApp mulai menampilkan peringatan "iOS update required" di iPhone yang iOS-nya punya celah berbahaya. Akun yang terdeteksi bermasalah langsung dikeluarkan, dan baru bisa masuk lagi setelah iOS diperbarui. WhatsApp bilang dalam beberapa minggu ke depan semua iPhone dengan iOS yang rentan wajib update supaya tetap bisa memakai WhatsApp. Jangan ditunda.
+
+Jadi masalahnya bukan iOS 18 secara keseluruhan, tapi iOS 18 yang belum diperbarui.
+
+## Versi iOS yang diminta update
+
+Menurut daftar WABetaInfo, situs yang rutin memantau WhatsApp, versi yang rentan adalah:
+
+- iOS 15 sampai 15.8.6
+- iOS 16 sampai 16.7.14
+- iOS 17 sampai 17.4.4
+- iOS 18.4 sampai 18.7.6
+
+Paling aman, pasang versi terbaru yang tersedia untuk tipe kamu.
+
+## iPhone kamu mentoknya di iOS berapa?
+
+- **iPhone 11 ke atas, SE 2020, dan SE 2022:** bisa sampai iOS 27.3.1.
+- **iPhone XR, XS, dan XS Max:** iOS 18.7.13.
+- **iPhone 8, 8 Plus, dan X:** iOS 16.7.16.
+- **iPhone 6s, 6s Plus, 7, 7 Plus, dan SE pertama:** iOS 15.8.8.
+- **iPhone 5s, 6, dan 6 Plus:** iOS 12.5.8. Ini di bawah batas WhatsApp, jadi sudah nggak bisa dipakai buat WhatsApp.
+
+## Cara update tanpa kehilangan chat
+
+1. Cek versi iOS di **Pengaturan > Umum > Mengenai**.
+2. Cadangkan chat dulu. Di WhatsApp buka **Pengaturan > Chat > Cadangan Chat**, lalu cadangkan sekarang. Kalau gagal atau sudah terlanjur keluar, cadangkan seluruh iPhone lewat iCloud atau komputer.
+3. Sambungkan ke Wi-Fi dan charger.
+4. Buka **Pengaturan > Umum > Pembaruan Perangkat Lunak**, lalu unduh dan instal.
+5. Setelah iPhone menyala lagi, perbarui WhatsApp di App Store.
+6. Masuk pakai nomor yang sama. Pastikan kartu SIM aktif supaya kode verifikasinya masuk.
+
+**Jangan hapus WhatsApp sebelum chat dicadangkan.** Menghapus app-nya bisa bikin chat ikut hilang, dan nggak menyelesaikan masalah kalau penyebabnya iOS.
+
+Jangan juga berikan kode verifikasi ke siapa pun, termasuk yang mengaku dari WhatsApp atau tukang servis.
+
+## Tidak bisa update?
+
+- **Memori penuh:** hapus video besar atau foto dobel dulu. Bisa juga update lewat komputer.
+- **Tulisannya "sudah versi terbaru" padahal iOS lama:** artinya tipe iPhone kamu memang sudah mentok. Cocokkan dengan daftar di atas.
+- **iOS sudah terbaru tapi WhatsApp tetap nggak jalan:** cek tanggal dan waktu supaya otomatis, perbarui WhatsApp, lalu mulai ulang iPhone.
+- **iPhone mati di tengah update atau berhenti di logo Apple:** jangan dipaksa berkali-kali. Baca [iPhone stuck logo Apple](/articles/iphone-stuck-logo-apple-lumajang).
+
+## Kalau iPhone-nya sudah mentok
+
+Untuk iPhone 5s dan 6, jalan keluarnya pindah HP. Pertimbangkan minimal iPhone 11, karena masih kebagian iOS 27. Mau cari yang bekas? Baca dulu [langkah aman beli iPhone second](/articles/tips-beli-iphone-second-langkah-cek).
+
+Masih bingung? [Chat CS BSS](https://wa.me/6282334522055?text=Halo%20BSS%2C%20WhatsApp%20di%20iPhone%20saya%20tidak%20bisa%20dipakai.%20Tipe%20dan%20versi%20iOS%20saya%3A%20), kirim tipe iPhone, versi iOS, dan screenshot pesan yang muncul.`
+  },
+  {
+    id: 97,
+    slug: 'tips-beli-iphone-second-langkah-cek',
+    title: 'Mau Beli iPhone Second? 10 Langkah Cek Biar Nggak Zonk Saat COD',
+    category: 'tips',
+    tanggal: '2026-12-28',
+    keywords: ['tips beli iphone second', 'cara cek iphone second', 'cek lcd iphone original', 'iphone bekas belum pernah dibongkar', 'cek imei iphone', 'beli iphone bekas lumajang'],
+    excerpt: 'Jangan transfer dulu! Ini 10 langkah cek iPhone second saat COD: kunci iCloud, IMEI, riwayat part, LCD asli, baterai, sampai pertanyaan buat penjual.',
+    content: `iPhone second bisa jadi cara paling masuk akal buat punya iPhone. Bisa juga jadi cara paling cepat buat nyesel. Bedanya cuma satu: dicek atau nggak. Simpan halaman ini, buka lagi waktu COD, lalu ikuti dari atas ke bawah.
+
+[[gambar:/artikel/beli-iphone-second.png|Gambar kartun empat cek beli iPhone second: COD di tempat ramai, cocokkan IMEI, tes layar hitam, dan hindari yang terkunci akun lama]]
+
+## Sebelum ketemuan: tanya ini ke penjual
+
+- Tipe, kapasitas, dan warnanya apa? iBox, inter, atau bekas operator luar?
+- Pernah servis? Bagian apa yang diganti, dan di mana?
+- Battery health berapa? Minta screenshot.
+- Face ID, True Tone, dan semua kamera normal?
+- Pernah kena air atau jatuh?
+- Akun Apple-nya masih bisa dikeluarkan di depan saya?
+- Ada dus, nota, atau garansi toko?
+- Kalau ternyata nggak sesuai, bisa dikembalikan berapa hari?
+
+Penjual yang jujur biasanya santai menjawab. Kalau jawabannya muter-muter atau kamu disuruh cepat transfer, mundur saja.
+
+## 10 langkah cek saat COD
+
+1. **Pilih tempat ramai dan terang.** Bawa charger, headset kalau ada, dan SIM kamu sendiri. Jangan transfer sebelum semua langkah selesai.
+2. **Cek fisik.** Lihat celah antara layar dan bodi, bekas congkelan, baut bawah yang lecet, dan penyok di pojok. Buka laci SIM dan senter ke dalam. Penanda di sana berubah merah kalau pernah kena cairan.
+3. **Cek IMEI.** Tekan *#06#, cocokkan dengan **Pengaturan > Umum > Mengenai** dan dusnya. Lalu masukkan di situs resmi cek IMEI Kemenperin, dan Bea Cukai untuk unit dari luar negeri. IMEI yang nggak terdaftar berisiko nggak dapat sinyal operator Indonesia.
+4. **Pasang SIM kamu.** Coba telepon dan internetan. Di menu Mengenai, bagian kunci operator harus tertulis tidak ada pembatasan SIM.
+5. **Lihat riwayat part.** Masih di menu **Mengenai**, cari bagian riwayat suku cadang dan servis. Cara bacanya ada di bawah.
+6. **Tes layar.** Geser satu ikon ke seluruh sudut layar, ketik di semua huruf, dan naikkan kecerahan sampai mentok.
+7. **Tes Face ID dan True Tone.** Coba daftarkan wajah kamu, lalu nyalakan dan matikan True Tone di **Pengaturan > Tampilan & Kecerahan**.
+8. **Tes baterai dan cas.** Buka kesehatan baterai di **Pengaturan > Baterai**, lalu colok charger dan pastikan terisi tanpa harus digoyang.
+9. **Tes kamera, suara, dan tombol.** Foto pakai semua lensa, rekam video, rekam suara lalu putar, coba tombol volume, tombol samping, dan getar.
+10. **Hapus dan aktivasi di depanmu.** Minta penjual keluar dari Akun Apple dan menghapus semua data. Tunggu sampai muncul layar Halo, lalu mulai atur pakai akunmu sendiri. Kalau iPhone minta akun pemilik lama, jangan dibeli.
+
+## Cara tahu iPhone pernah dibongkar
+
+Di iOS 15.2 ke atas, iPhone yang pernah diservis bisa menampilkan riwayat part di menu **Mengenai**. Tapi yang terdeteksi tergantung tipenya:
+
+- **iPhone 12 ke atas:** baterai, layar, mesin, kamera depan dan belakang.
+- **iPhone 11:** baterai dan layar.
+- **iPhone XR, XS, dan SE 2020 ke atas:** baterai saja.
+- **iPhone X ke bawah:** cek manual, karena riwayat ini nggak ada.
+
+Cara membacanya:
+
+- **Komponen asli Apple:** diganti dengan part asli lewat proses Apple.
+- **Bekas:** part asli pindahan dari iPhone lain. Label ini muncul di iPhone 15 ke atas dengan iOS 18 ke atas.
+- **Tidak dikenal:** part bukan asli, atau pemasangannya belum diverifikasi.
+- **Nggak ada bagiannya:** nggak ada penggantian yang terdeteksi. Ini pertanda bagus, tapi bukan jaminan, apalagi di iPhone XR yang layarnya nggak ikut dicatat.
+
+Part "tidak dikenal" bukan otomatis jelek. Banyak iPhone diservis dengan part non-Apple dan tetap normal. Yang jadi masalah kalau penjual bilang "semua ori" padahal tidak. Minta harganya disesuaikan.
+
+## Cara membedakan LCD asli dan pengganti
+
+- **Riwayat part:** cara paling jelas untuk iPhone 11 ke atas.
+- **True Tone hilang atau nggak ngaruh:** tanda umum layar pernah diganti. Tapi ada layar pengganti yang True Tone-nya sudah dikembalikan, jadi jangan jadikan satu-satunya patokan.
+- **Warna:** kekuningan, kebiruan, atau terangnya nggak rata.
+- **Kecerahan:** mentoknya redup, atau naik turun sendiri.
+- **Tes layar hitam:** iPhone X, XS, 11 Pro, dan seri 12 ke atas aslinya OLED. Buka gambar hitam polos di tempat gelap. Kalau hitamnya menyala keabu-abuan, layarnya sudah diganti jenis LCD. iPhone XR, 11, dan SE memang LCD dari pabrik, jadi tes ini nggak berlaku.
+- **Sentuhan:** ada area yang nggak merespons, atau layar tetap menyala saat ditempel ke telinga.
+
+## Awas, langsung tinggalkan kalau
+
+- Muncul layar **iPhone Terkunci ke Pemilik**, atau penjual bilang "iCloud-nya nanti dikirim".
+- Harganya jauh di bawah pasaran dengan alasan butuh uang cepat.
+- Kamu nggak boleh mengecek, atau diminta DP sebelum lihat barang.
+- iPhone sudah di layar Halo, tapi penjual menolak kamu coba aktivasi.
+
+## Tipe yang masih aman buat beberapa tahun
+
+Lihat juga umur iOS-nya. iPhone 11 ke atas masih kebagian iOS 27, sedangkan XR dan XS mentok di iOS 18. Ini penting, karena app seperti [WhatsApp mulai menolak iOS lama](/articles/iphone-tidak-bisa-whatsapp-harus-update-ios).
+
+## Hitung biaya servisnya sekalian
+
+Baterai lemah atau layar kurang bagus masih bisa jadi bahan nego. Ini contoh harga di BSS, sudah termasuk pemasangan.
+
+[[harga:Baterai:13,12,11,XR]]
+
+[[harga:LCD:13,12,11,XR]]
+
+Tipe incaranmu nggak ada di daftar, atau mau tanya apakah bisa dicek teknisi sebelum deal? [Chat BSS lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20saya%20mau%20beli%20iPhone%20second.%20Tipe%20yang%20saya%20incar%3A%20). Daftar lengkapnya ada di [harga service iPhone](/articles/harga-service-iphone-lumajang-desember-2026).`
   }
 ]
 
