@@ -2094,6 +2094,53 @@ Sensor Face ID termasuk bagian paling sensitif di iPhone. Membuka layar tanpa al
 
 BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kami melayani Lumajang kota, Randuagung, Kedungjajang, Sukodono, Jatiroto, dan kecamatan sekitarnya. Kirim pesan dulu lewat WhatsApp 0823-3452-2055, sebutkan tipe iPhone dan kapan Face ID mulai hilang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
 
+  },
+  {
+    id: 89,
+    slug: 'garis-hijau-layar-iphone-14-pro-max-lumajang',
+    title: 'Muncul Garis Hijau di Layar iPhone 14 Pro atau 14 Pro Max? Penyebab dan Biaya Ganti LCD di Lumajang',
+    category: 'kerusakan',
+    tanggal: '2026-12-28',
+    keywords: ['garis hijau layar iphone', 'layar iphone 14 pro max bergaris', 'ganti lcd iphone lumajang', 'ganti lcd iphone 14 pro', 'service iphone lumajang', 'service iphone terdekat'],
+    excerpt: 'Layar iPhone 14 Pro atau 14 Pro Max muncul garis hijau atau berkedip? Kenali penyebabnya dan cek biaya ganti LCD iPhone di BSS.id, service iPhone Lumajang.',
+    content: `Satu garis hijau tipis yang tiba-tiba muncul di layar iPhone bisa bikin panik, apalagi kalau iPhone-nya iPhone 14 Pro atau 14 Pro Max yang masih terasa baru. Kadang garisnya muncul setelah iPhone jatuh, kadang tanpa sebab yang jelas, dan lama-lama bisa bertambah. Artikel ini menjelaskan apa yang biasanya terjadi, apa yang bisa kamu cek sendiri, dan berapa biaya ganti LCD iPhone 14 Pro dan 14 Pro Max di BSS.id Lumajang.
+
+## Kenapa muncul garis hijau?
+
+Layar iPhone 14 Pro dan 14 Pro Max memakai panel OLED. Garis berwarna yang menetap di posisi yang sama biasanya menandakan ada bagian panel yang bermasalah, misalnya karena benturan, tekanan di saku, atau kerusakan pada jalur di dalam panel. Penyebab pastinya baru bisa diketahui setelah iPhone dicek, karena gejala serupa kadang juga muncul dari konektor layar yang kurang rapat setelah iPhone pernah dibongkar. Kalau layarnya hijau penuh, bukan sekadar garis, baca [iPhone green screen Lumajang](/articles/iphone-green-screen-lumajang).
+
+## Cek sendiri dulu
+
+- Ambil screenshot saat garis terlihat. Kalau garis tidak ikut muncul di hasil screenshot, masalahnya ada di layar fisik, bukan di sistem.
+- Restart iPhone. Kalau garis hilang setelah restart, perhatikan apakah muncul lagi dalam beberapa hari.
+- Pastikan iOS sudah versi terbaru di Pengaturan, Umum, Pembaruan Perangkat Lunak.
+- Perhatikan apakah garis bertambah, berkedip, atau sentuhan di area itu mulai tidak responsif.
+
+Kalau garis tetap ada di posisi yang sama setelah langkah di atas, kemungkinan besar perlu ganti LCD. Gejala garis di tipe iPhone lain dibahas di [iPhone layar bergaris Lumajang](/articles/iphone-layar-bergaris-lumajang).
+
+## Jangan tunggu terlalu lama
+
+Garis di panel OLED sering bertambah seiring waktu. Selama layar masih menyala dan bisa disentuh, kamu masih bisa backup foto dan data dengan aman. Kalau layar sudah gelap total, proses backup jadi jauh lebih repot.
+
+## Biaya ganti LCD iPhone 14 Pro dan 14 Pro Max di BSS.id
+
+Harga dari pricelist BSS per 28 Desember 2026, sudah termasuk pemasangan dan lem.
+
+- iPhone 14 Pro: Standart Rp 975.000 (garansi 7 hari), Premium Rp 1.250.000 (garansi 30 hari, gratis tempered glass dan prioritas pengerjaan), OLED Rp 2.150.000 (garansi 30 hari, presisi dan warna mendekati bawaan, gratis tempered glass).
+- iPhone 14 Pro Max: Standart Rp 1.150.000 (garansi 7 hari), Premium Rp 1.350.000 (garansi 30 hari, gratis tempered glass dan prioritas pengerjaan), OLED Rp 2.350.000 (garansi 30 hari, presisi dan warna mendekati bawaan, gratis tempered glass).
+
+## Mana yang sebaiknya dipilih?
+
+Kalau kamu sering mengedit foto, menonton, atau ingin layar terasa paling mirip bawaan, pilih OLED. Premium cocok untuk pemakaian harian dengan warna di atas standart dan garansi 30 hari, dan kalau bermasalah dalam masa garansi, layarnya diganti baru tanpa biaya. Standart adalah pilihan paling hemat agar iPhone bisa dipakai normal lagi.
+
+## Proses di BSS.id
+
+iPhone dicek langsung di depan kamu untuk memastikan masalahnya memang di layar. Teknisi menjelaskan pilihan LCD beserta biayanya sebelum dikerjakan, lalu setelah dipasang, sentuhan, kecerahan, True Tone, dan Face ID dites bersama kamu. Cek kerusakan gratis.
+
+## Service iPhone terdekat di Lumajang
+
+BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kami melayani Lumajang kota, Klakah, Randuagung, Jatiroto, Pasirian, dan sekitarnya. Kirim foto atau video layar yang bergaris lewat WhatsApp 0823-3452-2055, supaya teknisi bisa bantu menilai sebelum kamu datang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+
   }
 ]
 
