@@ -2049,6 +2049,51 @@ Kalau mesin iPhone bisa hidup lagi setelah dibersihkan, foto dan data biasanya m
 ## Service iPhone terdekat di Lumajang
 
 BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kirim pesan dulu lewat WhatsApp 0823-3452-2055, ceritakan kapan iPhone kena air dan apa yang sudah dilakukan. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+  },
+  {
+    id: 88,
+    slug: 'face-id-iphone-12-tidak-berfungsi-lumajang',
+    title: 'Face ID iPhone 12 Hilang, Harus Ketik Kode Terus? Penyebab dan Servis Face ID di Lumajang',
+    category: 'kerusakan',
+    tanggal: '2026-12-28',
+    keywords: ['face id iphone 12 tidak berfungsi', 'face id iphone hilang', 'face id tidak tersedia', 'servis face id iphone lumajang', 'service iphone 12 lumajang', 'service iphone lumajang', 'service iphone terdekat'],
+    excerpt: 'Face ID iPhone 12 tiba-tiba hilang dan tiap buka HP atau bayar QRIS harus ketik kode? Ini penyebab umumnya dan cara BSS.id Lumajang mengeceknya.',
+    content: `"Mas, Face ID-ku hilang. Tiap buka HP sama bayar QRIS harus ketik kode terus." Keluhan seperti ini sering kami dengar di meja servis BSS.id Lumajang. Kelihatannya sepele, tapi kalau setiap buka kunci, login aplikasi bank, dan bayar QRIS harus mengetik kode, lama-lama sangat merepotkan. Kabar baiknya, Face ID yang hilang tidak selalu berarti iPhone harus ganti mesin.
+
+## Tanda Face ID iPhone 12 bermasalah
+
+- iPhone selalu minta kode sandi, padahal wajah sudah di depan layar.
+- Muncul tulisan "Face ID Tidak Tersedia" atau "Coba atur Face ID nanti".
+- Menu Face ID di Pengaturan tidak bisa dipakai untuk mendaftarkan wajah baru.
+- Aplikasi bank dan e-wallet tidak lagi menawarkan login atau bayar pakai wajah.
+
+## Coba ini dulu di rumah
+
+- Bersihkan area poni di atas layar dari debu dan minyak.
+- Lepas tempered glass atau casing yang menutupi sensor di bagian atas.
+- Restart iPhone dan pastikan iOS sudah versi terbaru.
+- Buka Pengaturan, lalu Face ID & Kode Sandi, dan coba Atur Ulang Face ID.
+
+Kalau setelah langkah di atas Face ID tetap tidak bisa diatur, besar kemungkinan masalahnya ada di dalam, jadi perlu dicek teknisi.
+
+## Penyebab yang sering kami temukan
+
+Face ID bekerja memakai beberapa sensor kecil di bagian atas layar yang terhubung ke mesin lewat kabel fleksibel dan konektor. Pada kasus di video hari ini, penyebabnya konektor Face ID yang longgar, sehingga modulnya perlu diperbaiki. Penyebab lain yang umum adalah benturan yang membuat sensor bergeser, sisa air yang masuk ke area atas, atau bongkar pasang layar di tempat yang kurang paham.
+
+Sensor Face ID di iPhone 12 berpasangan dengan mesinnya. Karena itu modul Face ID tidak bisa asal ditukar dengan modul dari iPhone lain, dan perbaikannya perlu teknisi yang paham. Penjelasan lebih umum soal komponen Face ID ada di [iPhone Face ID rusak Lumajang](/articles/iphone-face-id-rusak-lumajang).
+
+## Proses servis Face ID di BSS.id Lumajang
+
+Teknisi mengecek iPhone di depan kamu untuk mencari bagian mana yang bermasalah. Penyebab dan biayanya dijelaskan dulu sebelum dikerjakan. Untuk kasus seperti konektor longgar, pengerjaannya bisa ditunggu. Kalau ternyata ada bagian yang perlu dipesan, teknisi akan menyampaikannya dulu. Biaya servis Face ID tergantung hasil cek, jadi silakan tanya lewat WhatsApp sebelum datang. Keluhan lain iPhone 12 juga bisa dicek sekalian, lihat [service iPhone 12 Lumajang](/articles/service-iphone-12-lumajang).
+
+## Jangan dibongkar sendiri
+
+Sensor Face ID termasuk bagian paling sensitif di iPhone. Membuka layar tanpa alat dan cara yang benar bisa membuat kabel fleksibelnya robek, dan Face ID malah tidak bisa diperbaiki lagi. Kalau kamu baru ganti layar di tempat lain lalu Face ID hilang, sebutkan hal itu ke teknisi supaya pengecekannya lebih cepat.
+
+## Service iPhone terdekat di Lumajang
+
+BSS.id ada di Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang, barat Indomaret Suwandak, buka Senin sampai Sabtu 09.00 sampai 20.30 WIB. Kami melayani Lumajang kota, Randuagung, Kedungjajang, Sukodono, Jatiroto, dan kecamatan sekitarnya. Kirim pesan dulu lewat WhatsApp 0823-3452-2055, sebutkan tipe iPhone dan kapan Face ID mulai hilang. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+
   }
 ]
 
