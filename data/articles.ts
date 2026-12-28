@@ -695,7 +695,7 @@ Standart bergaransi 7 hari, Premium dan OLED bergaransi 30 hari.
 - **iPhone 12 Pro:** Standart Rp715.000, Premium Rp925.000, OLED Rp1.425.000.
 - **iPhone 12 Pro Max:** Standart Rp725.000, Premium Rp985.000, OLED Rp1.550.000.
 - **iPhone 13:** Standart Rp775.000, Premium Rp1.050.000, OLED Rp1.550.000.
-- **iPhone 13 mini:** Standart Rp625.000, Premium Rp875.000, OLED Rp1.175.000.
+- **iPhone 13 mini:** Standart Rp725.000, Premium Rp925.000, OLED Rp1.175.000.
 - **iPhone 13 Pro:** Standart Rp925.000, Premium Rp1.150.000, OLED Rp1.675.000.
 - **iPhone 13 Pro Max:** Standart Rp875.000, Premium Rp1.250.000, OLED Rp2.250.000.
 - **iPhone 14:** Standart Rp785.000, Premium Rp985.000, OLED Rp1.350.000.
@@ -714,7 +714,7 @@ Standart bergaransi 7 hari, Premium dan OLED bergaransi 30 hari.
 Standart bergaransi 7 hari. Premium dan Original bergaransi lebih panjang; masa garansinya ditulis di nota. Pengerjaan sekitar 45 menit sampai 1,5 jam.
 
 - **iPhone X:** Standart Rp325.000, Premium Rp385.000.
-- **iPhone XR:** Standart Rp350.000, Premium Rp450.000.
+- **iPhone XR:** Standart Rp385.000, Premium Rp525.000.
 - **iPhone XS:** Standart Rp370.000, Premium Rp420.000.
 - **iPhone XS Max:** Standart Rp450.000, Premium Rp575.000.
 - **iPhone 11:** Standart Rp410.000, Premium Rp575.000, Original Rp850.000.
@@ -786,7 +786,7 @@ BSS.id ada di Jl. Kapten Suwandak No.106, Lumajang, barat Indomaret Suwandak, da
     category: 'model',
     tanggal: '2026-12-20',
     keywords: ['ganti lcd iphone 13 series lumajang', 'harga lcd iphone 13 series', 'ganti layar iphone 13 series lumajang'],
-    excerpt: 'Harga ganti LCD iPhone 13 Series di BSS.id Lumajang: 13 mulai Rp775.000, 13 mini mulai Rp625.000. Pilihan Standart, Premium, OLED.',
+    excerpt: 'Harga ganti LCD iPhone 13 Series di BSS.id Lumajang: 13 mulai Rp775.000, 13 mini mulai Rp725.000. Pilihan Standart, Premium, OLED.',
     content: `iPhone 13, 13 mini, 13 Pro, dan 13 Pro Max masih banyak dipakai di Lumajang, dan layar retak termasuk kerusakan yang sering dialami seri ini.
 
 ## Harga ganti LCD iPhone 13 Series di BSS.id
@@ -794,7 +794,7 @@ BSS.id ada di Jl. Kapten Suwandak No.106, Lumajang, barat Indomaret Suwandak, da
 Harga dari pricelist BSS per 20 Desember 2026, sudah termasuk pasang dan lem:
 
 - **iPhone 13:** Standart Rp775.000, Premium Rp1.050.000, OLED Rp1.550.000.
-- **iPhone 13 mini:** Standart Rp625.000, Premium Rp875.000, OLED Rp1.175.000.
+- **iPhone 13 mini:** Standart Rp725.000, Premium Rp925.000, OLED Rp1.175.000.
 - **iPhone 13 Pro:** Standart Rp925.000, Premium Rp1.150.000, OLED Rp1.675.000.
 - **iPhone 13 Pro Max:** Standart Rp875.000, Premium Rp1.250.000, OLED Rp2.250.000.
 
@@ -1438,7 +1438,7 @@ Dari pusat Kecamatan Rowokangkung, BSS.id ada di arah barat laut, sekitar 14 km 
 Harga di bawah dari pricelist toko per 20 Desember 2026, sudah termasuk biaya pasang:
 
 - **Ganti LCD iPhone 13 Pro Max:** Standart Rp875.000, Premium Rp1.250.000, OLED Rp2.250.000.
-- **Ganti baterai iPhone XR:** Standart Rp350.000, Premium Rp450.000.
+- **Ganti baterai iPhone XR:** Standart Rp385.000, Premium Rp525.000.
 - **Ganti flexible port charger iPhone XR:** Standart Rp285.000, Premium Rp395.000.
 - **Ganti backdoor iPhone 12 Pro Max:** Standart Rp375.000, Premium Rp550.000, Original Rp725.000.
 
