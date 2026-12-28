@@ -120,12 +120,14 @@ export default async function Beranda() {
         </div>
         <div className="b-hero-harga">
           <span className="b-stiker">{langsung ? 'harga hari ini' : `harga ${TANGGAL_HARGA.replace(/ \d+$/, '')}`}</span>
-          {contoh.map((c, i) => (
-            <div key={c.label} className={`b-mini b-warna-${i}`}>
-              <span>{c.label}</span>
-              <strong>{c.harga ? `mulai ${rupiahPendek(c.harga)}` : 'Tanya CS'}</strong>
-            </div>
-          ))}
+          <div className="b-grid-mini">
+            {contoh.map((c, i) => (
+              <div key={c.label} className={`b-mini b-warna-${i}`}>
+                <span>{c.label}</span>
+                <strong>{c.harga ? `mulai ${rupiahPendek(c.harga)}` : 'Tanya CS'}</strong>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -144,7 +146,7 @@ export default async function Beranda() {
               <Link key={k.href} href={k.href} className="b-kartu-keluhan">
                 <span className="b-ikon" aria-hidden="true">{k.ikon}</span>
                 <h3>{k.judul}</h3>
-                <span>{h ? `mulai ${rupiah(h)}` : 'Cek solusinya'} →</span>
+                <span>{h ? `mulai ${rupiahPendek(h)}` : 'Cek solusinya'} →</span>
               </Link>
             )
           })}
