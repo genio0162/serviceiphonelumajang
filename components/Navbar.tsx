@@ -8,6 +8,7 @@ import TombolWa from './TombolWa'
 const MENU = [
   { href: '/#layanan', label: 'Layanan' },
   { href: '/#harga', label: 'Harga' },
+  { href: '/cek-garansi', label: 'Cek garansi' },
   { href: '/articles', label: 'Artikel' },
   { href: '/#lokasi', label: 'Lokasi' },
 ]

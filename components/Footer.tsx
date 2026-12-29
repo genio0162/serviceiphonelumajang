@@ -45,7 +45,7 @@ export default function Footer() {
             <li><a href={waLink('Halo BSS, saya mau tanya servis iPhone.')} target="_blank" rel="noopener">WhatsApp {BISNIS.teleponTampil}</a></li>
             <li><a href={TIKTOK_PROFIL} target="_blank" rel="noopener">TikTok @mybss.id</a></li>
             <li><a href="https://instagram.com/mybss.id" target="_blank" rel="noopener">Instagram @mybss.id</a></li>
-            <li><a href="https://www.servicehplumajang.com/cek">Cek status servis</a></li>
+            <li><Link href="/cek-garansi">Cek garansi & status servis</Link></li>
             <li><a href="https://www.servicehplumajang.com">Service HP semua merek</a></li>
             <li><a href="https://www.mybss.cloud/loker/" target="_blank" rel="noopener">Lowongan kerja</a></li>
           </ul>

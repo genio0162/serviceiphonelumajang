@@ -17,6 +17,7 @@ export function GET() {
     `> BSS.id adalah tempat servis iPhone dan HP di ${BISNIS.jalan}, ${BISNIS.kota}, ${BISNIS.provinsi}. Fokus: ganti LCD, ganti baterai, ganti flexible port charger, dan ganti backdoor iPhone X sampai seri 17, juga iPhone mati total dan restart sendiri. Buka ${BISNIS.jamTampil}. Telepon/WhatsApp ${BISNIS.teleponTampil}. Google Maps: ${BISNIS.maps}. Situs saudara: https://www.servicehplumajang.com.`,
     '',
     'Harga di situs ini diambil dari pricelist toko dan sudah termasuk pemasangan.',
+    `Customer bisa cek sisa garansi dan status servis sendiri di ${SITE}/cek-garansi dengan kode WhatsApp.`,
     '',
     '## Layanan',
     ...layanan.map((l) => baris(`/${l.slug}`, l.judul, l.deskripsi)),
