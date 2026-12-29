@@ -2705,6 +2705,61 @@ BSS.id adalah tempat service iPhone Lumajang yang bisa kamu datangi langsung. iP
 
 Cari service iPhone terdekat untuk iPhone SE 2020? Chat WA BSS.id di 0823-3452-2055, kirim foto keluhannya, dan tanya stok LCD atau baterainya sebelum berangkat. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
 
+  },
+  {
+    id: 99,
+    slug: 'iphone-15-pro-max-tidak-bisa-dicas-lumajang',
+    title: 'iPhone 15 Pro Max Tidak Bisa Dicas? Penyebab dan Solusinya di Lumajang',
+    category: 'kerusakan',
+    tanggal: '2026-12-30',
+    keywords: ['iphone 15 pro max tidak bisa dicas', 'iphone 15 pro max tidak bisa cas lumajang', 'port usb-c iphone 15 pro max', 'ganti baterai iphone 15 pro max lumajang', 'service iphone lumajang', 'service iphone terdekat', 'bss.id'],
+    excerpt: 'iPhone 15 Pro Max dicolok tapi tidak mengisi, putus-sambung, atau berhenti di 80 persen? Ini yang bisa dicek sendiri dan kapan perlu dibawa ke BSS.id Lumajang.',
+    content: `iPhone 15 Pro Max sudah pakai lubang cas USB-C. Kalau dicolok tapi tidak mengisi, putus-sambung, atau persennya tidak naik, jangan langsung panik. Sebagian penyebabnya bisa dicek sendiri di rumah, sebagian lagi perlu dicek teknisi.
+
+## Cek dulu, mungkin bukan rusak
+
+- **Berhenti di 80 persen.** iPhone 15 punya pilihan batas pengisian 80 persen di pengaturan Baterai. Kalau aktif, berhenti di 80 itu normal.
+- **Muncul peringatan cairan.** Kalau lubang cas basah, iPhone bisa menolak mengisi lewat kabel dan memberi peringatan cairan terdeteksi. Cabut kabel, letakkan dengan lubang menghadap bawah, tunggu sampai kering. Jangan pakai hair dryer atau beras.
+- **Kabel dan kepala charger.** Coba kabel USB-C dan adaptor lain yang pasti normal. Kabel yang sering ditekuk sering jadi penyebabnya.
+
+## Bersihkan lubang USB-C dengan hati-hati
+
+Lubang USB-C punya lidah kecil di tengah. Debu saku dan serat kain bisa memadat di dasar lubang, sehingga kabel tidak masuk penuh. Senter lubangnya. Kalau terlihat kotoran, bawa ke teknisi untuk dibersihkan. Jangan dicungkil pakai jarum atau benda logam, karena lidah di tengah bisa patah.
+
+## Tanda masalahnya ada di dalam
+
+- Kabel harus ditahan atau digoyang supaya mengisi.
+- Kabel terasa longgar, tidak terasa "klik" saat masuk.
+- Tetap tidak mengisi walau kabel dan charger sudah diganti, dan tidak ada peringatan cairan.
+- Persen naik sangat lambat, atau malah turun saat dicas.
+- iPhone mati dan tidak menyala walau sudah dicas lama.
+
+Penyebabnya bisa port USB-C atau flexible-nya, baterai yang sudah lemah, atau jalur pengisian di mesin. Ini perlu dicek teknisi supaya tidak salah ganti part. Baca juga [ganti flexible port charger iPhone](/articles/ganti-flexible-port-charger-iphone-lumajang) dan [ganti IC cas iPhone](/articles/ganti-ic-cas-iphone-lumajang).
+
+## Kalau ternyata baterainya
+
+Kesehatan baterai bisa dilihat di Pengaturan › Baterai, dan jumlah siklusnya di Pengaturan › Umum › Mengenai.
+
+Harga ganti baterai iPhone 15 Pro Max di BSS.id, sudah termasuk pemasangan:
+
+- **Standart:** Rp650.000, garansi 7 hari
+- **Premium:** Rp850.000
+- **Original:** Rp1.200.000, garansi 60 hari
+
+[[harga:Baterai:15 Pro Max]]
+
+Perbaikan port USB-C iPhone 15 Pro Max dicek dulu sebelum ada harga. Chat WA untuk tanya.
+
+## Servis di BSS.id
+
+iPhone kamu dicek dulu, sumber masalah dan biayanya dijelaskan sebelum dikerjakan, dan kamu bisa melihat prosesnya di depan teknisi. Progres dikabari lewat WhatsApp, dan garansi tercatat di sistem.
+
+- **Alamat:** Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang (barat Indomaret Suwandak)
+- **Jam buka:** Senin–Sabtu, 09.00–20.30
+- **WhatsApp:** 0823-3452-2055
+
+iPhone 15 Pro Max kamu tidak bisa dicas? Chat WA BSS.id, ceritakan gejalanya, lalu mampir ke toko. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+
   }
 ]
 
