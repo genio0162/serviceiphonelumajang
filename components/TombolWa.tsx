@@ -24,7 +24,7 @@ export default function TombolWa({ pesan, label, varian = 'utama', kecil = false
 export function WaMelayang() {
   return (
     <a
-      href={waLink('Halo BSS, saya lihat dari website. Mau tanya servis iPhone.')}
+      href={waLink('Halo BSS, saya lihat dari website. Mau tanya servis HP, tipenya: ')}
       target="_blank"
       rel="noopener"
       className="b-wa-float"

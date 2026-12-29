@@ -108,13 +108,17 @@ export default async function Beranda() {
 
       <section className="b-hero" id="hero">
         <div>
-          <span className="b-chip b-chip-lime">📍 {BISNIS.patokan}, Lumajang</span>
+          <div className="b-lompat">
+            <a href="https://www.servicehplumajang.com/layanan/service-hp-android-lumajang" target="_blank" rel="noopener" className="b-chip b-chip-lime">HP Android juga bisa diservis di sini →</a>
+            <span className="b-chip">📍 {BISNIS.patokan}, Lumajang</span>
+          </div>
           <h1>
             Service iPhone <span className="b-coret">Lumajang</span>, <span className="b-merah">dikerjakan di depan kamu.</span>
           </h1>
-          <p className="b-lead">LCD, baterai, kaca belakang, sampai mati total. Harga jelas dari awal dan bisa ditunggu.</p>
+          <p className="b-lead">LCD, baterai, kaca belakang, sampai mati total. Pakai Samsung, Oppo, Vivo, Xiaomi, Realme, atau Infinix? Bisa juga. Harga jelas dari awal dan bisa ditunggu.</p>
           <div className="b-cta-baris">
-            <TombolWa label="Chat CS sekarang" pesan="Halo BSS, saya lihat dari website. Mau tanya servis iPhone." />
+            <TombolWa label="Chat CS sekarang" pesan="Halo BSS, saya lihat dari website. Mau tanya servis HP, tipenya: " />
+            <TombolWa varian="terang" label="Tanya servis Android" pesan="Halo BSS, saya mau tanya servis HP Android. Merek, tipe, dan keluhannya: " />
             <a href="#harga" className="b-btn b-btn-terang">Lihat harga</a>
           </div>
         </div>

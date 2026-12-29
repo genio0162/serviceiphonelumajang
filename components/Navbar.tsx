@@ -29,7 +29,7 @@ export default function Navbar() {
           {MENU.map((m) => (
             <Link key={m.href} href={m.href}>{m.label}</Link>
           ))}
-          <TombolWa kecil label="Chat CS" pesan="Halo BSS, saya lihat dari website. Mau tanya servis iPhone." />
+          <TombolWa kecil label="Chat CS" pesan="Halo BSS, saya lihat dari website. Mau tanya servis HP, tipenya: " />
         </nav>
 
         <button
