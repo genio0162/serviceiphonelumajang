@@ -2637,6 +2637,74 @@ Baterai lemah atau layar kurang bagus masih bisa jadi bahan nego. Ini contoh har
 [[harga:LCD:13,12,11,XR]]
 
 Tipe incaranmu nggak ada di daftar, atau mau tanya apakah bisa dicek teknisi sebelum deal? [Chat BSS lewat WhatsApp](https://wa.me/6282334522055?text=Halo%20BSS%2C%20saya%20mau%20beli%20iPhone%20second.%20Tipe%20yang%20saya%20incar%3A%20). Daftar lengkapnya ada di [harga service iPhone](/articles/harga-service-iphone-lumajang-desember-2026).`
+  },
+  {
+    id: 98,
+    slug: 'service-iphone-se-2020-lumajang',
+    title: 'Service iPhone SE 2020 di Lumajang: Harga Ganti LCD dan Baterai, Plus Cara Cek Sebelum Servis',
+    category: 'model',
+    tanggal: '2026-12-29',
+    keywords: ['service iphone se 2020 lumajang', 'ganti lcd iphone se 2020', 'ganti baterai iphone se 2020 lumajang', 'service iphone lumajang', 'service iphone terdekat', 'ganti lcd iphone lumajang', 'bss.id'],
+    excerpt: 'iPhone SE 2020 layar pecah atau baterai cepat habis? Harga ganti LCD mulai Rp525.000 dan baterai mulai Rp265.000 di BSS.id Lumajang, plus yang perlu dicek dulu.',
+    content: `iPhone SE 2020 (generasi kedua) jadi favorit banyak orang yang mau iPhone ringkas dengan tombol Home dan Touch ID. Bodinya kecil, enak digenggam, dan masih mendapat update iOS. Tapi karena bodinya kecil, baterainya juga kecil, sehingga setelah beberapa tahun keluhan baterai boros jadi hal yang paling sering ditemui. Keluhan kedua: layar pecah karena terjatuh dari saku atau meja.
+
+Di artikel ini kamu bisa cek harga ganti LCD dan baterai iPhone SE 2020 di BSS.id Lumajang, beserta beberapa hal yang sebaiknya kamu cek sendiri sebelum servis.
+
+## Pastikan dulu tipenya SE 2020
+
+Tampilan iPhone SE 2020 mirip iPhone 8, dan part keduanya tidak selalu sama. Cara cek paling mudah: buka Pengaturan › Umum › Mengenai, lalu lihat Nama Model. Kalau tertulis iPhone SE (generasi ke-2), harga di bawah ini yang berlaku. Menyebutkan tipe yang tepat waktu chat WA membantu teknisi menyiapkan part yang benar. Untuk iPhone 8, lihat [service iPhone 8 Lumajang](/articles/service-iphone-8-lumajang).
+
+## Masalah layar iPhone SE 2020
+
+Gejala yang biasanya berarti LCD perlu diganti:
+
+- Kaca retak atau pecah, termasuk retak halus di pinggir.
+- Muncul garis, bercak, atau warna layar berubah.
+- Sentuhan tidak terbaca di area tertentu, atau layar bergerak sendiri.
+
+**Harga ganti LCD iPhone SE 2020** (sudah termasuk pemasangan dan lem, dari pricelist BSS per 29 Desember 2026):
+
+- **Standart:** Rp525.000, garansi 7 hari. Layar dan touchscreen berfungsi normal, warna standar.
+- **Premium:** Rp675.000, garansi 30 hari (4 kali lebih lama). Warna dan presisi di atas Standart, ganti baru tanpa biaya kalau bermasalah selama garansi, gratis tempered glass, dan prioritas pengerjaan.
+
+[[harga:LCD:SE 2020]]
+
+Tombol Home dan Touch ID pada iPhone menempel ke pasangan aslinya. Saat ganti layar, teknisi akan memindahkan tombol Home dari layar lama. Karena itu, jangan buang layar lamamu dan jangan bongkar sendiri sebelum dibawa ke teknisi. Info umum ada di [ganti LCD iPhone Lumajang](/articles/ganti-lcd-iphone-lumajang).
+
+## Masalah baterai iPhone SE 2020
+
+Tanda baterai sudah perlu diganti:
+
+- Persen baterai turun cepat walau pemakaian ringan.
+- HP mati sendiri di persen tertentu.
+- Di Pengaturan › Baterai › Kesehatan Baterai muncul keterangan bahwa kesehatan baterai menurun secara signifikan.
+- Layar terlihat terangkat. Ini bisa tanda baterai menggembung, jadi hentikan pengisian dan segera bawa ke tempat servis.
+
+**Harga ganti baterai iPhone SE 2020** (sudah termasuk pemasangan, pengerjaan sekitar 45 menit sampai 1,5 jam):
+
+- **Standart:** Rp265.000, garansi 7 hari, sel standar.
+- **Premium:** Rp340.000, garansi 60 hari (8 kali lebih lama), sel premium dengan performa terbaik.
+
+[[harga:Baterai:SE 2020]]
+
+Info umum ada di [ganti baterai iPhone Lumajang](/articles/ganti-baterai-iphone-lumajang).
+
+## Siapkan ini sebelum datang
+
+1. Backup foto dan chat ke iCloud atau komputer.
+2. Ingat kode sandi iPhone kamu, karena teknisi perlu mengetes fungsi setelah perbaikan.
+3. Bawa charger kalau baterai sering mati, supaya HP bisa dicek dalam keadaan hidup.
+
+## Servis iPhone SE 2020 di BSS.id
+
+BSS.id adalah tempat service iPhone Lumajang yang bisa kamu datangi langsung. iPhone kamu dicek dulu, pilihan part dan biayanya dijelaskan sebelum dikerjakan, dan kamu bisa melihat prosesnya di depan teknisi. Progres servis dikabari lewat WhatsApp, dan garansi tercatat di sistem sesuai pilihan part.
+
+- **Alamat:** Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang (barat Indomaret Suwandak)
+- **Jam buka:** Senin–Sabtu, 09.00–20.30
+- **WhatsApp:** 0823-3452-2055
+
+Cari service iPhone terdekat untuk iPhone SE 2020? Chat WA BSS.id di 0823-3452-2055, kirim foto keluhannya, dan tanya stok LCD atau baterainya sebelum berangkat. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+
   }
 ]
 
