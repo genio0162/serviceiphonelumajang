@@ -2760,6 +2760,63 @@ iPhone kamu dicek dulu, sumber masalah dan biayanya dijelaskan sebelum dikerjaka
 
 iPhone 15 Pro Max kamu tidak bisa dicas? Chat WA BSS.id, ceritakan gejalanya, lalu mampir ke toko. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
 
+  },
+  {
+    id: 100,
+    slug: 'service-iphone-14-plus-lumajang',
+    title: 'Service iPhone 14 Plus di Lumajang: Harga Ganti LCD dan Baterai, Plus Tanda Kapan Harus Diganti',
+    category: 'model',
+    tanggal: '2026-12-30',
+    keywords: ['service iphone 14 plus lumajang', 'ganti lcd iphone 14 plus lumajang', 'ganti baterai iphone 14 plus lumajang', 'service iphone lumajang', 'service iphone terdekat', 'ganti lcd iphone lumajang', 'bss.id'],
+    excerpt: 'Ganti LCD iPhone 14 Plus mulai Rp875.000 dan baterai mulai Rp400.000 di BSS.id Lumajang. Ada pilihan Standart, Premium, dan OLED, sudah termasuk pemasangan.',
+    content: `iPhone 14 Plus disukai karena layarnya lebar seperti seri Pro Max tapi harganya lebih bersahabat. Layar 6,7 inci itu juga yang membuatnya lebih mudah pecah kalau jatuh, dan baterainya mulai menurun setelah dipakai beberapa tahun. Berikut panduan singkat service iPhone 14 Plus di BSS.id Lumajang.
+
+## Masalah yang paling sering di iPhone 14 Plus
+
+1. **Layar retak atau bergaris** setelah jatuh, karena bodinya besar dan sering dipegang satu tangan.
+2. **Sentuhan tidak responsif** di sebagian layar, biasanya setelah tertekan di saku atau tas.
+3. **Baterai drop**, terasa cepat habis padahal dulu tahan seharian.
+4. **Mati di persentase rendah** atau saat cuaca dingin.
+
+## Harga ganti LCD iPhone 14 Plus
+
+- **Standart:** Rp875.000, garansi 7 hari
+- **Premium:** Rp985.000, garansi 30 hari
+- **OLED:** Rp1.550.000, garansi 30 hari
+
+[[harga:LCD:14 Plus]]
+
+Standart sudah termasuk pemasangan dan lem, dengan layar dan touchscreen berfungsi normal. Premium punya warna dan presisi di atas Standart, diganti baru tanpa biaya bila bermasalah dalam masa garansi, plus gratis tempered glass dan prioritas pengerjaan. OLED memberi warna dan presisi mendekati bawaan, juga dengan gratis tempered glass.
+
+Selisih Standart ke Premium hanya Rp110.000, jadi untuk iPhone yang masih mau dipakai lama, Premium biasanya pilihan yang lebih tenang. Info umum ada di [ganti LCD iPhone Lumajang](/articles/ganti-lcd-iphone-lumajang).
+
+## Harga ganti baterai iPhone 14 Plus
+
+- **Standart:** Rp400.000, garansi 7 hari
+- **Premium:** Rp450.000, garansi 60 hari
+
+[[harga:Baterai:14 Plus]]
+
+Pengerjaan sekitar 45 menit sampai 1,5 jam, sudah termasuk pemasangan. Baterai Premium memakai sel premium dengan garansi 60 hari, 8x lebih lama dari Standart.
+
+## Cek dulu sebelum datang
+
+- Buka **Pengaturan › Baterai › Kesehatan Baterai** dan lihat kapasitas maksimum.
+- Foto layar yang rusak dari dekat supaya teknisi bisa menilai lewat WhatsApp.
+- Backup foto dan chat ke iCloud kalau layar masih bisa disentuh.
+
+## Kenapa service iPhone di BSS.id
+
+BSS.id fokus menangani iPhone di Lumajang, dari iPhone 6 sampai seri terbaru. Harga tertulis jelas di awal, kamu bisa memilih kualitas sesuai budget, dan garansinya sesuai pilihan. Lokasinya di tengah kota, jadi gampang dijangkau dari Sukodono, Tempeh, Pasirian, Klakah, sampai Jatiroto. Lihat juga [service iPhone 14 Lumajang](/articles/service-iphone-14-lumajang).
+
+## Hubungi BSS.id
+
+- **WhatsApp:** 0823-3452-2055
+- **Alamat:** Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang (barat Indomaret Suwandak)
+- **Jam buka:** Senin–Sabtu 09.00–20.30
+
+[Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+
   }
 ]
 
