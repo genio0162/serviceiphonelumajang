@@ -2817,6 +2817,68 @@ BSS.id fokus menangani iPhone di Lumajang, dari iPhone 6 sampai seri terbaru. Ha
 
 [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
 
+  },
+  {
+    id: 101,
+    slug: 'service-iphone-12-mini-lumajang',
+    title: 'Service iPhone 12 mini di Lumajang: Harga Ganti LCD dan Baterai, Plus Kenapa Baterainya Cepat Drop',
+    category: 'model',
+    tanggal: '2026-12-31',
+    keywords: ['service iphone 12 mini lumajang', 'lcd iphone 12 mini lumajang', 'baterai iphone 12 mini', 'service iphone lumajang', 'service iphone terdekat', 'ganti lcd iphone lumajang', 'bss.id'],
+    excerpt: 'Service iPhone 12 mini di BSS.id Lumajang. Ganti LCD mulai Rp725.000 (Standart, Premium, OLED) dan baterai mulai Rp375.000, pengerjaan baterai 45 menit–1,5 jam.',
+    content: `iPhone 12 mini punya penggemar sendiri: kecil, ringan, muat di saku, tapi tetap pakai chip yang kencang. Karena bodinya mungil, baterainya juga kecil. Itu sebabnya keluhan yang sering muncul dari pemilik iPhone 12 mini adalah baterai yang cepat habis, disusul layar retak karena jatuh.
+
+## Kenapa baterai iPhone 12 mini terasa cepat drop?
+
+Kapasitas baterai iPhone 12 mini memang lebih kecil dari iPhone 12 biasa. Saat baterai sudah berumur, penurunannya jadi lebih terasa. Tanda-tanda yang biasa muncul:
+
+- Belum sampai sore sudah harus dicas lagi.
+- Kesehatan baterai di Pengaturan › Baterai › Kesehatan Baterai sudah di bawah 80% atau muncul tulisan "Servis".
+- iPhone mati sendiri saat dipakai di luar ruangan atau saat buka kamera.
+- iPhone hangat walau hanya dipakai chat.
+
+Kalau sudah begini, ganti baterai biasanya membuat iPhone 12 mini enak dipakai seharian lagi.
+
+## Harga ganti baterai iPhone 12 mini di BSS.id
+
+Sudah termasuk pemasangan, pengerjaan 45 menit sampai 1,5 jam (pricelist BSS 31 Desember 2026):
+
+- **Standart:** Rp375.000, garansi 7 hari, kualitas sel standar.
+- **Premium:** Rp475.000, garansi 60 hari, kualitas sel premium.
+
+[[harga:Baterai:12 mini]]
+
+## Harga ganti LCD iPhone 12 mini di BSS.id
+
+Sudah termasuk pemasangan dan lem:
+
+- **Standart:** Rp725.000, garansi 7 hari. Layar dan touchscreen berfungsi normal, warna standart.
+- **Premium:** Rp925.000, garansi 30 hari dengan ganti baru bila bermasalah tanpa biaya, warna dan presisi di atas Standart, gratis tempered glass dan prioritas pengerjaan.
+- **OLED:** Rp1.350.000, garansi 30 hari. Presisi dan warna mendekati bawaan, gratis tempered glass.
+
+[[harga:LCD:12 mini]]
+
+## Pilih layar yang mana untuk iPhone 12 mini?
+
+Layar bawaan iPhone 12 mini adalah OLED, jadi kalau kamu suka warna hitam yang pekat dan tampilan paling mirip aslinya, pilih **OLED**. Kalau kamu ingin layar yang awet dengan garansi lebih panjang tapi biaya di tengah, pilih **Premium**. **Standart** cocok untuk yang ingin iPhone cepat normal lagi dengan biaya paling hemat. Info umum ada di [service iPhone 12 Lumajang](/articles/service-iphone-12-lumajang).
+
+## Tips merawat iPhone 12 mini
+
+1. Hindari mengecas sambil main game atau di tempat panas, misalnya di dashboard motor atau mobil.
+2. Nyalakan Pengisian Daya Baterai yang Dioptimalkan di menu Kesehatan Baterai.
+3. Pakai casing yang menutup pinggir layar, karena iPhone kecil sering lepas dari tangan.
+4. Kalau layar mulai terangkat, jangan dicas dan segera periksakan, bisa jadi baterai kembung.
+
+## Service iPhone terdekat di Lumajang
+
+BSS.id melayani service iPhone Lumajang untuk semua seri, dari iPhone 7 sampai seri terbaru. Harga selalu disampaikan di awal sebelum dikerjakan.
+
+- **Alamat:** Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang (barat Indomaret Suwandak)
+- **Jam buka:** Senin–Sabtu, 09.00–20.30
+- **WhatsApp:** 0823-3452-2055, untuk cek stok LCD dan baterai iPhone 12 mini
+
+[Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+
   }
 ]
 
