@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next'
+import Script from 'next/script'
 import { Hanken_Grotesk } from 'next/font/google'
 import './globals.css'
 import Footer from '@/components/Footer'
@@ -150,6 +151,10 @@ export default function RootLayout({
         <main className="b-main">{children}</main>
         <Footer />
         <WaMelayang />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-FBY4H9ZKMZ" strategy="afterInteractive" />
+        <Script id="ga4" strategy="afterInteractive">
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FBY4H9ZKMZ');`}
+        </Script>
       </body>
     </html>
   )
