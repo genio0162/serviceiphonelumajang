@@ -87,9 +87,9 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  ...(process.env.GOOGLE_SITE_VERIFICATION
-    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
-    : {}),
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION || 'zCvcwXk2OBst_Ea4bGhT6GoTv6KUNEr-COusFAPflm0',
+  },
   category: 'technology',
   other: {
     'geo.region': 'ID-JI',
