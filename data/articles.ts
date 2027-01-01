@@ -2879,6 +2879,56 @@ BSS.id melayani service iPhone Lumajang untuk semua seri, dari iPhone 7 sampai s
 
 [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
 
+  },
+  {
+    id: 102,
+    slug: 'iphone-11-pro-max-no-signal-lumajang',
+    title: 'iPhone 11 Pro Max No Signal atau No Service? Cek Ini Dulu Sebelum Servis di Lumajang',
+    category: 'kerusakan',
+    tanggal: '2027-01-02',
+    keywords: ['iphone 11 pro max no signal', 'iphone 11 pro max no service', 'iphone sinyal hilang lumajang', 'service iphone lumajang', 'service iphone terdekat', 'bss.id'],
+    excerpt: 'iPhone 11 Pro Max tiba-tiba No Service, padahal kartunya normal? Ini langkah cek sendiri di rumah dan tanda kapan perlu dibawa ke BSS.id Lumajang.',
+    content: `iPhone 11 Pro Max masih jadi andalan banyak orang di Lumajang: layarnya besar, kameranya bagus, baterainya awet. Tapi ada satu keluhan yang bikin panik: tiba-tiba tulisan di pojok kiri atas berubah jadi No Service atau SOS, telepon tidak bisa, SMS kode OTP tidak masuk, dan internet hanya jalan kalau ada WiFi.
+
+Jangan buru-buru ganti HP. Penyebabnya bisa sepele, bisa juga dari mesin. Berikut yang bisa kamu cek sendiri dulu.
+
+## Cek sendiri di rumah
+
+1. Nyalakan lalu matikan Mode Pesawat, tunggu sekitar 30 detik.
+2. Restart iPhone.
+3. Cabut kartu SIM, bersihkan, lalu pasang lagi. Coba juga kartu SIM lain yang pasti aktif.
+4. Kalau kartu yang sama jalan di HP lain, berarti masalahnya di iPhone, bukan di kartu.
+5. Update iOS ke versi terbaru.
+6. Reset pengaturan jaringan: Pengaturan › Umum › Transfer atau Atur Ulang iPhone › Atur Ulang › Atur Ulang Pengaturan Jaringan. Password WiFi akan hilang, tapi foto dan chat aman.
+
+## Cek juga IMEI-nya
+
+Ketik *#06# di aplikasi Telepon untuk melihat IMEI. Kalau IMEI tidak muncul sama sekali, itu tanda masalah di mesin dan perlu dicek teknisi.
+
+Kalau IMEI muncul tapi iPhone kamu dibeli dari luar negeri atau dari penjual yang tidak jelas, cek juga apakah IMEI-nya sudah terdaftar di situs resmi Kemenperin. iPhone dengan IMEI yang belum terdaftar tidak bisa memakai sinyal kartu Indonesia. Ini bukan kerusakan, jadi tidak bisa diselesaikan dengan servis.
+
+## Tanda masalahnya di mesin
+
+- No Service tetap muncul walau kartu SIM sudah diganti dan pengaturan jaringan sudah direset.
+- Sinyal hilang setelah iPhone jatuh atau kena air.
+- IMEI tidak muncul saat ketik *#06#.
+- Sinyal sering putus sambung, atau hanya muncul kalau iPhone dipegang di posisi tertentu.
+- Sinyal hilang setelah iPhone pernah dibongkar atau diservis di tempat lain.
+
+Penyebabnya bisa dari tempat kartu SIM, konektor atau jalur antena, sampai komponen sinyal di mesin. Teknisi perlu mengecek dulu supaya tahu bagian mana yang rusak. Baca juga [iPhone sinyal hilang](/articles/iphone-sinyal-hilang-lumajang).
+
+## Biaya perbaikan
+
+Biaya perbaikan sinyal tergantung bagian yang rusak, jadi baru bisa disampaikan setelah iPhone dicek. Di BSS.id, penyebab dan biayanya dijelaskan dulu sebelum dikerjakan, dan kamu bisa melihat prosesnya di depan teknisi.
+
+## Servis iPhone 11 Pro Max di BSS.id
+
+- **Alamat:** Jl. Kapten Suwandak No.106, Jogotrunan, Lumajang (barat Indomaret Suwandak)
+- **Jam buka:** Senin–Sabtu, 09.00–20.30
+- **WhatsApp:** 0823-3452-2055
+
+iPhone 11 Pro Max kamu No Service? Chat WA BSS.id, ceritakan kapan sinyalnya mulai hilang, lalu mampir ke toko. [Buka BSS.id di Google Maps](https://maps.google.com/maps?cid=12017030596956152939).`
+
   }
 ]
 
